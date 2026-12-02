@@ -1,9 +1,6 @@
 name: Export web model
 
 on:
-  push:
-    branches:
-      - deploy/a224-s30-20261202
   workflow_dispatch:
     inputs:
       model_path:
