@@ -1,0 +1,40 @@
+{
+  "version": "half_asparagus_S30_624d7d3b",
+  "source_sha256": "624d7d3bd14cc79bdbddbf93d3566c7927da6ff76670f072ea944c9d1cbf0133",
+  "onnx_sha256": "7534e3efc7e3119043fe970886f849026fa7310a6e9f48ad958647765b262c18",
+  "metadata_matches_checkpoint": true,
+  "image_count": 4,
+  "top1_matches": 4,
+  "max_logit_error": 1.990795135498047e-05,
+  "note": "4 张合成图片的数值一致性抽查；无真实食材、无独立真值标签，不能据此推断准确率。",
+  "cases": [
+    {
+      "image": "synthetic-0.png",
+      "pytorch_top1": "薯条",
+      "onnx_top1": "薯条",
+      "pytorch_confidence": 0.2372194081544876,
+      "max_logit_error": 1.934729516506195e-05
+    },
+    {
+      "image": "synthetic-1.png",
+      "pytorch_top1": "薯条",
+      "onnx_top1": "薯条",
+      "pytorch_confidence": 0.2264736145734787,
+      "max_logit_error": 1.7598271369934082e-05
+    },
+    {
+      "image": "synthetic-2.png",
+      "pytorch_top1": "土豆",
+      "onnx_top1": "土豆",
+      "pytorch_confidence": 0.23807735741138458,
+      "max_logit_error": 1.1702999472618103e-05
+    },
+    {
+      "image": "synthetic-3.png",
+      "pytorch_top1": "三文鱼",
+      "onnx_top1": "三文鱼",
+      "pytorch_confidence": 0.15983784198760986,
+      "max_logit_error": 1.990795135498047e-05
+    }
+  ]
+}

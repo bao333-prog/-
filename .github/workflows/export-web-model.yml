@@ -6,19 +6,19 @@ on:
       model_path:
         description: Checkpoint path relative to repository root
         required: true
-        default: oven-app/models/A224_S50_f3be3dfb.pt
+        default: oven-app/models/half_asparagus_S30_624d7d3b.pt
       model_id:
         description: Model id written to model.json
         required: true
-        default: A224_S50
+        default: half_asparagus_S30
       model_name:
         description: Display name written to model.json
         required: true
-        default: 十四类A224_S50实验版
+        default: 十四类半截芦笋S30实验版
       model_version:
         description: Version string written to model.json
         required: true
-        default: A224_S50_f3be3dfb
+        default: half_asparagus_S30_624d7d3b
 
 permissions:
   contents: read
@@ -46,10 +46,10 @@ jobs:
       - name: Export and check ONNX
         env:
           PYTHONPATH: oven-app:oven-app/src
-          MODEL_PATH: ${{ inputs.model_path || 'oven-app/models/A224_S50_f3be3dfb.pt' }}
-          MODEL_ID: ${{ inputs.model_id || 'A224_S50' }}
-          MODEL_NAME: ${{ inputs.model_name || '十四类A224_S50实验版' }}
-          MODEL_VERSION: ${{ inputs.model_version || 'A224_S50_f3be3dfb' }}
+          MODEL_PATH: ${{ inputs.model_path || 'oven-app/models/half_asparagus_S30_624d7d3b.pt' }}
+          MODEL_ID: ${{ inputs.model_id || 'half_asparagus_S30' }}
+          MODEL_NAME: ${{ inputs.model_name || '十四类半截芦笋S30实验版' }}
+          MODEL_VERSION: ${{ inputs.model_version || 'half_asparagus_S30_624d7d3b' }}
         run: |
           python oven-app/reproduce/export_web.py \
             --model "$MODEL_PATH" \
@@ -60,7 +60,7 @@ jobs:
       - name: Verify with synthetic images
         env:
           PYTHONPATH: oven-app:oven-app/src
-          MODEL_PATH: ${{ inputs.model_path || 'oven-app/models/A224_S50_f3be3dfb.pt' }}
+          MODEL_PATH: ${{ inputs.model_path || 'oven-app/models/half_asparagus_S30_624d7d3b.pt' }}
         run: |
           python - <<'PY'
           from pathlib import Path
@@ -78,7 +78,7 @@ jobs:
       - name: Python web integration tests
         env:
           PYTHONPATH: oven-app:oven-app/src
-          EXPECTED_MODEL_VERSION: ${{ inputs.model_version || 'A224_S50_f3be3dfb' }}
+          EXPECTED_MODEL_VERSION: ${{ inputs.model_version || 'half_asparagus_S30_624d7d3b' }}
         run: |
           python -m pytest oven-app/tests/test_web_integration.py -q
           python - <<'PY'
