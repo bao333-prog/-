@@ -42,16 +42,21 @@ jobs:
       - name: Export and check ONNX
         env:
           PYTHONPATH: oven-app:oven-app/src
+          MODEL_PATH: ${{ inputs.model_path || 'oven-app/models/A224_S30_edac833b.pt' }}
+          MODEL_ID: ${{ inputs.model_id || 'A224_S30' }}
+          MODEL_NAME: ${{ inputs.model_name || '十四类A224_S30实验版' }}
+          MODEL_VERSION: ${{ inputs.model_version || 'A224_S30_edac833b' }}
         run: |
           python oven-app/reproduce/export_web.py \
-            --model "${{ inputs.model_path }}" \
+            --model "$MODEL_PATH" \
             --output _web_export \
-            --id "${{ inputs.model_id }}" \
-            --name "${{ inputs.model_name }}" \
-            --version "${{ inputs.model_version }}"
+            --id "$MODEL_ID" \
+            --name "$MODEL_NAME" \
+            --version "$MODEL_VERSION"
       - name: Verify with synthetic images
         env:
           PYTHONPATH: oven-app:oven-app/src
+          MODEL_PATH: ${{ inputs.model_path || 'oven-app/models/A224_S30_edac833b.pt' }}
         run: |
           python - <<'PY'
           from pathlib import Path
@@ -62,7 +67,7 @@ jobs:
               Image.new("RGB", (256, 256), (i * 60, 120, 80)).save(out / f"synthetic-{i}.png")
           PY
           python oven-app/reproduce/verify_web_export.py \
-            --model "${{ inputs.model_path }}" \
+            --model "$MODEL_PATH" \
             --web-dir _web_export \
             --images _verify_images \
             --output _web_export/verify.json
