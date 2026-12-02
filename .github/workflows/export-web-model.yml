@@ -6,19 +6,19 @@ on:
       model_path:
         description: Checkpoint path relative to repository root
         required: true
-        default: oven-app/models/A224_S30_edac833b.pt
+        default: oven-app/models/A224_S50_f3be3dfb.pt
       model_id:
         description: Model id written to model.json
         required: true
-        default: A224_S30
+        default: A224_S50
       model_name:
         description: Display name written to model.json
         required: true
-        default: 十四类A224_S30实验版
+        default: 十四类A224_S50实验版
       model_version:
         description: Version string written to model.json
         required: true
-        default: A224_S30_edac833b
+        default: A224_S50_f3be3dfb
 
 permissions:
   contents: read
@@ -46,10 +46,10 @@ jobs:
       - name: Export and check ONNX
         env:
           PYTHONPATH: oven-app:oven-app/src
-          MODEL_PATH: ${{ inputs.model_path || 'oven-app/models/A224_S30_edac833b.pt' }}
-          MODEL_ID: ${{ inputs.model_id || 'A224_S30' }}
-          MODEL_NAME: ${{ inputs.model_name || '十四类A224_S30实验版' }}
-          MODEL_VERSION: ${{ inputs.model_version || 'A224_S30_edac833b' }}
+          MODEL_PATH: ${{ inputs.model_path || 'oven-app/models/A224_S50_f3be3dfb.pt' }}
+          MODEL_ID: ${{ inputs.model_id || 'A224_S50' }}
+          MODEL_NAME: ${{ inputs.model_name || '十四类A224_S50实验版' }}
+          MODEL_VERSION: ${{ inputs.model_version || 'A224_S50_f3be3dfb' }}
         run: |
           python oven-app/reproduce/export_web.py \
             --model "$MODEL_PATH" \
@@ -60,7 +60,7 @@ jobs:
       - name: Verify with synthetic images
         env:
           PYTHONPATH: oven-app:oven-app/src
-          MODEL_PATH: ${{ inputs.model_path || 'oven-app/models/A224_S30_edac833b.pt' }}
+          MODEL_PATH: ${{ inputs.model_path || 'oven-app/models/A224_S50_f3be3dfb.pt' }}
         run: |
           python - <<'PY'
           from pathlib import Path
@@ -78,16 +78,18 @@ jobs:
       - name: Python web integration tests
         env:
           PYTHONPATH: oven-app:oven-app/src
+          EXPECTED_MODEL_VERSION: ${{ inputs.model_version || 'A224_S50_f3be3dfb' }}
         run: |
           python -m pytest oven-app/tests/test_web_integration.py -q
           python - <<'PY'
           import io
+          import os
           from PIL import Image
           from backend.app import create_app
           app = create_app()
           client = app.test_client()
           metadata = client.get("/api/classes").get_json()
-          assert metadata["version"] == "A224_S30_edac833b", metadata
+          assert metadata["version"] == os.environ["EXPECTED_MODEL_VERSION"], metadata
           assert len(metadata["classes"]) == 14, metadata
           stream = io.BytesIO()
           Image.new("RGB", (64, 64), "white").save(stream, format="PNG")
