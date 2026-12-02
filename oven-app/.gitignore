@@ -14,4 +14,5 @@ tmp/
 !models/model_C_real_head_candidate.pt
 !models/model_C_pumpkin_croissant.pt
 !models/model_optimized_A.pt
+!models/A224_S50_f3be3dfb.pt
 !models/A224_S30_edac833b.pt
