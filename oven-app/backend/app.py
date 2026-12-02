@@ -17,7 +17,7 @@ def create_app(model_path=None):
     app = Flask(__name__)
     app.config['MAX_CONTENT_LENGTH'] = 11 * 1024 * 1024
     torch.set_num_threads(4)
-    selected_path = Path(model_path or os.environ.get('OVEN_MODEL', ROOT / 'models/A224_S50_f3be3dfb.pt'))
+    selected_path = Path(model_path or os.environ.get('OVEN_MODEL', ROOT / 'models/half_asparagus_S30_624d7d3b.pt'))
     model, names, checkpoint = load_classifier(selected_path)
     model_version = selected_path.stem
     lock = threading.Lock()
