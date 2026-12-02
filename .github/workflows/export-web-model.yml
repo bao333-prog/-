@@ -1,0 +1,106 @@
+name: Export web model
+
+on:
+  workflow_dispatch:
+    inputs:
+      model_path:
+        description: Checkpoint path relative to repository root
+        required: true
+        default: oven-app/models/A224_S30_edac833b.pt
+      model_id:
+        description: Model id written to model.json
+        required: true
+        default: A224_S30
+      model_name:
+        description: Display name written to model.json
+        required: true
+        default: 十四类A224_S30实验版
+      model_version:
+        description: Version string written to model.json
+        required: true
+        default: A224_S30_edac833b
+
+permissions:
+  contents: read
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install onnx==1.23.2 onnxruntime==1.31.1 onnxscript==0.7.2 numpy Pillow pytest flask
+      - name: Node web contract tests
+        run: |
+          node --test \
+            oven-app/tests/model-contract.test.cjs \
+            oven-app/tests/browser-model.test.cjs \
+            oven-app/tests/camera-session.test.cjs \
+            oven-app/tests/resize-preprocessing.test.cjs
+      - name: Export and check ONNX
+        env:
+          PYTHONPATH: oven-app:oven-app/src
+          MODEL_PATH: ${{ inputs.model_path || 'oven-app/models/A224_S30_edac833b.pt' }}
+          MODEL_ID: ${{ inputs.model_id || 'A224_S30' }}
+          MODEL_NAME: ${{ inputs.model_name || '十四类A224_S30实验版' }}
+          MODEL_VERSION: ${{ inputs.model_version || 'A224_S30_edac833b' }}
+        run: |
+          python oven-app/reproduce/export_web.py \
+            --model "$MODEL_PATH" \
+            --output _web_export \
+            --id "$MODEL_ID" \
+            --name "$MODEL_NAME" \
+            --version "$MODEL_VERSION"
+      - name: Verify with synthetic images
+        env:
+          PYTHONPATH: oven-app:oven-app/src
+          MODEL_PATH: ${{ inputs.model_path || 'oven-app/models/A224_S30_edac833b.pt' }}
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          out = Path("_verify_images")
+          out.mkdir(exist_ok=True)
+          for i in range(4):
+              Image.new("RGB", (256, 256), (i * 60, 120, 80)).save(out / f"synthetic-{i}.png")
+          PY
+          python oven-app/reproduce/verify_web_export.py \
+            --model "$MODEL_PATH" \
+            --web-dir _web_export \
+            --images _verify_images \
+            --output _web_export/verify.json
+      - name: Python web integration tests
+        env:
+          PYTHONPATH: oven-app:oven-app/src
+        run: |
+          python -m pytest oven-app/tests/test_web_integration.py -q
+          python - <<'PY'
+          import io
+          from PIL import Image
+          from backend.app import create_app
+          app = create_app()
+          client = app.test_client()
+          metadata = client.get("/api/classes").get_json()
+          assert metadata["version"] == "A224_S30_edac833b", metadata
+          assert len(metadata["classes"]) == 14, metadata
+          stream = io.BytesIO()
+          Image.new("RGB", (64, 64), "white").save(stream, format="PNG")
+          stream.seek(0)
+          result = client.post("/api/predict", data={"image": (stream, "image.png")})
+          assert result.status_code == 200, result.get_json()
+          print({"model": metadata["version"], "top": result.get_json()["candidates"][0]})
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: web-model
+          path: |
+            _web_export/model.onnx
+            _web_export/model.json
+            _web_export/verify.json
+          if-no-files-found: error
