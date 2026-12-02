@@ -38,9 +38,10 @@ $sources = @(Get-ChildItem -LiteralPath (Join-Path $PSScriptRoot 'desktop') -Fil
 $references = @('System.Windows.Forms.dll', 'System.Drawing.dll', 'System.Web.Extensions.dll', 'System.Net.Http.dll',
                 'System.IO.Compression.dll', 'System.IO.Compression.FileSystem.dll') |
     ForEach-Object { "/reference:$_" }
-& $compiler /nologo /target:winexe /platform:x64 /codepage:65001 "/out:$output" @references "/resource:$(Join-Path $PSScriptRoot 'food.json'),OvenDesk.Food.json" `
+& $compiler /nologo /target:winexe /platform:x64 /codepage:65001 "/out:$output" @references "/resource:$(Join-Path $PSScriptRoot 'model/bundled/A224_color.zip'),A224_color.zip" "/resource:$(Join-Path $PSScriptRoot 'model/bundled/half_asparagus_color.zip'),half_asparagus_color.zip" "/resource:$(Join-Path $PSScriptRoot 'food.json'),OvenDesk.Food.json" `
     "/resource:$aiZip,OvenDesk.DesktopAI.zip" `
     "/resource:$(Join-Path $build 'OvenDesk.WebP.zip'),OvenDesk.WebP.zip" @sources
 if ($LASTEXITCODE -ne 0) { throw 'Compilation failed.' }
 Write-Host $output
+
 

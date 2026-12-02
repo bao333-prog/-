@@ -96,7 +96,7 @@ internal static class WorkspaceLayout
         var tools = Grid(2); tools.Padding = new Padding(10);
         manage.Controls.Add(tools);
         int index = 0;
-        foreach (var name in new[] { "普通拍照", "拍照并训练", "选择数据集并训练", "验证集" })
+        foreach (var name in new[] { "普通拍照", "拍照并训练", "选择数据集并训练", "验证集", "模型错题本" })
         { tools.Controls.Add(take(name), index % 2, index / 2); index++; }
         foreach (var button in commands.Controls.Cast<Control>().ToArray())
         { tools.Controls.Add(button, index % 2, index / 2); index++; }
@@ -115,6 +115,7 @@ internal static class WorkspaceLayout
         form.Controls.Remove(old); old.Dispose(); form.Controls.Add(root);
     }
 }
+
 
 
 

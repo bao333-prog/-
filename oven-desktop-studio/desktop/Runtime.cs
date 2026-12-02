@@ -13,6 +13,13 @@ internal static class RuntimeFiles
 {
     internal static readonly string Root = CacheRoot();
 
+    internal static string TrainingWorkspace()
+    {
+        var adjacent = Path.GetFullPath(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, ".."));
+        if (File.Exists(Path.Combine(adjacent,"training","run.py"))) return adjacent;
+        return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments),"ChatGPT","烤箱识别");
+    }
+
     private static string CacheRoot()
     {
         string configured = Environment.GetEnvironmentVariable("OVENDESK_CACHE_DIR");
@@ -248,3 +255,4 @@ internal sealed class Classifier : IDisposable
         lock (gate) Stop();
     }
 }
+

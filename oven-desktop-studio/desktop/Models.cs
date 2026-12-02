@@ -14,9 +14,36 @@ internal static class ModelLibrary
     internal static readonly string Root = Path.Combine(RuntimeFiles.Root, "models");
     private static string Selection { get { return Path.Combine(Root, "active.txt"); } }
 
-    internal static string[] FoodNames()
+    private static readonly string[] BundledNames = { "A224_color", "half_asparagus_color" };
+    internal static void InstallBundled()
     {
-        string folder = Active();
+        Directory.CreateDirectory(Root);
+        foreach (var name in BundledNames) {
+            string resource = name + ".zip";
+            using (var raw = typeof(ModelLibrary).Assembly.GetManifestResourceStream(resource)) {
+                if (raw == null) continue;
+                string id;
+                using (var sha = SHA256.Create()) id = BitConverter.ToString(sha.ComputeHash(raw)).Replace("-", "").ToLowerInvariant();
+                string marker = Path.Combine(Root, name + "-" + id + ".installed");
+                if (File.Exists(marker)) continue;
+                string target = Path.Combine(Root, id);
+                if (!Directory.Exists(target)) {
+                    string source = RuntimeFiles.Prepare(resource, name);
+                    string stage = Path.Combine(Root, "import-" + Guid.NewGuid().ToString("N"));
+                    Directory.CreateDirectory(stage);
+                    try {
+                        foreach (var f in new[]{"food.json","food.onnx"}) File.Copy(Path.Combine(source,f),Path.Combine(stage,f));
+                        try { Directory.Move(stage,target); } catch (IOException) { if (!Directory.Exists(target)) throw; }
+                    } finally { if (Directory.Exists(stage)) Directory.Delete(stage,true); }
+                }
+                File.WriteAllText(marker, id);
+            }
+        }
+    }
+
+    internal static string[] FoodNames() { return FoodNames(Active()); }
+    internal static string[] FoodNames(string folder)
+    {
         using (var stream = folder == null ? typeof(ModelLibrary).Assembly.GetManifestResourceStream("OvenDesk.Food.json")
                                           : File.OpenRead(Path.Combine(folder, "food.json")))
         using (var reader = new StreamReader(stream)) {
@@ -80,6 +107,7 @@ internal static class ModelLibrary
             var use = new Button { Text = "检查并使用所选版本", AutoSize = true };
             bool working = false;
             string chosen = null;
+            await Task.Run(() => InstallBundled());
             list.Items.Add("内置模型");
             Directory.CreateDirectory(Root);
             foreach (string directory in Directory.GetDirectories(Root).Where(p => !Path.GetFileName(p).StartsWith("import-")))
@@ -133,7 +161,11 @@ internal static class ModelLibrary
             list.Format += (s,e) => {
                 string path = e.ListItem as string;
                 if (path != null && Directory.Exists(path))
+                {
+                    var marker = Directory.GetFiles(Root, "*-" + Path.GetFileName(path) + ".installed").FirstOrDefault();
+                    if (marker != null) { e.Value = Path.GetFileName(marker).Split('-')[0] + (path == active ? "  · 使用中" : ""); return; }
                     e.Value = Directory.GetCreationTime(path).ToString("yyyy-MM-dd HH:mm") + "  " + Path.GetFileName(path).Substring(0,8) + (path == active ? "  · 使用中" : "");
+                }
             };
             remove.Click += (s,e) => {
                 if (working) return;
@@ -268,4 +300,6 @@ internal static class Comparison
             "\r\n" + String.Join("\r\n", prediction.candidates.Select(c => c.name + "  " + c.score.ToString("P4"))) + "\r\n";
     }
 }
+
+
 

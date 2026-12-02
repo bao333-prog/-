@@ -203,6 +203,7 @@ internal sealed class Desk : Form
                 }
             } finally { busy = false; }
         }));
+        commands.Controls.Add(Button("模型错题本", async () => { busy = true; try { await ReviewBook.Show(this); } finally { busy = false; } }));
         commands.Controls.Add(Button("同图对照", async () => {
             busy = true;
             try { await Comparison.Show(this, inputPath, classifier); }
@@ -696,6 +697,7 @@ internal sealed class Desk : Form
         diagnosticImage = null;
     }
 }
+
 
 
 

@@ -15,7 +15,7 @@ internal static class DatasetImport
             if (folder == null && source.ShowDialog(owner) != DialogResult.OK) return false;
             if (folder != null) source.SelectedPath = folder;
             try {
-                string workspace = Path.GetFullPath(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, ".."));
+                string workspace = RuntimeFiles.TrainingWorkspace();
                 string python = Path.Combine(workspace, "training", ".venv", "Scripts", "python.exe");
                 string script = Path.Combine(workspace, "training", "auto_dataset.py");
                 string output = Path.Combine(RuntimeFiles.Root, "datasets", Guid.NewGuid().ToString("N"));
@@ -100,5 +100,6 @@ internal static class DatasetImport
         } finally { if (File.Exists(stage)) File.Delete(stage); }
     }
 }
+
 
 

@@ -50,7 +50,7 @@ internal static class Training
 
     private static void Start(Form owner, bool reuse)
     {
-        string workspace = Path.GetFullPath(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, ".."));
+        string workspace = RuntimeFiles.TrainingWorkspace();
         string script = Path.Combine(workspace, "training", "run.py");
         string python = Path.Combine(workspace, "training", ".venv", "Scripts", "python.exe");
         if (!File.Exists(script) || !File.Exists(python))
@@ -157,4 +157,5 @@ internal static class Training
         }
     }
 }
+
 
