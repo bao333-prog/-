@@ -1,14 +1,441 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>箱见 — 食材识别工作台</title><style>
-:root{--ink:#29342c;--muted:#899087;--line:#e5e6dd;--orange:#ce643c;--cream:#f7f7f1}*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:14px/1.6 'Microsoft YaHei',system-ui,sans-serif}button,input,select{font:inherit}button{cursor:pointer}button:disabled{opacity:.45;cursor:not-allowed}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #e59c73;outline-offset:4px}.shell{display:grid;grid-template-columns:220px 1fr;min-height:100vh}aside{background:#eeefe6;padding:35px 24px;display:flex;flex-direction:column;border-right:1px solid var(--line)}.brand{display:flex;align-items:center;gap:12px;font-size:25px;font-weight:700;letter-spacing:3px}.logo{width:38px;height:38px;border:2px solid var(--ink);border-radius:12px;display:grid;place-items:center;font-size:23px}.brand small{display:block;font-size:9px;letter-spacing:3px;font-weight:400}.workspace{font-size:10px;letter-spacing:2px;color:var(--muted);margin:51px 10px 14px}.nav{padding:13px 15px;background:#dde2d4;border-radius:9px;font-weight:600;display:flex;gap:12px;align-items:center}.nav span:first-child{font-size:21px}.side-note{margin-top:auto;padding:20px 8px 0;font-size:12px;color:#7b8477}.leaf{font-size:27px;color:#6e7e58;margin-bottom:10px}main{padding:0 48px 35px;max-width:1600px;width:100%;margin:auto}.topbar{height:93px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);font-size:12px;color:#727c72}.pill{border:1px solid #d9dfd2;border-radius:30px;padding:5px 12px;background:#f0f2e9;font-size:11px}.dot{display:inline-block;width:6px;height:6px;background:#7e8d67;border-radius:50%;margin-right:6px}.hero{display:flex;justify-content:space-between;align-items:end;padding:37px 0 30px}.eyebrow{font-size:10px;letter-spacing:3px;color:var(--orange);font-weight:700}h1{font-size:31px;letter-spacing:1px;line-height:1.4;margin:9px 0}p{margin:0;color:#7b8278}.hero-number{font-family:Georgia,serif;font-size:60px;color:#dfe2d6;line-height:1}.steps{display:flex;gap:0;margin-bottom:28px}.step{display:flex;align-items:center;gap:9px;color:#9a9f94;font-size:12px}.step b{width:24px;height:24px;border:1px solid #dadfd3;display:grid;place-items:center;border-radius:50%;font-weight:400}.step.active{color:var(--ink)}.step.active b{background:var(--ink);border-color:var(--ink);color:white}.connector{width:54px;height:1px;background:#dce0d5;margin:12px 18px}.grid{display:grid;grid-template-columns:minmax(340px,1.4fr) minmax(290px,1fr);gap:24px;align-items:start}.card{background:#fff;border:1px solid var(--line);border-radius:15px;overflow:hidden}.card-head{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;border-bottom:1px solid #efefe8}.card-head h2{font-size:15px;margin:0}.card-head span{font-size:10px;letter-spacing:1px;color:var(--muted)}.upload-wrap{padding:24px}.drop{position:relative;min-height:333px;border:1.5px dashed #cbd2c1;background:#fafbf7;border-radius:10px;display:flex;align-items:center;justify-content:center;text-align:center;transition:.2s;overflow:hidden}.drop.over{border-color:var(--orange);background:#fff1e8}.upload-icon{width:88px;height:80px;margin:0 auto 22px;color:#879277}.drop h3{font-size:17px;margin:0 0 6px}.drop p{font-size:12px}.primary{background:var(--orange);color:white;border:0;padding:11px 28px;border-radius:7px;font-weight:600}.pick{margin-top:23px}.formats{margin-top:13px!important;font-size:10px!important;color:#979d91}.preview{display:none;width:100%;height:333px;object-fit:contain;background:#f1f1e9}.drop.loaded{border-style:solid}.drop.loaded .placeholder{display:none}.drop.loaded .preview{display:block}.file-bar{display:none;justify-content:space-between;gap:12px;align-items:center;margin-top:15px}.filename{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:230px;font-size:12px}.file-size{font-size:10px;color:#92988c}.text-button{background:none;border:0;color:var(--orange);font-size:12px;padding:6px}.tips{margin-top:21px;padding-top:18px;border-top:1px solid #eeeee7;display:flex;gap:12px}.tips p{font-size:11px;line-height:1.9}.tips strong{color:#66735f;font-weight:500}.info-icon{color:#7d8c6c;font-size:17px}.right-body{padding:24px}.waiting{text-align:center;padding:32px 4px 26px}.waiting-icon{width:58px;height:58px;border:1px solid #e2e6d8;border-radius:50%;display:grid;place-items:center;margin:auto auto 16px;font-size:25px;color:#8d977e}.waiting h3{font-size:14px;font-weight:500;margin:0 0 7px}.waiting p{font-size:12px}.notice{background:#f5f6ef;border-radius:8px;padding:13px 15px;font-size:11px;color:#7d866f;margin:16px 0 21px}.full{width:100%}.right-foot{font-size:10px;text-align:center;margin-top:12px;color:#9ba190}.error{font-size:12px;color:#b44c32;min-height:20px;margin-top:10px}.below{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;margin-top:26px}.feature{border-top:1px solid #dfe3d6;padding-top:17px;display:flex;gap:12px}.feature .n{font:italic 21px Georgia;color:#9ba88c}.feature b{font-size:12px;font-weight:500}.feature p{font-size:10px;margin-top:4px}.footer{display:flex;justify-content:space-between;margin-top:37px;font-size:10px;color:#9ba190}.form{display:none}.field{margin-bottom:15px}.field label{display:block;font-size:12px;margin-bottom:6px}.field select,.field input{width:100%;padding:9px 10px;border:1px solid #dce1d4;border-radius:6px;background:white;color:var(--ink)}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:12px}.draft{display:none;margin-top:18px;background:#f7f4ec;padding:16px;border-radius:8px;font-size:12px;white-space:pre-line}.mini{font-size:11px;color:#89917f;margin:12px 0}.badge{font-size:10px;color:#8a7553;background:#f3eddf;padding:3px 8px;border-radius:4px}@media(min-width:1500px){main{padding:0 70px 40px}.drop,.preview{min-height:390px;height:390px}}@media(max-width:1050px){.shell{grid-template-columns:175px 1fr}aside{padding:28px 15px}main{padding:0 25px 30px}.grid{grid-template-columns:1fr}.waiting{padding:10px}.hero-number{display:none}}@media(max-width:620px){.shell{display:block}aside{padding:14px 20px;border-bottom:1px solid var(--line)}.brand{font-size:21px}.workspace,.nav,.side-note{display:none}main{padding:0 18px 24px}.topbar{height:60px}.hero{padding:25px 0}h1{font-size:26px}.connector{width:20px;margin:12px 8px}.step{font-size:10px}.below{grid-template-columns:1fr}.footer{gap:15px}.drop{min-height:300px}.upload-wrap,.right-body{padding:18px}}
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>箱见 · 好食材，先被看清。</title><style>
+:root{
+  --ink:#32363c;--muted:#666b60;--faint:#6e7267;--line:#ece5d6;
+  --grad:linear-gradient(135deg,#e08a4e 0%,#d06b35 55%,#c05a2c 100%);
+  --grad-amber:linear-gradient(135deg,#d9b25e,#c08a2e);
+  --accent:#d06b35;--accent-deep:#a05326;--accent-soft:#fbf1e7;
+  --ease:cubic-bezier(.22,1,.36,1);--spring:cubic-bezier(.34,1.56,.64,1);
+  --fs-2xs:12px;--fs-xs:13px;--fs-sm:14.5px;--fs-md:17px;--fs-lg:20px;--fs-xl:26px;--fs-display:48px;
+}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:16px/1.8 'PingFang SC','Microsoft YaHei',system-ui,sans-serif;-webkit-font-smoothing:antialiased;min-height:100vh;background:linear-gradient(168deg,#fdfaf3 0%,#f9f0df 46%,#f3e5cd 100%) no-repeat;background-size:100% 100%;background-attachment:scroll}
+body::before{content:'';position:fixed;inset:0;background:radial-gradient(860px 480px at 50% -140px,rgba(224,138,78,.16),transparent 70%);pointer-events:none}
+body::after{content:'';position:fixed;left:0;right:0;bottom:-140px;height:360px;background:radial-gradient(62% 100% at 50% 100%,rgba(216,140,74,.10),transparent 72%);pointer-events:none}
+button,input,select{font:inherit;color:inherit}
+select{appearance:none;-webkit-appearance:none;font-size:16px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23a05326' stroke-width='1.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center}
+button{cursor:pointer;border:none;background:none}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #e59c73;outline-offset:3px}
+img{display:block}
+.topstrip{height:4px;background:linear-gradient(90deg,#e8a06a,#d06b35 45%,#b74f2e)}
 
-.model-summary{background:#eef1e7;border:1px solid #dce2d3;border-radius:12px;padding:18px 22px;margin:0 0 24px}.model-heading{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.model-heading h2{font-size:15px;margin:0}.model-heading .badge{background:#fff}.model-status{margin-left:auto;font-size:11px;color:#6d785f}.model-summary details{font-size:12px;margin-top:10px;color:#6a745f}.model-summary summary{cursor:pointer}.model-summary details p{margin-top:8px;font-size:12px}.model-mode{font-size:11px;color:#7d8673;margin-top:6px}#prediction-result:empty{display:none}#prediction-result{border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:18px}#prediction-result h3{font-size:14px;margin:0 0 12px}.candidate-list{padding:0;list-style:none;margin:0}.candidate-list li{display:grid;grid-template-columns:1fr auto;gap:4px 12px;margin:12px 0}.candidate-list strong{font-size:13px;color:var(--orange)}.candidate-list meter{grid-column:1/-1;width:100%;height:9px;accent-color:var(--orange)}.timing{display:flex;gap:14px;font-size:11px;background:#f4f5ed;padding:9px;border-radius:6px;margin-top:15px}.result-note{font-size:10px;margin-top:8px}.prediction-actions{display:flex;gap:15px;justify-content:center}[hidden]{display:none!important}@media(max-width:620px){.model-status{margin-left:0;width:100%}}
-.input-modes{display:flex;gap:8px;padding:16px 24px 0}.input-modes button{border:1px solid #dde2d4;background:#fafbf7;color:#697560;border-radius:7px;padding:8px 18px}.input-modes button[aria-pressed="true"]{background:#29342c;border-color:#29342c;color:white}.camera-pane{padding:24px}.camera-toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0}.camera-view{background:#20271f;border-radius:10px;overflow:hidden;aspect-ratio:16/10;display:grid;place-items:center}.camera-view video{width:100%;height:100%;max-height:400px;object-fit:contain}.camera-status{font-size:12px;color:#526448;margin:12px 0;min-height:2em}.camera-help{font-size:11px;color:#7b8572;line-height:1.9}.camera-help input{vertical-align:middle}.secondary{padding:10px 15px;border:1px solid #bbc6b2;background:#eef2e7;color:#3c5031;border-radius:7px}@media(max-width:620px){.camera-pane{padding:18px}.input-modes{padding:14px 18px 0}.camera-toolbar .primary{padding:10px 14px}}</style></head><body><div class="shell"><aside><div class="brand"><div class="logo">≋</div><div>箱见<small>OVEN VISION</small></div></div><div class="workspace">你的厨房工作台</div><div class="nav"><span>⌘</span> 食材识别</div><div class="side-note"><div class="leaf">♧</div>让每一种食材，<br>都有恰好的火候。<br><br><span style="font-size:10px">DESIGNED FOR YOUR KITCHEN</span></div></aside><main><header class="topbar"><span>工作台 / <strong style="color:#46523f;font-weight:500">食材识别</strong></span><span class="pill"><i class="dot"></i>浏览器食材识别</span></header><section class="hero"><div><div class="eyebrow">A LITTLE HELP. A BETTER MEAL.</div><h1>好食材，从这里开始。</h1><p>上传一张食材图片，为下一次烘烤做好准备。</p></div><div class="hero-number">01 /</div></section><div class="steps"><div class="step active" id="step1"><b>1</b>上传食材图片</div><div class="connector"></div><div class="step" id="step2"><b>2</b>确认食材信息</div><div class="connector"></div><div class="step" id="step3"><b>3</b>准备烘烤</div></div><section class="model-summary" aria-label="当前识别模型"><div class="model-heading"><h2 id="model-name">正在读取模型</h2><span class="badge" id="model-version">—</span><span class="badge" id="model-count">—</span><span class="model-status" id="model-status" role="status">正在读取配置</span><button class="text-button" type="button" id="reload-model" hidden>重试读取模型</button></div><div class="model-mode" id="model-mode"></div><details><summary>查看支持的食材类别</summary><p id="model-classes">正在加载…</p></details></section><div class="grid"><section class="card"><div class="card-head"><h2 id="input-heading">上传食材</h2><span>UPLOAD INGREDIENTS</span></div><div class="input-modes" role="group" aria-label="识别来源"><button type="button" id="input-mode-file" aria-pressed="true">上传图片</button><button type="button" id="input-mode-camera" aria-pressed="false">USB 摄像头</button></div>
-<section id="camera-pane" class="camera-pane" hidden aria-label="摄像头识别"><div class="field"><label for="camera-device">选择摄像头</label><select id="camera-device"><option value="">自动选择（优先 icspring camera）</option></select></div><p class="camera-help" id="camera-devices-note">采集固定 1280×720、JPEG 95%；请连接烤箱 USB，优先使用 icspring camera。</p><div class="camera-toolbar"><button type="button" id="camera-connect" class="primary">连接摄像头</button><button type="button" id="camera-stop" class="text-button" disabled>关闭摄像头</button><button type="button" id="camera-refresh" class="text-button">刷新设备</button></div><div class="camera-view"><video id="camera-video" autoplay muted playsinline aria-label="摄像头实时预览"></video></div><p id="camera-status" class="camera-status" role="status">摄像头尚未连接</p><div class="camera-toolbar"><button type="button" id="camera-snapshot" class="primary" disabled>识别当前画面</button><button type="button" id="camera-continuous" class="secondary" disabled>开始连续识别</button></div><label class="camera-help"><input type="checkbox" id="camera-reconnect" checked> USB 重新插入时，尝试重连上次所选设备</label><p class="camera-help">连续模式在上次识别完成后等待 2 秒再截图；人工选择食材时会暂停。页面进入后台时关闭摄像头。</p><p class="camera-help" id="camera-capture-note">识别结果对应截取的单帧画面，需要人工确认。</p></section><div id="upload-pane" class="upload-wrap"><div class="drop" id="drop"><div class="placeholder"><svg class="upload-icon" viewBox="0 0 100 90" fill="none" aria-hidden="true"><rect x="23" y="12" width="55" height="64" rx="7" transform="rotate(10 23 12)" fill="#e8ecdf"/><rect x="15" y="13" width="57" height="65" rx="7" fill="#fafbf7" stroke="currentColor" stroke-width="1.5"/><circle cx="32" cy="31" r="6" stroke="currentColor" stroke-width="1.5"/><path d="M21 64l15-17 10 10 9-10 12 17" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="73" cy="66" r="16" fill="#f0f2e8" stroke="currentColor" stroke-width="1.5"/><path d="M73 74V59m-6 6 6-6 6 6" stroke="currentColor" stroke-width="1.5"/></svg><h3>把食材图片拖到这里</h3><p>或从电脑中选择一张清晰的图片</p><button class="primary pick" id="pick">＋ 选择文件</button><p class="formats">支持 JPG、PNG、WebP · 单张不超过 10 MB</p></div><img class="preview" id="preview" alt="所选食材图片预览"></div><input type="file" id="file" accept="image/jpeg,image/png,image/webp" hidden><div class="file-bar" id="filebar"><div style="min-width:0"><div class="filename" id="filename"></div><div class="file-size" id="filesize"></div></div><div style="white-space:nowrap"><button class="text-button" id="replace">更换图片</button><button class="text-button" id="remove">移除</button></div></div><div class="error" id="error" role="alert"></div><div class="tips"><span class="info-icon">ⓘ</span><p><strong>一张好图片，让确认更轻松</strong><br>建议使用光线充足、食材完整可见的图片，尽量避免遮挡与复杂背景。</p></div></div></section><section class="card"><div class="card-head"><h2>食材信息</h2><span class="badge">模型识别 · 人工确认</span></div><div class="right-body"><div class="waiting" id="waiting"><div class="waiting-icon">⌕</div><h3>等待你的第一张食材图片</h3><p>上传后，在这里确认食材和状态</p></div><div class="form" id="form"><div class="mini">图片已就绪，请确认以下信息。</div><div class="field"><label for="ingredient">食材名称</label><select id="ingredient"><option value="">正在读取模型类别</option></select></div><div class="field" id="customField" hidden><label for="custom">输入食材名称</label><input id="custom" maxlength="40" placeholder="例如：南瓜"></div><div class="twocol"><div class="field"><label for="weight">重量（克，可选）</label><input id="weight" type="number" min="1" max="50000" placeholder="例如 300"></div><div class="field"><label for="state">食材状态</label><select id="state"><option>冷藏</option><option>冷冻</option><option>常温</option></select></div></div></div><div class="notice">图片仅在当前浏览器内识别，不上传到服务器。模型仅识别单种食材；不确定或不属于支持类别时，请选择相应选项。</div><button class="primary full" id="next" disabled>确认食材信息 <span style="float:right">→</span></button><div class="right-foot">烤箱未连接 · 不会自动启动设备</div><div class="draft" id="draft" aria-live="polite"></div></div></section></div><section class="below"><div class="feature"><span class="n">01</span><div><b>从电脑轻松上传</b><p>点击选择或拖拽，无需手机拍照</p></div></div><div class="feature"><span class="n">02</span><div><b>食材信息由你确认</b><p>补充重量与状态，准备更从容</p></div></div><div class="feature"><span class="n">03</span><div><b>保留对烘烤的掌控</b><p>确认设备与设置，再开始烹饪</p></div></div></section><footer class="footer"><span>箱见 OVEN VISION</span><span>每一餐，都值得用心。</span></footer></main></div><script>
-const $=id=>document.getElementById(id);let objectUrl=null,loadVersion=0;const allowed=['image/jpeg','image/png','image/webp'];
-function clearDraft(){$('draft').style.display='none';$('step3').classList.remove('active')}
-function enable(){$('next').disabled=!objectUrl||!$('ingredient').value||($('ingredient').value==='其他食材'&&!$('custom').value.trim())||!$('weight').checkValidity();clearDraft()}
-function reset(){loadVersion++;if(objectUrl)URL.revokeObjectURL(objectUrl);objectUrl=null;$('preview').removeAttribute('src');$('drop').classList.remove('loaded');$('filebar').style.display='none';$('form').style.display='none';$('waiting').style.display='block';$('file').value='';$('next').disabled=true;$('ingredient').value='';$('custom').value='';$('customField').hidden=true;$('weight').value='';$('state').value='冷藏';$('step2').classList.remove('active');clearDraft();$('error').textContent=''}
-async function load(file){if(!file)return;$('error').textContent='';if(!allowed.includes(file.type)){$('error').textContent='请选择 JPG、PNG 或 WebP 格式的图片。';$('file').value='';return}if(!file.size||file.size>10*1024*1024){$('error').textContent='图片不能为空，且大小需在 10 MB 以内。';$('file').value='';return}const version=++loadVersion;const url=URL.createObjectURL(file);const probe=new Image();probe.src=url;try{await probe.decode()}catch{URL.revokeObjectURL(url);if(version===loadVersion)$('error').textContent='无法读取这张图片，请选择其他图片。';return}if(version!==loadVersion){URL.revokeObjectURL(url);return}if(objectUrl)URL.revokeObjectURL(objectUrl);objectUrl=url;$('preview').src=url;$('drop').classList.add('loaded');$('filebar').style.display='flex';$('filename').textContent=file.name;$('filesize').textContent=(file.size/1024/1024).toFixed(2)+' MB · '+probe.naturalWidth+' × '+probe.naturalHeight;$('waiting').style.display='none';$('form').style.display='block';$('ingredient').value='';$('custom').value='';$('customField').hidden=true;$('weight').value='';$('state').value='冷藏';$('step2').classList.add('active');enable()}
-for(const id of ['pick','replace'])$(id).onclick=()=>$('file').click();$('file').onchange=e=>load(e.target.files[0]);$('remove').onclick=reset;let dragDepth=0;$('drop').addEventListener('dragenter',e=>{e.preventDefault();dragDepth++;$('drop').classList.add('over')});$('drop').addEventListener('dragover',e=>e.preventDefault());$('drop').addEventListener('dragleave',()=>{if(--dragDepth<=0){dragDepth=0;$('drop').classList.remove('over')}});$('drop').addEventListener('drop',e=>{e.preventDefault();dragDepth=0;$('drop').classList.remove('over');if(e.dataTransfer.files.length!==1){$('error').textContent='请一次上传一张食材图片。';return}load(e.dataTransfer.files[0])});window.addEventListener('dragover',e=>e.preventDefault());window.addEventListener('drop',e=>e.preventDefault());$('ingredient').onchange=()=>{$('customField').hidden=$('ingredient').value!=='其他食材';enable()};for(const id of ['weight','custom','state'])$(id).addEventListener('input',enable);$('next').onclick=()=>{if($('next').disabled)return;const name=$('ingredient').value==='其他食材'?$('custom').value.trim():$('ingredient').value;$('draft').textContent='已确认：'+name+'\n'+($('weight').value?$('weight').value+' 克 · ':'')+$('state').value+'\n\n准备烘烤：请参照烤箱说明书或适用食谱设置模式、温度与时间。当前页面尚未生成自动烘烤方案。';$('draft').style.display='block';$('step3').classList.add('active')};window.addEventListener('pagehide',()=>{if(objectUrl)URL.revokeObjectURL(objectUrl)});
-</script><script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.22.0/dist/ort.min.js"></script><script src="./model-contract.js"></script><script src="./browser-model.js"></script><script src="./inference.js"></script><script src="./camera-session.js"></script><script src="./camera.js"></script></body></html>
+/* ---------- topbar ---------- */
+.topbar{display:flex;align-items:center;gap:14px;padding:26px 32px 10px;max-width:900px;margin:0 auto;position:relative;z-index:5}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:var(--fs-lg);letter-spacing:2px}
+.logo{width:38px;height:38px;border-radius:11px;background:var(--grad);color:#fff;display:grid;place-items:center;box-shadow:0 6px 16px rgba(192,90,44,.25)}
+.brand small{font-size:9px;letter-spacing:2.5px;color:var(--faint);font-weight:400;display:block;text-align:left}
+.slogan{color:var(--muted);font-size:var(--fs-xs);margin-left:8px;padding-left:18px;border-left:1px solid var(--line)}
+.top-actions{margin-left:auto;display:flex;gap:4px;align-items:center}
+.top-link{font-size:var(--fs-xs);color:var(--muted);padding:8px 14px;border-radius:999px;display:inline-flex;align-items:center;gap:7px}
+@media(hover:hover){.top-link:hover{background:rgba(255,255,255,.75)}}
+.about-wrap{position:relative}
+#about-btn[aria-expanded="true"]{background:rgba(255,255,255,.85)}
+.about-wrap .pop{position:absolute;right:0;top:46px;width:320px;background:linear-gradient(180deg,#fff,#fff9f0);border-radius:16px;box-shadow:0 16px 44px rgba(110,85,50,.18);padding:18px 20px;text-align:left;font-size:var(--fs-xs);color:var(--muted);z-index:30;line-height:1.65}
+.about-wrap .pop b{color:var(--ink);display:block;margin-bottom:3px}
+.about-wrap .pop p{margin:0 0 10px}
+.about-wrap .pop .classes{color:var(--accent-deep)}
+
+/* ---------- main card ---------- */
+main{max-width:660px;margin:24px auto 56px;padding:0 20px;position:relative;z-index:1}
+.card{background:linear-gradient(178deg,#fffef9 0%,#fff7ea 100%);border-radius:30px;box-shadow:0 16px 50px rgba(120,95,60,.12);padding:54px 52px 50px;text-align:center;min-height:520px;display:flex;flex-direction:column;justify-content:center;position:relative;transition:box-shadow .24s var(--ease)}
+.card.dragover{box-shadow:0 16px 50px rgba(192,90,44,.22),0 0 0 3px rgba(208,107,53,.5)}
+.card.dragover::after{content:'松开，开始识别';position:absolute;inset:14px;border:2px dashed rgba(208,107,53,.45);border-radius:22px;display:grid;place-items:center;font-size:var(--fs-md);font-weight:700;color:var(--accent-deep);background:rgba(255,251,243,.88);animation:breathe 1.5s ease-in-out infinite}
+@keyframes breathe{0%,100%{border-color:rgba(208,107,53,.3)}50%{border-color:rgba(208,107,53,.65)}}
+.stage{display:none;width:100%}
+.stage.on{display:flex;flex-direction:column;align-items:center}
+.stage.leave{animation:sink .12s ease-in both}
+.stage.on.enter .rise{animation:riseIn .22s var(--ease) both;animation-delay:calc(var(--i,0)*40ms)}
+@keyframes sink{to{opacity:0;transform:translateY(-8px)}}
+@keyframes riseIn{from{opacity:0;transform:translateY(12px)}}
+.card h1{font-size:var(--fs-xl);margin:0 0 10px;letter-spacing:1px}
+.card .sub{color:var(--muted);font-size:var(--fs-sm);margin:0 0 34px}
+.cta{background:var(--grad);color:#fff;font-size:var(--fs-md);font-weight:700;border-radius:999px;padding:16px 40px;display:inline-flex;align-items:center;gap:10px;box-shadow:0 10px 26px rgba(192,90,44,.28);transition:transform .15s var(--ease),box-shadow .15s var(--ease)}
+@media(hover:hover){.cta:hover{transform:translateY(-2px)}}
+.cta:active{transform:scale(.97)}
+.cta svg{stroke:#fff}
+.cta-stack{display:flex;flex-direction:column;gap:12px;align-items:center}
+.cta-second{background:linear-gradient(180deg,#fff,#fdf5ec);border:1.5px solid #ecd9c4;color:var(--accent-deep);font-size:var(--fs-sm);font-weight:600;border-radius:999px;padding:12px 32px;display:inline-flex;align-items:center;gap:9px;transition:transform .15s var(--ease)}
+@media(hover:hover){.cta-second:hover{transform:translateY(-2px)}}
+.cta-second svg{stroke:var(--accent-deep)}
+#stage-empty .cta{animation:glow 3s ease-in-out infinite alternate}
+@keyframes glow{from{box-shadow:0 10px 26px rgba(192,90,44,.26)}to{box-shadow:0 12px 34px rgba(192,90,44,.44)}}
+.quiet-link{color:var(--accent-deep);font-size:var(--fs-sm);text-decoration:underline;text-underline-offset:4px;display:inline-flex;gap:7px;align-items:center;background:none}
+@media(hover:hover){.quiet-link:hover{color:#7f3f1c}}
+.sub-cta{border:1.5px solid #ecd9c4;background:linear-gradient(180deg,#fff,#fdf5ec);color:var(--accent-deep);border-radius:999px;padding:9px 22px;font-size:var(--fs-sm);font-weight:600;display:inline-flex;gap:7px;align-items:center;transition:transform .15s var(--ease),border-color .15s var(--ease)}
+@media(hover:hover){.sub-cta:hover{transform:translateY(-2px);border-color:#e0b48f}}
+.sub-cta:active{transform:scale(.96)}
+.privacy-line{margin-top:32px;font-size:var(--fs-xs);color:var(--faint);display:flex;align-items:center;justify-content:center;gap:8px}
+.privacy-line svg{stroke:var(--faint)}
+.err-line{color:#b04a2a;font-size:var(--fs-xs);margin-top:14px;min-height:0}
+#boot-retry{margin-top:4px;font-size:var(--fs-xs)}
+#boot-retry[hidden]{display:none}
+.guide{background:linear-gradient(135deg,#fdf1e4,#fae9d3);border-radius:18px;padding:16px 22px;font-size:var(--fs-xs);color:var(--accent-deep);margin:0 0 30px;display:flex;align-items:center;gap:12px;text-align:left;line-height:1.6;width:100%;transition:opacity .24s var(--ease);box-shadow:0 4px 14px rgba(192,138,46,.08)}
+.guide .txt{flex:1}
+.guide button{color:var(--accent-deep);font-size:var(--fs-xs);font-weight:700;background:linear-gradient(180deg,#fff,#fdf5ec);border-radius:999px;padding:10px 18px;flex:0 0 auto;border:1px solid #ecd9c4}
+
+/* camera */
+.camera-view{width:100%;aspect-ratio:16/9;background:linear-gradient(165deg,#f7ecd8,#efddc0);border-radius:18px;overflow:hidden;display:grid;place-items:center;position:relative;transition:background .3s var(--ease)}
+.camera-view.live{background:#242a22}
+.camera-view video{width:100%;height:100%;object-fit:contain}
+.cam-standby{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#7a5c3a;font-size:var(--fs-xs);pointer-events:none}
+.cam-standby svg{stroke:#a8875c}
+.camera-view.live .cam-standby{display:none}
+.camera-view.alive video{animation:alive .8s var(--ease)}
+@keyframes alive{from{opacity:.3;transform:scale(1.02)}}
+.camera-status{font-size:var(--fs-xs);color:var(--muted);margin:14px 0 6px;min-height:1.6em}
+.camera-row{display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:10px}
+.camera-row select{border:1px solid var(--line);border-radius:999px;padding:9px 34px 9px 16px;background:linear-gradient(180deg,#fff,#fdf5ec);max-width:280px}
+.camera-note{font-size:var(--fs-xs);color:var(--faint);margin-top:10px}
+.camera-scan{position:absolute;inset:0;background:linear-gradient(180deg,transparent 0%,rgba(224,138,78,.18) 48%,transparent 100%);transform:translateY(-100%);pointer-events:none}
+.camera-view.scanning .camera-scan{animation:scan .8s var(--ease) 1}
+@keyframes scan{to{transform:translateY(100%)}}
+.check-label{font-size:var(--fs-xs);color:var(--muted);display:inline-flex;gap:8px;align-items:center;cursor:pointer;user-select:none}
+.check-label input{appearance:none;-webkit-appearance:none;width:36px;height:20px;border-radius:999px;background:#e5d8c0;position:relative;cursor:pointer;transition:background .18s var(--ease);flex:0 0 auto;margin:0}
+.check-label input::after{content:'';position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(90,70,40,.35);transition:left .18s var(--ease)}
+.check-label input:checked{background:var(--accent)}
+.check-label input:checked::after{left:18px}
+.check-label input:disabled{opacity:.45;cursor:not-allowed}
+.check-label input:focus-visible{outline:3px solid #e59c73;outline-offset:3px;box-shadow:none;border-color:transparent}
+
+/* busy */
+.photo{width:auto;max-width:100%;max-height:300px;object-fit:contain;border-radius:20px;margin:0 auto 30px}
+.busy-photo-wrap{position:relative;width:100%}
+.thinking{font-size:var(--fs-lg);font-weight:600;margin:0 0 18px}
+.track{width:240px;height:6px;background:#ece4d2;border-radius:99px;overflow:hidden}
+.track i{display:block;height:100%;width:8%;background:var(--grad);border-radius:99px;transition:width .4s var(--ease)}
+.track-note{font-size:var(--fs-xs);color:var(--faint);margin-top:10px}
+
+/* result */
+.guess-lead{color:var(--muted);font-size:var(--fs-md);margin:0 0 6px}
+.guess-row{display:flex;align-items:center;justify-content:center;gap:12px}
+.guess{font-size:var(--fs-display);font-weight:800;letter-spacing:3px;margin:0 0 20px;line-height:1.2}
+.guess.pop{animation:popIn .3s var(--spring) both}
+@keyframes popIn{from{opacity:0;transform:translateY(10px) scale(.94)}}
+.manual-tag{font-size:var(--fs-2xs);font-weight:700;color:var(--accent-deep);background:var(--accent-soft);border-radius:999px;padding:4px 12px;letter-spacing:1px}
+.meter{display:flex;flex-direction:column;align-items:center;gap:8px;margin-bottom:22px}
+.meter .bar{width:200px;height:6px;background:#ece4d2;border-radius:99px;overflow:hidden}
+.meter .bar i{display:block;height:100%;width:0;background:var(--grad);border-radius:99px;transition:width .4s var(--ease)}
+.meter.unsure .bar i{background:var(--grad-amber)}
+.meter span{font-size:var(--fs-sm);font-weight:600;color:var(--accent-deep)}
+.meter.unsure span{color:#8a6016}
+.others{margin:0 auto 6px;color:var(--muted);font-size:var(--fs-xs);width:auto}
+.others summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:6px;padding:11px 4px}
+.others summary::-webkit-details-marker{display:none}
+.others summary::before{content:'▸ ';transition:transform .18s var(--ease);display:inline-block}
+.others[open] summary::before{transform:rotate(90deg)}
+.other-chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.other-chip{background:linear-gradient(180deg,#fff,#fdf5ec);border:1.5px solid #ecd9c4;color:var(--accent-deep);border-radius:999px;padding:7px 18px;font-size:var(--fs-sm);font-weight:600;transition:transform .15s var(--ease)}
+@media(hover:hover){.other-chip:hover{transform:translateY(-2px)}}
+.cta.confirm{font-size:var(--fs-md);padding:16px 46px;margin-top:20px}
+.links-row{display:flex;gap:20px;justify-content:center;margin-top:16px;flex-wrap:wrap}
+.panel{width:100%;max-width:420px;display:grid;grid-template-rows:0fr;transition:grid-template-rows .24s var(--ease);margin:0 auto}
+.panel.open{grid-template-rows:1fr}
+.panel>.inner{overflow:hidden}
+.panel-box{background:linear-gradient(180deg,#faf4e9,#f7eddd);border-radius:16px;padding:18px 20px;margin-top:16px;text-align:left;font-size:var(--fs-sm)}
+.panel-box label{display:block;font-size:var(--fs-xs);color:var(--muted);margin-bottom:6px}
+.panel-box input{width:100%;border:1px solid var(--line);border-radius:12px;padding:11px 14px;background:linear-gradient(180deg,#fff,#fdf8f0)}
+.panel-box select{width:100%;border:1px solid var(--line);border-radius:12px;padding:11px 34px 11px 14px;background:linear-gradient(180deg,#fff,#fdf8f0)}
+.panel-box .two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.fb-title{font-weight:700;font-size:var(--fs-xs);margin-bottom:10px}
+.fb-opts{display:flex;gap:8px;margin-bottom:10px}
+.fb-opts button{border:1.5px solid #e5d3b8;background:linear-gradient(180deg,#fff,#fdf8f0);border-radius:999px;padding:12px 18px;font-size:var(--fs-xs);transition:all .15s var(--ease)}
+.fb-opts button.on{border-color:var(--accent);color:var(--accent-deep);background:linear-gradient(135deg,#fbe9d8,#f8ddc2)}
+.fb-send{background:var(--grad);color:#fff;border-radius:999px;padding:9px 24px;font-size:var(--fs-xs);font-weight:700}
+
+/* done */
+.check-orb{width:74px;height:74px;border-radius:50%;background:var(--grad);display:grid;place-items:center;margin:0 auto 24px;box-shadow:0 10px 26px rgba(192,90,44,.25)}
+.check-orb svg{stroke:#fff}
+.check-orb.animate{animation:popIn .3s var(--spring) both}
+.check-orb.animate path{stroke-dasharray:20;stroke-dashoffset:20;animation:draw .18s ease-out .15s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.done-line{font-size:var(--fs-xl);font-weight:800;margin:0 0 8px}
+.done-sub{color:var(--muted);font-size:var(--fs-sm);margin:0 0 32px}
+.done-photo{width:88px;height:88px;object-fit:cover;border-radius:20px;border:3px solid #fff;box-shadow:0 8px 20px rgba(120,95,60,.18);margin:0 auto 18px}
+.done-photo[hidden]{display:none}
+.done-fix-row{margin-top:16px}
+/* 快速模式（自动保存，今日有效） */
+.quick-line{margin-top:14px}
+.quick-line[hidden]{display:none}
+.autosave-note{color:var(--accent-deep)}
+.quick-row{display:flex;align-items:center;gap:12px;margin-top:14px;font-size:var(--fs-xs);color:var(--muted);text-align:left}
+.quick-row span{flex:1}
+.quick-mini{flex:0 0 auto;border:1px solid #ecd9c4;background:linear-gradient(180deg,#fff,#fdf5ec);border-radius:999px;padding:6px 16px;font-size:12.5px;color:var(--accent-deep);font-weight:600;cursor:pointer;transition:border-color .15s var(--ease),transform .15s var(--ease)}
+.quick-mini:hover{border-color:#e0b48f;transform:translateY(-1px)}
+.quick-mini:active{transform:scale(.95)}
+
+/* ---------- history ---------- */
+.history{margin-top:34px;text-align:left}
+.history .hd{display:flex;align-items:center;gap:10px;padding:0 6px;margin-bottom:14px}
+.history .hd b{font-size:var(--fs-sm)}
+.history .hd .ops{margin-left:auto;display:flex;gap:16px;font-size:var(--fs-xs)}
+.history .hd .ops button{color:var(--accent-deep);text-decoration:underline;text-underline-offset:3px;padding:14px 2px}
+.chips{display:flex;gap:9px;flex-wrap:wrap}
+.chip{background:linear-gradient(180deg,#fff,#fdf5ea);border:1px solid #f0e7d6;border-radius:999px;padding:8px 16px;font-size:var(--fs-xs);display:inline-flex;align-items:center;gap:8px;box-shadow:0 3px 10px rgba(120,95,60,.07)}
+.chip .t{color:var(--faint);font-size:var(--fs-2xs)}
+.dot{width:7px;height:7px;border-radius:50%;display:inline-block}
+.dot.ok{background:var(--grad)}
+.dot.unsure{background:#c08a2e}
+.dot.manual{background:#b9b2a2}
+.chip.new{animation:chipIn .24s var(--ease) both,outlinePulse 1.6s ease-out .24s 1}
+@keyframes chipIn{from{opacity:0;transform:translateX(14px)}}
+@keyframes outlinePulse{0%{box-shadow:0 0 0 3px rgba(208,107,53,.45)}100%{box-shadow:0 0 0 3px rgba(208,107,53,0)}}
+.chips .empty{color:var(--faint);font-size:var(--fs-xs);padding:6px 2px}
+.chart{background:linear-gradient(180deg,#fff,#fdf5ea);border:1px solid #f0e7d6;border-radius:18px;padding:20px 24px;margin-top:18px}
+.chart .ct{font-size:var(--fs-xs);color:var(--muted);margin-bottom:12px}
+.chart .row{display:grid;grid-template-columns:64px 1fr 48px;gap:12px;align-items:center;margin-bottom:9px;font-size:var(--fs-xs)}
+.chart .row:last-child{margin-bottom:0}
+.chart .bar{height:8px;background:#f1e9d8;border-radius:99px;overflow:hidden}
+.chart .bar i{display:block;height:100%;width:0;background:var(--grad);border-radius:99px;transition:width .4s var(--ease)}
+.chart .n{color:var(--faint);font-size:var(--fs-xs);text-align:right}
+
+/* ---------- footer ---------- */
+footer{max-width:660px;margin:0 auto 56px;padding:0 20px;text-align:center;color:var(--faint);font-size:var(--fs-xs);position:relative;z-index:1}
+footer details{text-align:left;background:linear-gradient(180deg,#fff,#fdf5ea);border:1px solid #f0e7d6;border-radius:14px;padding:13px 19px;margin-bottom:16px;color:var(--muted)}
+footer summary{cursor:pointer;color:var(--muted);font-size:var(--fs-xs);list-style:none;display:inline-flex;align-items:center;gap:8px}
+footer summary::-webkit-details-marker{display:none}
+footer summary::before{content:'▸ ';transition:transform .18s var(--ease);display:inline-block}
+footer details[open] summary::before{transform:rotate(90deg)}
+footer details p{margin:8px 0 0;line-height:1.75}
+
+/* ---------- dialog & toast ---------- */
+dialog{width:min(92vw,460px);border:none;border-radius:20px;padding:30px 32px;background:linear-gradient(178deg,#fffef9,#fff7ea);color:var(--ink);box-shadow:0 24px 60px rgba(80,60,35,.3)}
+dialog::backdrop{background:rgba(50,42,32,.4)}
+dialog h2{margin:0 0 6px;font-size:var(--fs-lg)}
+dialog .steps{margin:14px 0 4px;padding:0;list-style:none;counter-reset:s}
+dialog .steps li{counter-increment:s;display:flex;gap:12px;margin-bottom:10px;font-size:var(--fs-sm);color:var(--muted);text-align:left}
+dialog .steps li::before{content:counter(s);flex:0 0 24px;width:24px;height:24px;border-radius:50%;background:var(--grad);color:#fff;font-size:var(--fs-xs);font-weight:700;display:grid;place-items:center}
+dialog .tips{font-size:var(--fs-xs);color:var(--muted);background:linear-gradient(135deg,#fdf1e4,#fae9d3);border-radius:14px;padding:12px 16px;margin:14px 0;text-align:left;line-height:1.7}
+dialog .dialog-foot{display:flex;justify-content:flex-end;margin-top:8px}
+#toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,8px);background:#3a2b1c;color:#fff;font-size:var(--fs-sm);border-radius:999px;padding:11px 24px;opacity:0;pointer-events:none;transition:opacity .24s var(--ease),transform .24s var(--ease);z-index:50}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 动效 v2 ---------- */
+/* 品牌蒸汽（logo 唯一的待机动画） */
+.logo .steam1,.logo .steam2{animation:steam 3.2s ease-in-out infinite;transform-origin:center}
+.logo .steam2{animation-delay:1.3s}
+@keyframes steam{0%,100%{transform:translateY(0);opacity:1}50%{transform:translateY(-1.8px);opacity:.5}}
+/* 环境光：两团贴边柔光缓慢呼吸（无边缘形状，读作「光」而非「斑点」） */
+.bg-fx{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.bg-fx .wash{position:absolute;will-change:transform,opacity}
+.bg-fx .wA{width:1200px;height:1200px;left:-430px;top:-480px;background:radial-gradient(circle,rgba(224,138,78,.13),rgba(224,138,78,.05) 42%,transparent 68%);animation:washA 34s ease-in-out infinite alternate}
+.bg-fx .wB{width:1400px;height:1400px;right:-540px;bottom:-580px;background:radial-gradient(circle,rgba(216,172,88,.11),rgba(216,172,88,.04) 45%,transparent 70%);animation:washB 42s ease-in-out infinite alternate}
+@keyframes washA{0%{transform:translate(0,0);opacity:.72}100%{transform:translate(46px,30px);opacity:1}}
+@keyframes washB{0%{transform:translate(0,0);opacity:1}100%{transform:translate(-40px,-26px);opacity:.7}}
+/* 纸面颗粒：极淡静态噪点，让背景像纸上的光 */
+.bg-fx::after{content:'';position:absolute;inset:0;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.42 0 0 0 0 0.30 0 0 0 0 0.16 0 0 0 0.6 0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")
+body::before{animation:glowPulse 9s ease-in-out infinite}
+@keyframes glowPulse{0%,100%{opacity:.8}50%{opacity:1}}
+/* v2.1 页面动态强化 */
+.topstrip{background:linear-gradient(90deg,#e8a06a,#d06b35 30%,#b74f2e 55%,#e8a06a);background-size:200% 100%;animation:stripFlow 9s linear infinite}
+@keyframes stripFlow{from{background-position:0% 0}to{background-position:100% 0}}
+.card{animation:cardFloat 6s ease-in-out infinite alternate}
+.card:has(#stage-result.on){animation-play-state:paused}
+@keyframes cardFloat{from{transform:translateY(0)}to{transform:translateY(-5px)}}
+.logo{animation:logoPulse 5s ease-in-out infinite}
+@keyframes logoPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.meter .bar{position:relative}
+.meter .bar::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent 20%,rgba(255,255,255,.55) 50%,transparent 80%);transform:translateX(-120%);animation:barSheen 2.2s ease-in-out infinite}
+@keyframes barSheen{to{transform:translateX(120%)}}
+.check-orb.animate{animation:popIn .3s var(--spring) both,orbPulse 2.4s ease-in-out .5s infinite alternate}
+@keyframes orbPulse{from{box-shadow:0 10px 26px rgba(192,90,44,.25)}to{box-shadow:0 16px 40px rgba(192,90,44,.5)}}
+/* 主按钮：悬浮高光扫过 */
+.cta,.fb-send{position:relative;overflow:hidden}
+.cta::after,.fb-send::after{content:'';position:absolute;top:-45%;bottom:-45%;left:-72%;width:44%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-18deg);transition:transform .6s var(--ease);pointer-events:none}
+@media(hover:hover){.cta:hover::after,.fb-send:hover::after{transform:skewX(-18deg) translateX(420%)}}
+/* 按钮里的图标微动作 */
+.cta svg,.cta-second svg,.fb-send svg{transition:transform .18s var(--ease)}
+@media(hover:hover){.cta:hover svg{transform:translateY(-1px) scale(1.06)}}
+@media(hover:hover){.cta-second:hover svg{transform:rotate(-8deg)}}
+/* 轻量按压反馈 */
+.top-link{transition:background .15s var(--ease),transform .15s var(--ease)}
+.top-link:active,.quiet-link:active,.other-chip:active,.fb-opts button:active{transform:scale(.95)}
+.quiet-link{transition:color .15s var(--ease),transform .15s var(--ease)}
+/* 识别中：照片缓慢呼吸 + 进度条流光 + 思考文案脉动 */
+#stage-busy .photo{animation:kenburns 2.4s ease-in-out infinite alternate}
+@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.035)}}
+.thinking{animation:thinkPulse 2s ease-in-out infinite}
+@keyframes thinkPulse{0%,100%{opacity:1}50%{opacity:.72}}
+.track{position:relative}
+.track::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent 20%,rgba(255,255,255,.55) 50%,transparent 80%);transform:translateX(-110%);animation:sheen 1.5s ease-in-out infinite;pointer-events:none}
+@keyframes sheen{to{transform:translateX(110%)}}
+/* 结果照片：悬浮微放大 */
+#stage-result .photo{transition:transform .3s var(--ease)}
+@media(hover:hover){#stage-result .photo:hover{transform:scale(1.015)}}
+/* 折叠面板内容随面板淡入 */
+.panel .panel-box{opacity:0;transform:translateY(-8px);transition:opacity .2s var(--ease) .06s,transform .2s var(--ease) .06s}
+.panel.open .panel-box{opacity:1;transform:none}
+/* 输入框聚焦柔光环 */
+.panel-box select,.panel-box input,.camera-row select{transition:border-color .15s var(--ease),box-shadow .15s var(--ease)}
+input:focus-visible,select:focus-visible{outline:none;border-color:#e59c73;box-shadow:0 0 0 3px rgba(224,138,78,.22)}
+/* 弹窗入场 */
+dialog[open]{animation:dialogIn .22s var(--ease) both}
+@keyframes dialogIn{from{opacity:0;transform:translateY(10px) scale(.98)}}
+dialog[open]::backdrop{animation:backdropIn .22s ease both}
+@keyframes backdropIn{from{opacity:0}}
+
+@media(max-width:640px){
+  .topbar{padding:18px 18px 6px;flex-wrap:wrap}
+  .slogan{display:none}
+  main{padding:0 14px}
+  .card{padding:34px 22px 32px;min-height:420px;border-radius:24px}
+  .card h1{font-size:22px}
+  .guess{font-size:38px}
+  .photo{max-height:220px}
+  .check-orb{width:60px;height:60px}
+  .links-row{gap:12px}
+  .about-wrap .pop{width:min(320px,88vw)}
+  .done-photo{width:72px;height:72px}
+  .camera-row select{max-width:100%}
+}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style></head><body>
+<div class="topstrip"></div>
+<div class="bg-fx" aria-hidden="true"><i class="wash wA"></i><i class="wash wB"></i></div>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="logo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><g class="steam1"><path d="M4 9c2-2.5 4-2.5 6 0s4 2.5 6 0" stroke-linecap="round"/></g><g class="steam2"><path d="M4 14c2-2.5 4-2.5 6 0s4 2.5 6 0" stroke-linecap="round"/></g></svg></div>
+    <div>箱见<small>OVEN VISION</small></div>
+  </div>
+  <div class="slogan">好食材，先被看清。</div>
+  <div class="top-actions">
+    <div class="about-wrap">
+      <button type="button" class="top-link" id="about-btn" aria-expanded="false" aria-controls="about-pop"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v5" stroke-linecap="round"/><circle cx="12" cy="8" r=".5" fill="currentColor"/></svg>关于识别</button>
+      <div class="pop" id="about-pop" hidden>
+        <p><b>可识别 <span id="pop-count">14</span> 种食材</b><span class="classes" id="pop-classes">加载中…</span></p>
+        <p><b>照片不上网</b>识别在你这台电脑上完成，照片不会被保存或外传。</p>
+        <p><b>技术参数</b><span id="pop-tech">模型信息读取中…</span></p>
+      </div>
+    </div>
+    <button type="button" class="top-link" id="help-btn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.2a2.6 2.6 0 0 1 5 .8c0 1.6-2.4 2-2.4 3.4" stroke-linecap="round"/><circle cx="12" cy="16.6" r=".5" fill="currentColor"/></svg>怎么用</button>
+  </div>
+</header>
+
+<main>
+  <section class="card" id="card">
+
+    <!-- 空态 -->
+    <div class="stage on" id="stage-empty">
+      <div class="guide rise" id="guide" style="--i:0">
+        <div class="txt"><b>使用流程</b> 选一张照片 → 自动识别 → 确认保存。</div>
+        <button type="button" id="guide-ok">知道了</button>
+      </div>
+      <h1 class="rise" style="--i:1">拍一张食材照片</h1>
+      <p class="sub rise" style="--i:2">拍照或从相册选择，自动识别</p>
+      <div class="cta-stack rise" style="--i:3">
+        <button type="button" class="cta" id="pick"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 8h3.2L9 5.8h6L16.8 8H20v11H4z" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.4"/></svg>选张食材照片</button>
+        <button type="button" class="cta-second" id="shoot"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="13" rx="3"/><circle cx="12" cy="12.5" r="3.4"/><path d="M9 6l1.2-2h3.6L15 6"/></svg>用摄像头拍一张</button>
+      </div>
+      <div class="err-line" id="err-empty" role="alert"></div>
+      <button type="button" class="quiet-link" id="boot-retry" hidden>重新加载模型</button>
+      <div class="privacy-line rise" style="--i:4"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>照片只在你这台电脑上处理，不会传到网上</div>
+    </div>
+
+    <!-- 摄像头 -->
+    <div class="stage" id="stage-camera">
+      <div class="camera-view rise" id="camera-view" style="--i:0"><video id="camera-video" autoplay muted playsinline aria-label="摄像头实时预览"></video><div class="cam-standby"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="3" y="6" width="18" height="13" rx="3"/><circle cx="12" cy="12.5" r="3.4"/><path d="M9 6l1.2-2h3.6L15 6"/></svg><span>连接后，画面会出现在这里</span></div><div class="camera-scan"></div></div>
+      <p class="camera-status rise" id="camera-status" role="status" style="--i:1">摄像头尚未连接</p>
+      <div class="camera-row rise" style="--i:2">
+        <select id="camera-device" aria-label="选择摄像头"><option value="">自动选择（优先 icspring camera）</option></select>
+        <button type="button" class="cta-second" id="camera-connect">连接摄像头</button>
+      </div>
+      <p class="camera-note rise" id="camera-note" style="--i:3">采集 1280×720 · JPEG 95%；首次使用需在浏览器提示中允许访问。</p>
+      <div class="camera-row rise" style="--i:4">
+        <button type="button" class="cta" id="camera-snapshot" disabled><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 8h3.2L9 5.8h6L16.8 8H20v11H4z" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.4"/></svg>拍一张并识别</button>
+        <label class="check-label"><input type="checkbox" id="camera-continuous" disabled> 连续识别</label>
+        <button type="button" class="quiet-link" id="camera-close">关闭摄像头</button>
+      </div>
+    </div>
+
+    <!-- 识别中 -->
+    <div class="stage" id="stage-busy">
+      <div class="busy-photo-wrap rise" style="--i:0"><img class="photo" id="busy-photo" alt="正在识别的照片"></div>
+      <p class="thinking rise" style="--i:1" id="busy-text">正在准备…</p>
+      <div class="track rise" style="--i:2"><i id="busy-bar"></i></div>
+      <div class="track-note rise" style="--i:3">识别在你这台电脑上进行，照片不会上传</div>
+    </div>
+
+    <!-- 结果 -->
+    <div class="stage" id="stage-result">
+      <img class="photo rise" id="result-photo" alt="识别的照片" style="--i:0;max-height:200px">
+      <p class="guess-lead rise" style="--i:1" id="guess-lead">最可能是——</p>
+      <div class="guess-row rise" style="--i:2"><div class="guess" id="guess-name">…</div><span class="manual-tag" id="manual-tag" hidden>已人工确认</span></div>
+      <div class="meter rise" id="meter" style="--i:3"><div class="bar"><i id="meter-bar"></i></div><span id="meter-text"></span></div>
+      <p class="track-note autosave-note rise" id="autosave-note" style="--i:4" hidden>已自动保存 · 已存入最近的记录</p>
+      <details class="others rise" id="others" style="--i:5"><summary>其他可能</summary><div class="other-chips" id="others-list"></div></details>
+      <button type="button" class="cta confirm rise" id="confirm" style="--i:5"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>确认</button>
+      <div class="links-row rise" style="--i:6">
+        <button type="button" class="sub-cta" id="link-fix">不对，改一下</button>
+        <button type="button" class="quiet-link" id="link-more">补充重量和状态</button>
+        <button type="button" class="quiet-link" id="link-feedback">认错了？反馈一下</button>
+      </div>
+      <div class="quick-line rise" id="quick-line-result" style="--i:7" hidden><button type="button" class="quiet-link" id="quick-start">快速模式：自动保存，今日有效</button></div>
+      <div class="panel" id="panel-fix"><div class="inner"><div class="panel-box">
+        <label for="fix-select">实际是——</label>
+        <select id="fix-select"><option value="">请选择</option></select>
+        <div id="fix-custom-wrap" hidden style="margin-top:10px"><label for="fix-custom">手动输入食材名</label><input type="text" id="fix-custom" placeholder="比如：冬瓜"></div>
+      </div></div></div>
+      <div class="panel" id="panel-more"><div class="inner"><div class="panel-box">
+        <div class="two">
+          <div><label for="weight">重量（克，可不填）</label><input type="number" id="weight" min="0" max="100000" placeholder="比如 300"></div>
+          <div><label for="state">状态</label><select id="state"><option>冷藏</option><option>冷冻</option><option>常温</option></select></div>
+        </div>
+      </div></div></div>
+      <div class="panel" id="panel-feedback"><div class="inner"><div class="panel-box">
+        <div class="fb-title">哪里不对？</div>
+        <div class="fb-opts"><button type="button" class="on" data-fb="认错了">认错了</button><button type="button" data-fb="把握度不准">把握度不准</button></div>
+        <input type="text" id="fb-note" placeholder="想多说两句（可不填）" style="margin-bottom:10px">
+        <button type="button" class="fb-send" id="fb-send">提交反馈</button>
+      </div></div></div>
+    </div>
+
+    <!-- 已记录 -->
+    <div class="stage" id="stage-done">
+      <img class="done-photo rise" id="done-photo" alt="刚记录的照片" style="--i:0" hidden>
+      <div class="check-orb" id="check-orb"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <p class="done-line rise" style="--i:1">已保存</p>
+      <p class="done-sub rise" id="done-sub" style="--i:2"></p>
+      <button type="button" class="cta rise" id="again" style="--i:3"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5v5h5" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.5 10a8 8 0 1 1-1 5" stroke-linecap="round"/></svg>再来一张</button>
+      <div class="rise done-fix-row" style="--i:4"><button type="button" class="quiet-link" id="done-fix">认错了？改一下这条记录</button></div>
+      <div class="quick-line rise" id="quick-line-done" style="--i:5" hidden><button type="button" class="quiet-link" id="quick-start2">快速模式：自动保存并跳过本页，今日有效</button></div>
+    </div>
+
+  </section>
+
+  <!-- 最近的记录 -->
+  <section class="history">
+    <div class="hd">
+      <b>最近的记录</b>
+      <div class="ops"><button type="button" id="export-csv">导出 CSV</button><button type="button" id="clear-records">清空</button></div>
+    </div>
+    <div class="chips" id="chips"></div>
+    <div class="chart" id="chart" hidden><div class="ct" id="chart-title"></div><div id="chart-rows"></div></div>
+  </section>
+</main>
+
+<footer>
+  <details>
+    <summary>关于识别 · 性能与隐私说明</summary>
+    <p id="footer-tech"></p>
+  </details>
+  箱见 OVEN VISION · 每一次识别，都留在你的设备上。
+</footer>
+
+<dialog id="help-dialog">
+  <h2>怎么用</h2>
+  <ol class="steps">
+    <li>选一张食材照片（或开摄像头拍一张）。</li>
+    <li>自动识别，给出最可能的类别。</li>
+    <li>结果对了就点「确认」；不对就「改一下」——记录会留在页面下方。</li>
+  </ol>
+  <div class="quick-row"><span id="quick-row-label">快速模式</span><button type="button" class="quick-mini" id="quick-row-btn">今日开启</button></div>
+  <div class="tips"><b>拍得更准的小贴士</b><br>光线亮一点 · 食材放画面中间 · 一次拍一种 · 别离太远</div>
+  <p style="font-size:var(--fs-xs);color:var(--faint);margin:0">照片只在你这台电脑上处理，不会传到网上。</p>
+  <div class="dialog-foot"><button type="button" class="cta-second" id="help-close">知道了</button></div>
+</dialog>
+
+<div id="toast" role="status"></div>
+<input type="file" id="file-input" accept="image/jpeg,image/png,image/webp" hidden>
+</body><script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.22.0/dist/ort.min.js"></script><script src="./model-contract.js"></script><script src="./browser-model.js"></script><script src="./inference.js"></script><script src="./camera-session.js"></script></html>
