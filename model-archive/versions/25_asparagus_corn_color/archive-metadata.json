@@ -1,0 +1,60 @@
+{
+  "id": "25_asparagus_corn_color",
+  "title": "半截芦笋224 · 玉米色彩增强",
+  "status": "experimental",
+  "trained": true,
+  "parent_version": "21_asparagus_half",
+  "initialization": "21_asparagus_half",
+  "initialization_sha256": "e2e6c3199fba10dc3ab52df6159f7043b9f05b529aa1009dc5ba1856d7102460",
+  "run_id": "corn_color_dual_20261129",
+  "directory": "versions/25_asparagus_corn_color",
+  "source_directory": "code",
+  "checkpoint": "versions/25_asparagus_corn_color/model.pt",
+  "checkpoint_sha256": "d700078a0f73c0f3a98f4e034a40091569b3df80cd2b9e8d4b8e6f486f0a94f9",
+  "checkpoint_bytes": 6262679,
+  "model_name": "mobilenet_v3_small",
+  "class_names": [
+    "南瓜",
+    "吐司",
+    "牛排",
+    "玉米",
+    "西兰花",
+    "鸡翅",
+    "芦笋",
+    "培根",
+    "三文鱼",
+    "整鸡",
+    "土豆",
+    "香肠",
+    "薯条",
+    "可颂"
+  ],
+  "class_count": 14,
+  "image_size": 224,
+  "best_epoch": 20,
+  "epochs": 20,
+  "validation_accuracy": 0.9792746113989638,
+  "validation_loss": 0.2038456832729473,
+  "preprocessing": {
+    "resize_mode": "letterbox",
+    "mean": [
+      0.48500001430511475,
+      0.4560000002384186,
+      0.4059999883174896
+    ],
+    "std": [
+      0.2290000021457672,
+      0.2240000069141388,
+      0.22499999403953552
+    ]
+  },
+  "variant": "raw",
+  "result_summary": "原验证 189/193，原开发测试 164/167，现场参考 1/3。",
+  "real_oven_acceptance": "reused_development_sets_not_new_blind_acceptance",
+  "board_acceptance": "not_verified",
+  "delivery_archive": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+  "delivery_archive_sha256": "abe369b9978b58f98c5529965f5192eb23b8b75aaa1b438633d8e509caa3d711",
+  "arm": "half_asparagus",
+  "test_scored": true,
+  "shared_experiment_directory": "experiments/corn_color_dual_20261129"
+}

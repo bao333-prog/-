@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "epochs": 20,
+  "seconds": 740.3385503000027,
+  "checkpoint": "PROJECT_ROOT\\runs\\seg_ratio_dual_20261201\\A224_S50\\training\\best.pt",
+  "checkpoint_sha256": "f3be3dfb15420616a4bb833bfad3560e4bae0cdb5fd857638ec1722c84cfe5a6",
+  "sample_reads": 112000,
+  "test_used_for_selection": false,
+  "optimizer_new_at_epoch0": true,
+  "other_arm_learned_state_used": false,
+  "arm": "A224_S50",
+  "parent_sha256": "f3084bc947d30ed8c68e7cfaa443c7ec0a77c94db265322d2ff35f0115fd8ed3",
+  "ratio": 50,
+  "input_contract_sha256": "3c85491f40051a682aaf421541b5a350ddd3a1e75dc059da35bbea5084acc89b",
+  "training_contract_sha256": "19904db3851ec19b7658afd155eaaeb2ae86ee53490cfc1fc82d82beee0d01b9"
+}

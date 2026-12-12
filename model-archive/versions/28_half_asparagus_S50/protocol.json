@@ -1,0 +1,19 @@
+{
+  "parent": "half_asparagus",
+  "parent_sha256": "e2e6c3199fba10dc3ab52df6159f7043b9f05b529aa1009dc5ba1856d7102460",
+  "ratio": 50,
+  "reads_per_class_epoch": 400,
+  "target_masked_reads_epoch": 200,
+  "target_original_reads_epoch": 200,
+  "paired_family_reads_epoch": 300,
+  "common_sampling_plan": "PROJECT_ROOT\\runs\\seg_ratio_dual_20261201\\sampling_plan.npz",
+  "sampling_key": "S50",
+  "actual_ratio_requires_custom_sampler": true,
+  "optimizer_new": true,
+  "shared_stop_across_six": true,
+  "image_size": 224,
+  "augmentation": "oven_geometry",
+  "training_started": false,
+  "allowed_to_train": false,
+  "pending": "user_preview_review_and_training_worker_preflight"
+}

@@ -1,0 +1,8 @@
+{
+  "path": "PROJECT_ROOT\\runs\\shuju70_s30_20261202\\training\\best.pt",
+  "sha256": "0258a5977b4d88f33e86d6014e0dc60a36d512b63e3ab7f9a64ce7c2f15884c4",
+  "epoch": 13,
+  "parent_sha256": "624d7d3bd14cc79bdbddbf93d3566c7927da6ff76670f072ea944c9d1cbf0133",
+  "validation_correct": 188,
+  "validation_loss": 0.20132072872139628
+}

@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "epochs": 20,
+  "seconds": 758.6538337999991,
+  "checkpoint": "PROJECT_ROOT\\runs\\seg_ratio_dual_20261201\\half_asparagus_S70\\training\\best.pt",
+  "checkpoint_sha256": "061e16fd47bd05e877b7f3e891254a8d65d60d17c87d868e88fb8379054050d3",
+  "sample_reads": 112000,
+  "test_used_for_selection": false,
+  "optimizer_new_at_epoch0": true,
+  "other_arm_learned_state_used": false,
+  "arm": "half_asparagus_S70",
+  "parent_sha256": "e2e6c3199fba10dc3ab52df6159f7043b9f05b529aa1009dc5ba1856d7102460",
+  "ratio": 70,
+  "input_contract_sha256": "3c85491f40051a682aaf421541b5a350ddd3a1e75dc059da35bbea5084acc89b",
+  "training_contract_sha256": "19904db3851ec19b7658afd155eaaeb2ae86ee53490cfc1fc82d82beee0d01b9"
+}

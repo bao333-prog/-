@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-12",
+  "base_commit": "0e107f16de9b3b32dc621aa137ea7289777029ca",
+  "account": "DRderder-dudulu",
+  "new_trained_versions": 9,
+  "total_trained_versions": 33,
+  "removed_for_rollback": [
+    "23_geometry_B320_ema"
+  ],
+  "current_selected_version": null,
+  "latest_archived_version": "33_half_asparagus_S30_plus280",
+  "source_images_uploaded": false,
+  "food_test_scored": false,
+  "training_performed": false,
+  "source_weight_sha256": {
+    "25_asparagus_corn_color": "d700078a0f73c0f3a98f4e034a40091569b3df80cd2b9e8d4b8e6f486f0a94f9",
+    "26_A224_corn_color": "eaa6fe38b84320afed6995e3f428bd8e14692d81f60c5789fab7baa5138fa463",
+    "27_half_asparagus_S30": "624d7d3bd14cc79bdbddbf93d3566c7927da6ff76670f072ea944c9d1cbf0133",
+    "28_half_asparagus_S50": "7acc50dd13948d73e4ef7056acae47989fe30a54e88b9b442927e3ca58aa9410",
+    "29_half_asparagus_S70": "061e16fd47bd05e877b7f3e891254a8d65d60d17c87d868e88fb8379054050d3",
+    "30_A224_S30": "edac833be93bf9c39e281e02ef3ec2c26401892f23f7e8b412e97754ee0ce4d6",
+    "31_A224_S50": "f3be3dfb15420616a4bb833bfad3560e4bae0cdb5fd857638ec1722c84cfe5a6",
+    "32_A224_S70": "cc8c4748f2cd2a11064a19d5039dcc4abfbb7edc780c69fdbbc1d8c594780cf0",
+    "33_half_asparagus_S30_plus280": "0258a5977b4d88f33e86d6014e0dc60a36d512b63e3ab7f9a64ce7c2f15884c4"
+  },
+  "already_present_in_web_app": [
+    "27_half_asparagus_S30",
+    "30_A224_S30",
+    "31_A224_S50"
+  ],
+  "previously_converted_for_desktop": [
+    "25_asparagus_corn_color",
+    "26_A224_corn_color"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "checked_scoring_cohorts": 20,
+  "unchanged_frozen_files": 21690,
+  "training_configs_and_code_unchanged": true,
+  "all_model_package_hashes_verified": true,
+  "all_original_images_unchanged": true,
+  "standalone_cpu": {
+    "half_asparagus": {
+      "label": "薯条",
+      "confidence": 0.5080857276916504,
+      "gpu_reference": 0.508084774017334,
+      "fresh_cpu_process": true,
+      "zip_sha256": "abe369b9978b58f98c5529965f5192eb23b8b75aaa1b438633d8e509caa3d711"
+    },
+    "A224": {
+      "label": "香肠",
+      "confidence": 0.5901147723197937,
+      "gpu_reference": 0.590117335319519,
+      "fresh_cpu_process": true,
+      "zip_sha256": "e27a20f14f6aba0338ecf1de2edef4e3e3f1f873d546eec7975aa7023b394cd5"
+    }
+  },
+  "original_validation": 193,
+  "original_test": 167,
+  "stress_sets_kept_separate": true,
+  "input_size": 224,
+  "board_conversion_tested": false,
+  "github_uploaded": false
+}

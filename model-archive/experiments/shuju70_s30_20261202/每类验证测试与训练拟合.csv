@@ -1,0 +1,85 @@
+﻿模型,集合,食材,正确数,总数,准确率,误判去向
+父版,validation_original,南瓜,13,15,0.8666666666666667,三文鱼 2张
+父版,validation_original,吐司,13,13,1.0,无误判
+父版,validation_original,牛排,0,0,,缺数据
+父版,validation_original,玉米,18,18,1.0,无误判
+父版,validation_original,西兰花,20,20,1.0,无误判
+父版,validation_original,鸡翅,15,15,1.0,无误判
+父版,validation_original,芦笋,20,20,1.0,无误判
+父版,validation_original,培根,14,14,1.0,无误判
+父版,validation_original,三文鱼,9,9,1.0,无误判
+父版,validation_original,整鸡,0,0,,缺数据
+父版,validation_original,土豆,25,27,0.9259259259259259,南瓜 1张、可颂 1张
+父版,validation_original,香肠,13,13,1.0,无误判
+父版,validation_original,薯条,17,18,0.9444444444444444,芦笋 1张
+父版,validation_original,可颂,11,11,1.0,无误判
+父版,test_original,南瓜,12,12,1.0,无误判
+父版,test_original,吐司,12,12,1.0,无误判
+父版,test_original,牛排,6,6,1.0,无误判
+父版,test_original,玉米,12,12,1.0,无误判
+父版,test_original,西兰花,21,21,1.0,无误判
+父版,test_original,鸡翅,6,6,1.0,无误判
+父版,test_original,芦笋,28,28,1.0,无误判
+父版,test_original,培根,6,6,1.0,无误判
+父版,test_original,三文鱼,6,6,1.0,无误判
+父版,test_original,整鸡,0,0,,缺数据
+父版,test_original,土豆,13,13,1.0,无误判
+父版,test_original,香肠,11,12,0.9166666666666666,鸡翅 1张
+父版,test_original,薯条,18,21,0.8571428571428571,芦笋 3张
+父版,test_original,可颂,12,12,1.0,无误判
+父版,new_training_fit,南瓜,60,70,0.8571428571428571,三文鱼 7张、可颂 3张
+父版,new_training_fit,吐司,0,0,,缺数据
+父版,new_training_fit,牛排,0,0,,缺数据
+父版,new_training_fit,玉米,0,0,,缺数据
+父版,new_training_fit,西兰花,0,0,,缺数据
+父版,new_training_fit,鸡翅,0,0,,缺数据
+父版,new_training_fit,芦笋,62,70,0.8857142857142857,西兰花 8张
+父版,new_training_fit,培根,30,70,0.42857142857142855,吐司 2张、三文鱼 6张、香肠 32张
+父版,new_training_fit,三文鱼,65,70,0.9285714285714286,南瓜 4张、可颂 1张
+父版,new_training_fit,整鸡,0,0,,缺数据
+父版,new_training_fit,土豆,0,0,,缺数据
+父版,new_training_fit,香肠,0,0,,缺数据
+父版,new_training_fit,薯条,0,0,,缺数据
+父版,new_training_fit,可颂,0,0,,缺数据
+补强新版,validation_original,南瓜,14,15,0.9333333333333333,三文鱼 1张
+补强新版,validation_original,吐司,13,13,1.0,无误判
+补强新版,validation_original,牛排,0,0,,缺数据
+补强新版,validation_original,玉米,18,18,1.0,无误判
+补强新版,validation_original,西兰花,20,20,1.0,无误判
+补强新版,validation_original,鸡翅,15,15,1.0,无误判
+补强新版,validation_original,芦笋,17,20,0.85,薯条 3张
+补强新版,validation_original,培根,14,14,1.0,无误判
+补强新版,validation_original,三文鱼,9,9,1.0,无误判
+补强新版,validation_original,整鸡,0,0,,缺数据
+补强新版,validation_original,土豆,26,27,0.9629629629629629,可颂 1张
+补强新版,validation_original,香肠,13,13,1.0,无误判
+补强新版,validation_original,薯条,18,18,1.0,无误判
+补强新版,validation_original,可颂,11,11,1.0,无误判
+补强新版,test_original,南瓜,12,12,1.0,无误判
+补强新版,test_original,吐司,12,12,1.0,无误判
+补强新版,test_original,牛排,6,6,1.0,无误判
+补强新版,test_original,玉米,12,12,1.0,无误判
+补强新版,test_original,西兰花,21,21,1.0,无误判
+补强新版,test_original,鸡翅,6,6,1.0,无误判
+补强新版,test_original,芦笋,28,28,1.0,无误判
+补强新版,test_original,培根,6,6,1.0,无误判
+补强新版,test_original,三文鱼,6,6,1.0,无误判
+补强新版,test_original,整鸡,0,0,,缺数据
+补强新版,test_original,土豆,13,13,1.0,无误判
+补强新版,test_original,香肠,11,12,0.9166666666666666,鸡翅 1张
+补强新版,test_original,薯条,18,21,0.8571428571428571,芦笋 3张
+补强新版,test_original,可颂,12,12,1.0,无误判
+补强新版,new_training_fit,南瓜,70,70,1.0,无误判
+补强新版,new_training_fit,吐司,0,0,,缺数据
+补强新版,new_training_fit,牛排,0,0,,缺数据
+补强新版,new_training_fit,玉米,0,0,,缺数据
+补强新版,new_training_fit,西兰花,0,0,,缺数据
+补强新版,new_training_fit,鸡翅,0,0,,缺数据
+补强新版,new_training_fit,芦笋,70,70,1.0,无误判
+补强新版,new_training_fit,培根,70,70,1.0,无误判
+补强新版,new_training_fit,三文鱼,70,70,1.0,无误判
+补强新版,new_training_fit,整鸡,0,0,,缺数据
+补强新版,new_training_fit,土豆,0,0,,缺数据
+补强新版,new_training_fit,香肠,0,0,,缺数据
+补强新版,new_training_fit,薯条,0,0,,缺数据
+补强新版,new_training_fit,可颂,0,0,,缺数据

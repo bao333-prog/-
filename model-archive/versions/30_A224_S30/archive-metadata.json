@@ -1,0 +1,60 @@
+{
+  "id": "30_A224_S30",
+  "title": "A224 · 分割占比 30%",
+  "status": "experimental",
+  "trained": true,
+  "parent_version": "22_geometry_A224",
+  "initialization": "22_geometry_A224",
+  "initialization_sha256": "f3084bc947d30ed8c68e7cfaa443c7ec0a77c94db265322d2ff35f0115fd8ed3",
+  "run_id": "seg_ratio_dual_20261201",
+  "directory": "versions/30_A224_S30",
+  "source_directory": "code",
+  "checkpoint": "versions/30_A224_S30/model.pt",
+  "checkpoint_sha256": "edac833be93bf9c39e281e02ef3ec2c26401892f23f7e8b412e97754ee0ce4d6",
+  "checkpoint_bytes": 6266135,
+  "model_name": "mobilenet_v3_small",
+  "class_names": [
+    "南瓜",
+    "吐司",
+    "牛排",
+    "玉米",
+    "西兰花",
+    "鸡翅",
+    "芦笋",
+    "培根",
+    "三文鱼",
+    "整鸡",
+    "土豆",
+    "香肠",
+    "薯条",
+    "可颂"
+  ],
+  "class_count": 14,
+  "image_size": 224,
+  "best_epoch": 13,
+  "epochs": 20,
+  "validation_accuracy": 0.9792746113989638,
+  "validation_loss": 0.19482469458345306,
+  "preprocessing": {
+    "resize_mode": "letterbox",
+    "mean": [
+      0.48500001430511475,
+      0.4560000002384186,
+      0.4059999883174896
+    ],
+    "std": [
+      0.2290000021457672,
+      0.2240000069141388,
+      0.22499999403953552
+    ]
+  },
+  "variant": "raw",
+  "result_summary": "原验证 189/193，原开发测试 162/167，现场参考 0/3。",
+  "real_oven_acceptance": "reused_development_sets_not_new_blind_acceptance",
+  "board_acceptance": "not_verified",
+  "delivery_archive": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+  "delivery_archive_sha256": "167605ea4e214f6520b75ba267b49b60d8e2c7d13ab71f0c847584bb17ca099d",
+  "arm": "A224_S30",
+  "test_scored": true,
+  "shared_experiment_directory": "experiments/seg_ratio_dual_20261201"
+}

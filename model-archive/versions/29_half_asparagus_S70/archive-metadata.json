@@ -1,0 +1,60 @@
+{
+  "id": "29_half_asparagus_S70",
+  "title": "半截芦笋224 · 分割占比 70%",
+  "status": "experimental",
+  "trained": true,
+  "parent_version": "21_asparagus_half",
+  "initialization": "21_asparagus_half",
+  "initialization_sha256": "e2e6c3199fba10dc3ab52df6159f7043b9f05b529aa1009dc5ba1856d7102460",
+  "run_id": "seg_ratio_dual_20261201",
+  "directory": "versions/29_half_asparagus_S70",
+  "source_directory": "code",
+  "checkpoint": "versions/29_half_asparagus_S70/model.pt",
+  "checkpoint_sha256": "061e16fd47bd05e877b7f3e891254a8d65d60d17c87d868e88fb8379054050d3",
+  "checkpoint_bytes": 6266135,
+  "model_name": "mobilenet_v3_small",
+  "class_names": [
+    "南瓜",
+    "吐司",
+    "牛排",
+    "玉米",
+    "西兰花",
+    "鸡翅",
+    "芦笋",
+    "培根",
+    "三文鱼",
+    "整鸡",
+    "土豆",
+    "香肠",
+    "薯条",
+    "可颂"
+  ],
+  "class_count": 14,
+  "image_size": 224,
+  "best_epoch": 13,
+  "epochs": 20,
+  "validation_accuracy": 0.9637305699481865,
+  "validation_loss": 0.20694091140142995,
+  "preprocessing": {
+    "resize_mode": "letterbox",
+    "mean": [
+      0.48500001430511475,
+      0.4560000002384186,
+      0.4059999883174896
+    ],
+    "std": [
+      0.2290000021457672,
+      0.2240000069141388,
+      0.22499999403953552
+    ]
+  },
+  "variant": "raw",
+  "result_summary": "原验证 186/193，原开发测试 162/167，现场参考 1/3。",
+  "real_oven_acceptance": "reused_development_sets_not_new_blind_acceptance",
+  "board_acceptance": "not_verified",
+  "delivery_archive": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+  "delivery_archive_sha256": "5863775caa7554a8231acf2f3d003d3c794897c2327d3d31ea82d0f8ed53a4fd",
+  "arm": "half_asparagus_S70",
+  "test_scored": true,
+  "shared_experiment_directory": "experiments/seg_ratio_dual_20261201"
+}

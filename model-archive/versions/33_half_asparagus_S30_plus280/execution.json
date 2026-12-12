@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "epochs": 20,
+  "seconds": 687.5456283999999,
+  "checkpoint": "PROJECT_ROOT\\runs\\shuju70_s30_20261202\\training\\best.pt",
+  "checkpoint_sha256": "0258a5977b4d88f33e86d6014e0dc60a36d512b63e3ab7f9a64ce7c2f15884c4",
+  "sample_reads": 112000,
+  "test_used_for_selection": false,
+  "optimizer_new_at_epoch0": true,
+  "other_arm_learned_state_used": false,
+  "arm": "half_asparagus_S30_shuju70",
+  "parent_sha256": "624d7d3bd14cc79bdbddbf93d3566c7927da6ff76670f072ea944c9d1cbf0133",
+  "ratio": 30,
+  "input_contract_sha256": "9a86a77691f1c195ca9fbd4a35b5c3e4a7e6df9eb6c9ee88ff6a27bb8f306137",
+  "training_contract_sha256": "367927b5f1ec2121d3bd2d5bf7801f0d3e6c64f06ef6a4f9af15f5365b94fe62"
+}

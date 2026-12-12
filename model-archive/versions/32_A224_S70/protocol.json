@@ -1,0 +1,19 @@
+{
+  "parent": "A224",
+  "parent_sha256": "f3084bc947d30ed8c68e7cfaa443c7ec0a77c94db265322d2ff35f0115fd8ed3",
+  "ratio": 70,
+  "reads_per_class_epoch": 400,
+  "target_masked_reads_epoch": 280,
+  "target_original_reads_epoch": 120,
+  "paired_family_reads_epoch": 300,
+  "common_sampling_plan": "PROJECT_ROOT\\runs\\seg_ratio_dual_20261201\\sampling_plan.npz",
+  "sampling_key": "S70",
+  "actual_ratio_requires_custom_sampler": true,
+  "optimizer_new": true,
+  "shared_stop_across_six": true,
+  "image_size": 224,
+  "augmentation": "oven_geometry",
+  "training_started": false,
+  "allowed_to_train": false,
+  "pending": "user_preview_review_and_training_worker_preflight"
+}

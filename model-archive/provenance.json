@@ -7869,146 +7869,6 @@
     "sha256": "3d2df35cdbd84b6011956963df9ddc5c6b80aa4aa7799cd156ea7465b1945265"
   },
   {
-    "path": "versions/23_geometry_B320_ema/predict.py",
-    "source_file": "outputs/模型框架与增强优化_20261128_092947/predict.py",
-    "sha256": "698f2292a427c4a68ec24a439b9286b9004a709092ec1cf62a574f0e43f7f08e"
-  },
-  {
-    "path": "versions/23_geometry_B320_ema/requirements.txt",
-    "source_file": "outputs/模型框架与增强优化_20261128_092947/requirements.txt",
-    "sha256": "1860df71196caea2685c63cc56356a2c18ccdceecd0e164fc1d4c27663658d42"
-  },
-  {
-    "path": "versions/23_geometry_B320_ema/code/oven_food/augment.py",
-    "source_file": "outputs/模型框架与增强优化_20261128_092947/code/oven_food/augment.py",
-    "sha256": "75c4a304f877a4758968fb62100e51d76a674bbae3ca5662e6b8089daefac5eb"
-  },
-  {
-    "path": "versions/23_geometry_B320_ema/code/oven_food/cli.py",
-    "source_file": "outputs/模型框架与增强优化_20261128_092947/code/oven_food/cli.py",
-    "sha256": "3271a68621a9cfc16ebea36ef8994d813f65a0555756c5f6ad89a9e1c429c54a"
-  },
-  {
-    "path": "versions/23_geometry_B320_ema/code/oven_food/config.py",
-    "source_file": "outputs/模型框架与增强优化_20261128_092947/code/oven_food/config.py",
-    "sha256": "39c81ee5e0079fb210254e88f2c7fc5febba69571cc948198927e6cccc7acfee"
-  },
-  {
-    "path": "versions/23_geometry_B320_ema/code/oven_food/continual.py",
-    "source_file": "outputs/模型框架与增强优化_20261128_092947/code/oven_food/continual.py",
-    "sha256": "07606ed2f2b5ba523f0010359ebae56d1f89a3dbb3e58f3d2844eac77cf4d2ce"
-  },
-  {
-    "path": "versions/23_geometry_B320_ema/code/oven_food/corn_rebuild.py",
-    "source_file": "outputs/模型框架与增强优化_20261128_092947/code/oven_food/corn_rebuild.py",
-    "sha256": "e83a4ac6050aad8e5260de4a83e7d4b37299569c4c69a7a6e519e953ece0b54e"
-  },
-  {
-    "path": "versions/23_geometry_B320_ema/code/oven_food/dataset.py",
-    "source_file": "outputs/模型框架与增强优化_20261128_092947/code/oven_food/dataset.py",
-    "sha256": "4f5fd650a14a478a65007e9918c0a06300b0fbc6a8aadb5ab623a14087e00bc9"
-  },
-  {
-    "path": "versions/23_geometry_B320_ema/code/oven_food/evaluate.py",
-    "source_file": "outputs/模型框架与增强优化_20261128_092947/code/oven_food/evaluate.py",
-    "sha256": "2ffa1fc3a67a3fe6d4fac63cc1653b627ca869b74b569cc5892bb35503d5bb4c"
-  },
-  {
-    "path": "versions/23_geometry_B320_ema/code/oven_food/manifest.py",
-    "source_file": "outputs/模型框架与增强优化_20261128_092947/code/oven_food/manifest.py",
-    "sha256": "d465181513d80a3223e940fc72eb64c281cc8c2ceb87d84c817a9d39d1b8dc93"
-  },
-  {
-    "path": "versions/23_geometry_B320_ema/code/oven_food/metrics.py",
-    "source_file": "outputs/模型框架与增强优化_20261128_092947/code/oven_food/metrics.py",
-    "sha256": "53122428ba2618c349f5746dfac18a9df409d3f5c62649279eafc6bfafc30635"
-  },
-  {
-    "path": "versions/23_geometry_B320_ema/code/oven_food/model.py",
-    "source_file": "outputs/模型框架与增强优化_20261128_092947/code/oven_food/model.py",
-    "sha256": "f9f7654e3411be4d54203ff2a953a5ab4a08423fd0a2457fffe514d17013b669"
-  },
-  {
-    "path": "versions/23_geometry_B320_ema/code/oven_food/report.py",
-    "source_file": "outputs/模型框架与增强优化_20261128_092947/code/oven_food/report.py",
-    "sha256": "0efebcaf67e5f7b91bd6d11aa85e556cc0192296bf06c486926b64f916ae45aa"
-  },
-  {
-    "path": "versions/23_geometry_B320_ema/code/oven_food/split.py",
-    "source_file": "outputs/模型框架与增强优化_20261128_092947/code/oven_food/split.py",
-    "sha256": "2cf8103c73ba88ccd22477715ff190e26ba235b3db6a711612129729763b7b94"
-  },
-  {
-    "path": "versions/23_geometry_B320_ema/code/oven_food/train.py",
-    "source_file": "outputs/模型框架与增强优化_20261128_092947/code/oven_food/train.py",
-    "sha256": "5fceb1de32a7b22315329cb39d6be640042fda783309f42911aced855d670cba"
-  },
-  {
-    "path": "versions/23_geometry_B320_ema/code/oven_food/video.py",
-    "source_file": "outputs/模型框架与增强优化_20261128_092947/code/oven_food/video.py",
-    "sha256": "044818c2f0dfc0cddceb5d0d021bef562266ba72970dfe9575a31ab12d9bfb3b"
-  },
-  {
-    "path": "versions/23_geometry_B320_ema/code/oven_food/__init__.py",
-    "source_file": "outputs/模型框架与增强优化_20261128_092947/code/oven_food/__init__.py",
-    "sha256": "a5c7d4222c0756ab81298522e38e48dcecdd7d3a6cbac63c93cd6e4e59cdabbd"
-  },
-  {
-    "path": "versions/23_geometry_B320_ema/code/oven_food/__main__.py",
-    "source_file": "outputs/模型框架与增强优化_20261128_092947/code/oven_food/__main__.py",
-    "sha256": "2cdd23d4f5cd6c3b3e4cb690ad16d560637767b9ca5b2a3cf129fcc0a5ebc82b"
-  },
-  {
-    "path": "versions/23_geometry_B320_ema/model.pt",
-    "source_file": "runs/geometry_upgrade_20261128_092947/B320/training/best_ema.pt",
-    "sha256": "843e1fa02c36197c90b463eb10539514ed3b8cd730495d11a11dbf661d1dcd14"
-  },
-  {
-    "path": "versions/23_geometry_B320_ema/分支记录/B320/best_candidates.json",
-    "source_file": "outputs/模型框架与增强优化_20261128_092947/分支记录/B320/best_candidates.json",
-    "sha256": "03d077565b4c02de378562df334dab6c7d8f28b8c4f1ac907b807d1c08c2901c"
-  },
-  {
-    "path": "versions/23_geometry_B320_ema/分支记录/B320/bn_audit.json",
-    "source_file": "outputs/模型框架与增强优化_20261128_092947/分支记录/B320/bn_audit.json",
-    "sha256": "44b34067450d1a22f406ea30ff8663c6c3fe8bcd73de512c33c4cf5090b759b5"
-  },
-  {
-    "path": "versions/23_geometry_B320_ema/分支记录/B320/config.json",
-    "source_file": "outputs/模型框架与增强优化_20261128_092947/分支记录/B320/config.json",
-    "sha256": "8aa9266b2d1e7606253ebfe80e150054054aa62f6edc1aae7c3247171b50a862"
-  },
-  {
-    "path": "versions/23_geometry_B320_ema/分支记录/B320/execution.json",
-    "source_file": "outputs/模型框架与增强优化_20261128_092947/分支记录/B320/execution.json",
-    "sha256": "1dbb5f4092c3087fbcf9f836394a8a4a61cbeaa08a18b1a0767c5718f3621e68"
-  },
-  {
-    "path": "versions/23_geometry_B320_ema/分支记录/B320/options.json",
-    "source_file": "outputs/模型框架与增强优化_20261128_092947/分支记录/B320/options.json",
-    "sha256": "f96fed3f33d7094bdb58e81c156fd6f1c975ca98295d30b61f0c04ee8edff5c2"
-  },
-  {
-    "path": "versions/23_geometry_B320_ema/分支记录/B320/sample_counts.json",
-    "source_file": "outputs/模型框架与增强优化_20261128_092947/分支记录/B320/sample_counts.json",
-    "sha256": "e20f2bc0e556753b0ad1bae96013656330928d72081e1342857eccc3893b51be"
-  },
-  {
-    "path": "versions/23_geometry_B320_ema/分支记录/B320/selection.json",
-    "source_file": "outputs/模型框架与增强优化_20261128_092947/分支记录/B320/selection.json",
-    "sha256": "96eb51e104f6dd85754f69ee54714e1796b0ab10e5266c9bf9c5dd68510ea6ac"
-  },
-  {
-    "path": "versions/23_geometry_B320_ema/分支记录/B320/validation_history.json",
-    "source_file": "outputs/模型框架与增强优化_20261128_092947/分支记录/B320/validation_history.json",
-    "sha256": "9f1caeabe0e8d8df2fd327bcc7633ad6b537341749dd366c729dd70e3563183c"
-  },
-  {
-    "path": "versions/23_geometry_B320_ema/分支记录/B320/training/history.json",
-    "source_file": "outputs/模型框架与增强优化_20261128_092947/分支记录/B320/training/history.json",
-    "sha256": "a065f571e46d9bba29e05854da919a567083a28f37ef06b16e5c7cfcaa38cae1"
-  },
-  {
     "path": "versions/24_geometry_C320/predict.py",
     "source_file": "outputs/模型框架与增强优化_20261128_092947/predict.py",
     "sha256": "698f2292a427c4a68ec24a439b9286b9004a709092ec1cf62a574f0e43f7f08e"
@@ -8147,5 +8007,2065 @@
     "path": "versions/24_geometry_C320/分支记录/C320/training/history.json",
     "source_file": "outputs/模型框架与增强优化_20261128_092947/分支记录/C320/training/history.json",
     "sha256": "7a0fb9a586b9aa89f47c8686cae0920a787c90291af01c78508dc933c6882d1c"
+  },
+  {
+    "path": "experiments/corn_color_dual_20261129/训练与检验报告.md",
+    "source_file": "outputs/玉米色调增强双模型_20261129/训练与检验报告.md",
+    "sha256": "ec5adbff127a3f02a86008089da75b0638f08657d6e95d55170a0cf99a7881bf"
+  },
+  {
+    "path": "experiments/corn_color_dual_20261129/每类原始验证与测试准确率.csv",
+    "source_file": "outputs/玉米色调增强双模型_20261129/每类原始验证与测试准确率.csv",
+    "sha256": "867d41a8d591d9187d84100e13454911ce6b2e11b08238e2808734d4fed9973e"
+  },
+  {
+    "path": "experiments/corn_color_dual_20261129/最终核验.json",
+    "source_file": "outputs/玉米色调增强双模型_20261129/最终核验.json",
+    "sha256": "2af3a344ae32c474495bb25cf49b8b9ca2f709d7d7818720f4bd21326bd5bc9c"
+  },
+  {
+    "path": "experiments/corn_color_dual_20261129/training/build_delivery.py",
+    "source_file": "runs/corn_color_dual_20261129/build_delivery.py",
+    "sha256": "f72f33025f4ad2adea14bcf365b4cce5398dc1ed387dcdec07b9b1e4340be1b6"
+  },
+  {
+    "path": "experiments/corn_color_dual_20261129/training/build_stress.py",
+    "source_file": "runs/corn_color_dual_20261129/build_stress.py",
+    "sha256": "2fb042c6657525f865a288995651a20d8db647ba8dc5f05875e59a4b89700388"
+  },
+  {
+    "path": "experiments/corn_color_dual_20261129/training/color_data_contract.py",
+    "source_file": "runs/corn_color_dual_20261129/color_data_contract.py",
+    "sha256": "1a5fc9760d82c7fd99bc79cf0afda7c9f11507a6075e66083a7d6ddececdff0c"
+  },
+  {
+    "path": "experiments/corn_color_dual_20261129/training/continuation.py",
+    "source_file": "runs/corn_color_dual_20261129/continuation.py",
+    "sha256": "0a70fbf86d3209e2068328272d07eacb4285574cf9dacc984562048ca28a74b4"
+  },
+  {
+    "path": "experiments/corn_color_dual_20261129/training/diagnose_validation_precision.py",
+    "source_file": "runs/corn_color_dual_20261129/diagnose_validation_precision.py",
+    "sha256": "83174f4e9cea538cb43f4c4ced7b189dcace67e06cf35f832660499200a01b73"
+  },
+  {
+    "path": "experiments/corn_color_dual_20261129/training/evaluate_fp32.py",
+    "source_file": "runs/corn_color_dual_20261129/evaluate_fp32.py",
+    "sha256": "9fa114db929631ff604440d95aa5fc49ce7a260e59ce6e75109063afc5679763"
+  },
+  {
+    "path": "experiments/corn_color_dual_20261129/training/evaluate_locked.py",
+    "source_file": "runs/corn_color_dual_20261129/evaluate_locked.py",
+    "sha256": "1f2b14cdbfbbddfc4d7700f2451822e43011920f6dfadaa1bf63fe7e380244e2",
+    "original_sha256": "bff352cab09104a9df254ee362a19a1a135544ea86f7999e4be13ca75f0ffc05",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "experiments/corn_color_dual_20261129/training/family_sampler.py",
+    "source_file": "runs/corn_color_dual_20261129/family_sampler.py",
+    "sha256": "ecdbd21f0ca9e620c959dd240f5fa43f46e8386d6125d17c7a96c6f5aeb0c6d0"
+  },
+  {
+    "path": "experiments/corn_color_dual_20261129/training/preflight.py",
+    "source_file": "runs/corn_color_dual_20261129/preflight.py",
+    "sha256": "da10531d5111db1ee3f5a1110f22f47874ed1c710c5ed7ccab367592f2e6e055"
+  },
+  {
+    "path": "experiments/corn_color_dual_20261129/training/prepare_experiment.py",
+    "source_file": "runs/corn_color_dual_20261129/prepare_experiment.py",
+    "sha256": "66b013d7cda5af40d8b3db985542310c80e3b6d349be90d8c35aacc100b8c490",
+    "original_sha256": "6790deb76555d31f70aca7aa617cc6204933927ae7666aa2d18272e4dd5ba17a",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "experiments/corn_color_dual_20261129/training/test_data_contract.py",
+    "source_file": "runs/corn_color_dual_20261129/test_data_contract.py",
+    "sha256": "f35dc5e655efdba474ee8119945d6fcb185d868bc38cf2b697b9bd0702978bf6"
+  },
+  {
+    "path": "experiments/corn_color_dual_20261129/training/train_worker.py",
+    "source_file": "runs/corn_color_dual_20261129/train_worker.py",
+    "sha256": "0997e9e6429494358b083c28db41dc9277fa4b762ef466b7a220a5523eb50c63"
+  },
+  {
+    "path": "experiments/corn_color_dual_20261129/training/validation_monitor.py",
+    "source_file": "runs/corn_color_dual_20261129/validation_monitor.py",
+    "sha256": "4849007b84a8e9261d712fe8a9d76b9da89fd4dc6d8d8541011fb67cd044256f"
+  },
+  {
+    "path": "experiments/corn_color_dual_20261129/training/verify_delivery.py",
+    "source_file": "runs/corn_color_dual_20261129/verify_delivery.py",
+    "sha256": "e51d062cb8f0bd5fee10dd82aa7b6d972650f45826bb1e15c1efb344b48fbf3c"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/code/oven_food/__init__.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "a5c7d4222c0756ab81298522e38e48dcecdd7d3a6cbac63c93cd6e4e59cdabbd",
+    "archive_member": "code/oven_food/__init__.py"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/code/oven_food/__main__.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "2cdd23d4f5cd6c3b3e4cb690ad16d560637767b9ca5b2a3cf129fcc0a5ebc82b",
+    "archive_member": "code/oven_food/__main__.py"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/code/oven_food/augment.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "75c4a304f877a4758968fb62100e51d76a674bbae3ca5662e6b8089daefac5eb",
+    "archive_member": "code/oven_food/augment.py"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/code/oven_food/cli.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "3271a68621a9cfc16ebea36ef8994d813f65a0555756c5f6ad89a9e1c429c54a",
+    "archive_member": "code/oven_food/cli.py"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/code/oven_food/config.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "39c81ee5e0079fb210254e88f2c7fc5febba69571cc948198927e6cccc7acfee",
+    "archive_member": "code/oven_food/config.py"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/code/oven_food/continual.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "07606ed2f2b5ba523f0010359ebae56d1f89a3dbb3e58f3d2844eac77cf4d2ce",
+    "archive_member": "code/oven_food/continual.py"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/code/oven_food/corn_rebuild.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "e83a4ac6050aad8e5260de4a83e7d4b37299569c4c69a7a6e519e953ece0b54e",
+    "archive_member": "code/oven_food/corn_rebuild.py"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/code/oven_food/dataset.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "4f5fd650a14a478a65007e9918c0a06300b0fbc6a8aadb5ab623a14087e00bc9",
+    "archive_member": "code/oven_food/dataset.py"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/code/oven_food/evaluate.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "2ffa1fc3a67a3fe6d4fac63cc1653b627ca869b74b569cc5892bb35503d5bb4c",
+    "archive_member": "code/oven_food/evaluate.py"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/code/oven_food/manifest.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "d465181513d80a3223e940fc72eb64c281cc8c2ceb87d84c817a9d39d1b8dc93",
+    "archive_member": "code/oven_food/manifest.py"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/code/oven_food/metrics.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "53122428ba2618c349f5746dfac18a9df409d3f5c62649279eafc6bfafc30635",
+    "archive_member": "code/oven_food/metrics.py"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/code/oven_food/model.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "f9f7654e3411be4d54203ff2a953a5ab4a08423fd0a2457fffe514d17013b669",
+    "archive_member": "code/oven_food/model.py"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/code/oven_food/report.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "0efebcaf67e5f7b91bd6d11aa85e556cc0192296bf06c486926b64f916ae45aa",
+    "archive_member": "code/oven_food/report.py"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/code/oven_food/split.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "2cf8103c73ba88ccd22477715ff190e26ba235b3db6a711612129729763b7b94",
+    "archive_member": "code/oven_food/split.py"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/code/oven_food/train.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "5fceb1de32a7b22315329cb39d6be640042fda783309f42911aced855d670cba",
+    "archive_member": "code/oven_food/train.py"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/code/oven_food/video.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "044818c2f0dfc0cddceb5d0d021bef562266ba72970dfe9575a31ab12d9bfb3b",
+    "archive_member": "code/oven_food/video.py"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/config.json",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "89f9022ca49ad2a61deb149ae2a57b1baab43c8a382c1e135ce12bf80a95908e",
+    "archive_member": "config.json",
+    "original_sha256": "efdfde45176fed69bd602a86fc40412ac510cc7f034fb31743d580d50f21bfe9",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/execution.json",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "542ab5045e52f2581c0c6653b89607f89e00de3ab3e55988e2734cffdebb5819",
+    "archive_member": "execution.json",
+    "original_sha256": "215a1dc8e2f0fe577118cf3b42c63066dcc113e8b25b76f30477d8f59b607a20",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/model.pt",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "d700078a0f73c0f3a98f4e034a40091569b3df80cd2b9e8d4b8e6f486f0a94f9",
+    "archive_member": "model.pt"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/predict.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "698f2292a427c4a68ec24a439b9286b9004a709092ec1cf62a574f0e43f7f08e",
+    "archive_member": "predict.py"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/prepare_audit.json",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "0803f64063d380e30a9e2a3b52a2ff3baa5449cc5ca5f5bc23a35e33c6d1effb",
+    "archive_member": "prepare_audit.json"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/progress.json",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "ec227b70ea70dd1483b52555589bacbb3e0a97d14a87043f9c5867168e2dc39e",
+    "archive_member": "progress.json"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/requirements.txt",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "336320c033c6e54261b055fa723e62f0034e1c6c9a5ac165c70800060112d12a",
+    "archive_member": "requirements.txt"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/sample_counts.json",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "7b559c347293661486c2e6ee9ec1b1f70daab7ed97a58defd30bd9989f14e90f",
+    "archive_member": "sample_counts.json",
+    "original_sha256": "3476a0414d738a1905e5926dafdd2c8f770d85e697ae115a87ba8ffcfdb2cdc4",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/training.log",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "f810c10553801be0fc644db494d64ba04e80d1c70403516238ebdb358d9bc71d",
+    "archive_member": "training.log"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/validation_class_history.json",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "2778a825f04bfa6250f8c27755e17ae6fdf70cc260393d172c630dd44ab039f4",
+    "archive_member": "validation_class_history.json"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/使用说明.md",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "9c5c459eefc17824ece79b7c7703d4b200eadc9047e5f0a7421ecccc76304b4c",
+    "archive_member": "使用说明.md"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/父版本评测结果.json",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "870587cf56e4709e601e18c326e991cffe8a1ef03e45c0113d652c9238df3495",
+    "archive_member": "父版本评测结果.json",
+    "original_sha256": "032168a2896d2792a6d998a73f9473de65fc6d9aecc2bb075c282b9caa1a01c0",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/评测结果.json",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "5eaaa427acfe260344f4023b0c3c8888c8eb30b289c1fc23938babb4225eae73",
+    "archive_member": "评测结果.json",
+    "original_sha256": "69db771a049ca44bc8580d7e2e3477e198ad2a23f7636eaf423f70f5b7543c64",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/逐轮训练记录.json",
+    "source_file": "outputs/玉米色调增强双模型_20261129/半截芦笋补充224_色彩增强候选.zip",
+    "sha256": "d06d7b38fd4d5b3eb42eb3f6811b58c685853cd0a9a50842cde59d044d9429bc",
+    "archive_member": "逐轮训练记录.json"
+  },
+  {
+    "path": "versions/25_asparagus_corn_color/archive-checkpoint-config.json",
+    "source_file": "runs/corn_color_dual_20261129/half_asparagus/training/best.pt",
+    "sha256": "eba0fdd29fc5694cb8417cbf456269980ad65da3fc5111a168521915b590ae0e",
+    "archive_member": "config",
+    "original_sha256": "e2ab6a54f84214c9d2e4ff3b75eaefd1d0b4145e8cb3a0e67af2acb9fe7fc6f3",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/26_A224_corn_color/code/oven_food/__init__.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "a5c7d4222c0756ab81298522e38e48dcecdd7d3a6cbac63c93cd6e4e59cdabbd",
+    "archive_member": "code/oven_food/__init__.py"
+  },
+  {
+    "path": "versions/26_A224_corn_color/code/oven_food/__main__.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "2cdd23d4f5cd6c3b3e4cb690ad16d560637767b9ca5b2a3cf129fcc0a5ebc82b",
+    "archive_member": "code/oven_food/__main__.py"
+  },
+  {
+    "path": "versions/26_A224_corn_color/code/oven_food/augment.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "75c4a304f877a4758968fb62100e51d76a674bbae3ca5662e6b8089daefac5eb",
+    "archive_member": "code/oven_food/augment.py"
+  },
+  {
+    "path": "versions/26_A224_corn_color/code/oven_food/cli.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "3271a68621a9cfc16ebea36ef8994d813f65a0555756c5f6ad89a9e1c429c54a",
+    "archive_member": "code/oven_food/cli.py"
+  },
+  {
+    "path": "versions/26_A224_corn_color/code/oven_food/config.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "39c81ee5e0079fb210254e88f2c7fc5febba69571cc948198927e6cccc7acfee",
+    "archive_member": "code/oven_food/config.py"
+  },
+  {
+    "path": "versions/26_A224_corn_color/code/oven_food/continual.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "07606ed2f2b5ba523f0010359ebae56d1f89a3dbb3e58f3d2844eac77cf4d2ce",
+    "archive_member": "code/oven_food/continual.py"
+  },
+  {
+    "path": "versions/26_A224_corn_color/code/oven_food/corn_rebuild.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "e83a4ac6050aad8e5260de4a83e7d4b37299569c4c69a7a6e519e953ece0b54e",
+    "archive_member": "code/oven_food/corn_rebuild.py"
+  },
+  {
+    "path": "versions/26_A224_corn_color/code/oven_food/dataset.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "4f5fd650a14a478a65007e9918c0a06300b0fbc6a8aadb5ab623a14087e00bc9",
+    "archive_member": "code/oven_food/dataset.py"
+  },
+  {
+    "path": "versions/26_A224_corn_color/code/oven_food/evaluate.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "2ffa1fc3a67a3fe6d4fac63cc1653b627ca869b74b569cc5892bb35503d5bb4c",
+    "archive_member": "code/oven_food/evaluate.py"
+  },
+  {
+    "path": "versions/26_A224_corn_color/code/oven_food/manifest.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "d465181513d80a3223e940fc72eb64c281cc8c2ceb87d84c817a9d39d1b8dc93",
+    "archive_member": "code/oven_food/manifest.py"
+  },
+  {
+    "path": "versions/26_A224_corn_color/code/oven_food/metrics.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "53122428ba2618c349f5746dfac18a9df409d3f5c62649279eafc6bfafc30635",
+    "archive_member": "code/oven_food/metrics.py"
+  },
+  {
+    "path": "versions/26_A224_corn_color/code/oven_food/model.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "f9f7654e3411be4d54203ff2a953a5ab4a08423fd0a2457fffe514d17013b669",
+    "archive_member": "code/oven_food/model.py"
+  },
+  {
+    "path": "versions/26_A224_corn_color/code/oven_food/report.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "0efebcaf67e5f7b91bd6d11aa85e556cc0192296bf06c486926b64f916ae45aa",
+    "archive_member": "code/oven_food/report.py"
+  },
+  {
+    "path": "versions/26_A224_corn_color/code/oven_food/split.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "2cf8103c73ba88ccd22477715ff190e26ba235b3db6a711612129729763b7b94",
+    "archive_member": "code/oven_food/split.py"
+  },
+  {
+    "path": "versions/26_A224_corn_color/code/oven_food/train.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "5fceb1de32a7b22315329cb39d6be640042fda783309f42911aced855d670cba",
+    "archive_member": "code/oven_food/train.py"
+  },
+  {
+    "path": "versions/26_A224_corn_color/code/oven_food/video.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "044818c2f0dfc0cddceb5d0d021bef562266ba72970dfe9575a31ab12d9bfb3b",
+    "archive_member": "code/oven_food/video.py"
+  },
+  {
+    "path": "versions/26_A224_corn_color/config.json",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "628ec5c622230b6d3699810aa6e938d4d0718d2f9d25a6d73cfb0cd268cac3bc",
+    "archive_member": "config.json",
+    "original_sha256": "5dd7ebaaa42f3b9b4ca2e15867d5230ec018454a09792ea94e62f47c892bc8f4",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/26_A224_corn_color/execution.json",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "bca332896581221f512f6eb55cb9cab2768d678274ad965d9e43d05aec6665c2",
+    "archive_member": "execution.json",
+    "original_sha256": "196d2a1d387e4ee22fb25dfe3fce438a97d27b9f5c4e98d51b0afb35075a2054",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/26_A224_corn_color/model.pt",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "eaa6fe38b84320afed6995e3f428bd8e14692d81f60c5789fab7baa5138fa463",
+    "archive_member": "model.pt"
+  },
+  {
+    "path": "versions/26_A224_corn_color/predict.py",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "698f2292a427c4a68ec24a439b9286b9004a709092ec1cf62a574f0e43f7f08e",
+    "archive_member": "predict.py"
+  },
+  {
+    "path": "versions/26_A224_corn_color/prepare_audit.json",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "c35a0721383ade7d2190d500949d8c3647939ea6618483cbca283fa572dd3b43",
+    "archive_member": "prepare_audit.json"
+  },
+  {
+    "path": "versions/26_A224_corn_color/progress.json",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "252418a6e5a1f5ab67724dfd7252980189275e3f781d0f072cb5d9e17c933c58",
+    "archive_member": "progress.json"
+  },
+  {
+    "path": "versions/26_A224_corn_color/requirements.txt",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "336320c033c6e54261b055fa723e62f0034e1c6c9a5ac165c70800060112d12a",
+    "archive_member": "requirements.txt"
+  },
+  {
+    "path": "versions/26_A224_corn_color/sample_counts.json",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "db6bad13f43da63220b16ddb7365f18a889ba54862f1cb44cbbb108a1fe6aac0",
+    "archive_member": "sample_counts.json",
+    "original_sha256": "408824b712036403f38a18ca7151dbbeaea65027274be39fa4ae465b00a89d92",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/26_A224_corn_color/training.log",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "4abded07c709fc85c6e4085f6ad4061bb4edddd6dc21df75208dfd0975ae3b0b",
+    "archive_member": "training.log"
+  },
+  {
+    "path": "versions/26_A224_corn_color/validation_class_history.json",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "964f9a232490de494df4a5302a20e6ad3b7e64411ebcd2292cf679e8766af5db",
+    "archive_member": "validation_class_history.json"
+  },
+  {
+    "path": "versions/26_A224_corn_color/使用说明.md",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "cf85d0c2078bdc53254935743aaed595cdbe00c0c995a20f7bc63d1b3fa13c5a",
+    "archive_member": "使用说明.md"
+  },
+  {
+    "path": "versions/26_A224_corn_color/父版本评测结果.json",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "fd732e4dc64e4775534ffcd91513e76bdce2a618d48f522eb5e482effaceeb4b",
+    "archive_member": "父版本评测结果.json",
+    "original_sha256": "1300c6ab7c17ed395c401f35fa0ee58dbb0593cfabc168b0081de926195b46f9",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/26_A224_corn_color/评测结果.json",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "4428861a380193e05eb27b0fd25abb16e44e72fd9531467a7696d3cfb94f2b2a",
+    "archive_member": "评测结果.json",
+    "original_sha256": "f7ee4c79f924ad462238f55a8ce575f9df2e9a0fdd7f0480d144eb2865cb10b4",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/26_A224_corn_color/逐轮训练记录.json",
+    "source_file": "outputs/玉米色调增强双模型_20261129/A224_色彩增强候选.zip",
+    "sha256": "a57ab355ba956a8f88c899fbafb05a194fb095cd55b58b705ebac1572df6c1c8",
+    "archive_member": "逐轮训练记录.json"
+  },
+  {
+    "path": "versions/26_A224_corn_color/archive-checkpoint-config.json",
+    "source_file": "runs/corn_color_dual_20261129/A224/training/best.pt",
+    "sha256": "250fa255f73f164707cc704d4a210dcbd3b15db2ec5247bcff487474bfe9eddd",
+    "archive_member": "config",
+    "original_sha256": "ca723deec5a5837916229872fa6a279bf5b7df4254eef626bf078f9418217673",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "experiments/seg_ratio_dual_20261201/训练与逐类评测报告.md",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/训练与逐类评测报告.md",
+    "sha256": "9cbbde34f6fde1e67527b846ace6bc3ccefdbc3e8871ad74a18ff063c63a5cc9"
+  },
+  {
+    "path": "experiments/seg_ratio_dual_20261201/每类验证与测试.csv",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/每类验证与测试.csv",
+    "sha256": "6227d66e4d38433d6baddf0416dd2a2b6b06d8a8ab50428446a1afe561a04650"
+  },
+  {
+    "path": "experiments/seg_ratio_dual_20261201/最终核验.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/最终核验.json",
+    "sha256": "9c09bc256bfdfbc2aadc053e56b12a3d71c613a8a1c5e25a7726f55e634c61fc"
+  },
+  {
+    "path": "experiments/seg_ratio_dual_20261201/training/build_delivery.py",
+    "source_file": "runs/seg_ratio_dual_20261201/build_delivery.py",
+    "sha256": "32f157dd69aeb2b2d0bfbe35565da4f331d81d102894f4d9af056bcdd4318024"
+  },
+  {
+    "path": "experiments/seg_ratio_dual_20261201/training/evaluate_locked.py",
+    "source_file": "runs/seg_ratio_dual_20261201/evaluate_locked.py",
+    "sha256": "9c0552fdc18e412d70792e3fbf2d806f2d501ad50bbe41a7d050c572379f5d50"
+  },
+  {
+    "path": "experiments/seg_ratio_dual_20261201/training/gpu_preflight.py",
+    "source_file": "runs/seg_ratio_dual_20261201/gpu_preflight.py",
+    "sha256": "007341432e946aa8c841cc5d842d94a539338f3325fb379df77d297c0107ed94"
+  },
+  {
+    "path": "experiments/seg_ratio_dual_20261201/training/pair_contract.py",
+    "source_file": "runs/seg_ratio_dual_20261201/pair_contract.py",
+    "sha256": "866e6edb650fd72c83697065e46bb024c490aa3d29331c55c9f2be94adcecae3"
+  },
+  {
+    "path": "experiments/seg_ratio_dual_20261201/training/prepare_all.py",
+    "source_file": "runs/seg_ratio_dual_20261201/prepare_all.py",
+    "sha256": "e42b223e17d1b6cbc51a8d3d65f5787e81f22e565317728f5cd15d48ba3f8503"
+  },
+  {
+    "path": "experiments/seg_ratio_dual_20261201/training/ratio_sampler.py",
+    "source_file": "runs/seg_ratio_dual_20261201/ratio_sampler.py",
+    "sha256": "93005d16ff5442609e00f686344ddbcda1e4cffc6d5cc544e11b8a40d14f4994"
+  },
+  {
+    "path": "experiments/seg_ratio_dual_20261201/training/resume_groups.py",
+    "source_file": "runs/seg_ratio_dual_20261201/resume_groups.py",
+    "sha256": "1bde63b89a76cc98d0e3727ab4b87d37050e7b98d255202141274a9784f0b9ed"
+  },
+  {
+    "path": "experiments/seg_ratio_dual_20261201/training/run_groups.py",
+    "source_file": "runs/seg_ratio_dual_20261201/run_groups.py",
+    "sha256": "0633e0aa94a2c9cacee40676cbe7c55349e321cc28b81d290b6c17834905daa4"
+  },
+  {
+    "path": "experiments/seg_ratio_dual_20261201/training/test_pair_contract.py",
+    "source_file": "runs/seg_ratio_dual_20261201/test_pair_contract.py",
+    "sha256": "095c7972f8a7b9c6a96aa2cd00df3cccde82e6fa7de26d54f009e11d4f9f9c75"
+  },
+  {
+    "path": "experiments/seg_ratio_dual_20261201/training/test_ratio_sampler.py",
+    "source_file": "runs/seg_ratio_dual_20261201/test_ratio_sampler.py",
+    "sha256": "8058fe24d0af98cdeb55653219bfc182cac20b17f842b814c5e08ca70755db4a"
+  },
+  {
+    "path": "experiments/seg_ratio_dual_20261201/training/test_recovery_control.py",
+    "source_file": "runs/seg_ratio_dual_20261201/test_recovery_control.py",
+    "sha256": "4bb3acd9bce883277827ad66b566f2fdff132c68393fa140374cbe27ebb67ea2"
+  },
+  {
+    "path": "experiments/seg_ratio_dual_20261201/training/test_training_control.py",
+    "source_file": "runs/seg_ratio_dual_20261201/test_training_control.py",
+    "sha256": "8ceae452e05d3d211a722d42bb9693369f3ee0b38d4c97f03c4a76b51209fe66"
+  },
+  {
+    "path": "experiments/seg_ratio_dual_20261201/training/train_worker.py",
+    "source_file": "runs/seg_ratio_dual_20261201/train_worker.py",
+    "sha256": "3d1229fee02be1dcbff567fbf16fc97327cfa637799c816c6361a003b8807dfb"
+  },
+  {
+    "path": "experiments/seg_ratio_dual_20261201/training/training_control.py",
+    "source_file": "runs/seg_ratio_dual_20261201/training_control.py",
+    "sha256": "5142f4cc5bbafde2c361098903cb4ddfa6ab7209ebaa44fe2aa516e4d4ea84bd"
+  },
+  {
+    "path": "experiments/seg_ratio_dual_20261201/training/validation_monitor.py",
+    "source_file": "runs/seg_ratio_dual_20261201/validation_monitor.py",
+    "sha256": "4849007b84a8e9261d712fe8a9d76b9da89fd4dc6d8d8541011fb67cd044256f"
+  },
+  {
+    "path": "experiments/seg_ratio_dual_20261201/training/verify_delivery.py",
+    "source_file": "runs/seg_ratio_dual_20261201/verify_delivery.py",
+    "sha256": "bbf674aba069097a3af1666bb0ab8be38220f68f360c7aaf7d9be213925215ac"
+  },
+  {
+    "path": "experiments/seg_ratio_dual_20261201/training/verify_prepared.py",
+    "source_file": "runs/seg_ratio_dual_20261201/verify_prepared.py",
+    "sha256": "19bb22194059a19f9f51a957402bb4222756c47ad41c4f5fccb4fb9c27bcd473"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/class_names.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "6e0ee6db4ab68db5d1b8eab965c9efbc298a2f04010fb5a6ff4036add526f3cf",
+    "archive_member": "class_names.json"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/code/oven_food/__init__.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "a5c7d4222c0756ab81298522e38e48dcecdd7d3a6cbac63c93cd6e4e59cdabbd",
+    "archive_member": "code/oven_food/__init__.py"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/code/oven_food/__main__.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "2cdd23d4f5cd6c3b3e4cb690ad16d560637767b9ca5b2a3cf129fcc0a5ebc82b",
+    "archive_member": "code/oven_food/__main__.py"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/code/oven_food/augment.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "0b20a11843ea0d660e712f263b91cd371ca6615414baf15e6930419700566b3f",
+    "archive_member": "code/oven_food/augment.py"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/code/oven_food/cli.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "3271a68621a9cfc16ebea36ef8994d813f65a0555756c5f6ad89a9e1c429c54a",
+    "archive_member": "code/oven_food/cli.py"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/code/oven_food/config.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "443e45e1a6ffbbda01fecada4b1695f1c52f3a146bfe53f0a4ffac74e4f8e60e",
+    "archive_member": "code/oven_food/config.py"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/code/oven_food/continual.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "07606ed2f2b5ba523f0010359ebae56d1f89a3dbb3e58f3d2844eac77cf4d2ce",
+    "archive_member": "code/oven_food/continual.py"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/code/oven_food/corn_rebuild.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "e83a4ac6050aad8e5260de4a83e7d4b37299569c4c69a7a6e519e953ece0b54e",
+    "archive_member": "code/oven_food/corn_rebuild.py"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/code/oven_food/dataset.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "4f5fd650a14a478a65007e9918c0a06300b0fbc6a8aadb5ab623a14087e00bc9",
+    "archive_member": "code/oven_food/dataset.py"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/code/oven_food/evaluate.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "2ffa1fc3a67a3fe6d4fac63cc1653b627ca869b74b569cc5892bb35503d5bb4c",
+    "archive_member": "code/oven_food/evaluate.py"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/code/oven_food/manifest.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "d465181513d80a3223e940fc72eb64c281cc8c2ceb87d84c817a9d39d1b8dc93",
+    "archive_member": "code/oven_food/manifest.py"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/code/oven_food/metrics.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "53122428ba2618c349f5746dfac18a9df409d3f5c62649279eafc6bfafc30635",
+    "archive_member": "code/oven_food/metrics.py"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/code/oven_food/model.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "f9f7654e3411be4d54203ff2a953a5ab4a08423fd0a2457fffe514d17013b669",
+    "archive_member": "code/oven_food/model.py"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/code/oven_food/report.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "0efebcaf67e5f7b91bd6d11aa85e556cc0192296bf06c486926b64f916ae45aa",
+    "archive_member": "code/oven_food/report.py"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/code/oven_food/split.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "2cf8103c73ba88ccd22477715ff190e26ba235b3db6a711612129729763b7b94",
+    "archive_member": "code/oven_food/split.py"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/code/oven_food/train.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "d4e35a334eae4f2f4c931796d7250f8d06d320c14b12be1c93cba590b540b585",
+    "archive_member": "code/oven_food/train.py"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/code/oven_food/video.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "044818c2f0dfc0cddceb5d0d021bef562266ba72970dfe9575a31ab12d9bfb3b",
+    "archive_member": "code/oven_food/video.py"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/config.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "e8f456a69caf0dffec8cc9979efa75ef88bd1b00e14109b01407f8ea472578af",
+    "archive_member": "config.json",
+    "original_sha256": "77e1d6755380a52346374a59b03a8f959745360c975e1742c146d94880717552",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/execution.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "f4ad2d17730810f4bb92e3a40fc3cd31eca5da5b45477277746a96377af20b55",
+    "archive_member": "execution.json",
+    "original_sha256": "bac148da966a645c3b85cca11c4911ec371eb928b5afaee1cfd1017e7cc5d0c7",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/model.pt",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "624d7d3bd14cc79bdbddbf93d3566c7927da6ff76670f072ea944c9d1cbf0133",
+    "archive_member": "model.pt"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/predict.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "9fe1c5d01da20535dfb81be6146338dca818c88e848d0d23fb334f15e00839e8",
+    "archive_member": "predict.py"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/predict_impl.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "698f2292a427c4a68ec24a439b9286b9004a709092ec1cf62a574f0e43f7f08e",
+    "archive_member": "predict_impl.py"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/protocol.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "926d2fb2f0c5a5df615caae005279a216da3da9f10e0b7b72d3d0ce28b559820",
+    "archive_member": "protocol.json",
+    "original_sha256": "14e751751f8c855c334fb382c7df809f6fdeffef8bf9f23e1cd1746167fcf49b",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/requirements.txt",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "336320c033c6e54261b055fa723e62f0034e1c6c9a5ac165c70800060112d12a",
+    "archive_member": "requirements.txt"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/sample_counts.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "ab4d718cbe2c9b8dece4e280fd1d8198c6c69520be35e1eebd392bf953693d5e",
+    "archive_member": "sample_counts.json",
+    "original_sha256": "e79be60813d214fa6a7447bbc94691fd8dd882be21a860d21d7bb529df828d86",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/training.log",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "6a98c73f0d6f6a6c08eba8bc3a1e85d632f33f3da40b3b9096304b7507829e02",
+    "archive_member": "training.log"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/validation_class_history.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "cb395e8fa660fd9d8dae6e41784690e04ee1b91d3e1e85b540573a29e88cf877",
+    "archive_member": "validation_class_history.json"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/使用说明.md",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "0216a2cd06d06bc48a9c82e0fa7fb360ac5648a810223d6b05c06fe5edc48d8d",
+    "archive_member": "使用说明.md"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/评测结果.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "909477ea064fc57409544cfd683ab1a48893c5a39cdb00ed3987b48ed0669677",
+    "archive_member": "评测结果.json",
+    "original_sha256": "a631893b01bf0960926c25fa753b56e6d7ca22c3d14514f52b83713fb1b4c723",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/逐轮训练记录.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S30.zip",
+    "sha256": "4c5e53774088e6eae6aca35a93c90ec1983658f601564ad2a55c53918c67541a",
+    "archive_member": "逐轮训练记录.json"
+  },
+  {
+    "path": "versions/27_half_asparagus_S30/archive-checkpoint-config.json",
+    "source_file": "runs/seg_ratio_dual_20261201/half_asparagus_S30/training/best.pt",
+    "sha256": "c2ce5c11f074654d93de2ab28b68026c1708fe5ac5a59ab3efba2c17b7958de3",
+    "archive_member": "config",
+    "original_sha256": "ea20d17fe3e6be522081329a427eda4f59658c5cfcb6ac87e7cc6fcabea2666c",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/class_names.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "6e0ee6db4ab68db5d1b8eab965c9efbc298a2f04010fb5a6ff4036add526f3cf",
+    "archive_member": "class_names.json"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/code/oven_food/__init__.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "a5c7d4222c0756ab81298522e38e48dcecdd7d3a6cbac63c93cd6e4e59cdabbd",
+    "archive_member": "code/oven_food/__init__.py"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/code/oven_food/__main__.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "2cdd23d4f5cd6c3b3e4cb690ad16d560637767b9ca5b2a3cf129fcc0a5ebc82b",
+    "archive_member": "code/oven_food/__main__.py"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/code/oven_food/augment.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "0b20a11843ea0d660e712f263b91cd371ca6615414baf15e6930419700566b3f",
+    "archive_member": "code/oven_food/augment.py"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/code/oven_food/cli.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "3271a68621a9cfc16ebea36ef8994d813f65a0555756c5f6ad89a9e1c429c54a",
+    "archive_member": "code/oven_food/cli.py"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/code/oven_food/config.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "443e45e1a6ffbbda01fecada4b1695f1c52f3a146bfe53f0a4ffac74e4f8e60e",
+    "archive_member": "code/oven_food/config.py"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/code/oven_food/continual.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "07606ed2f2b5ba523f0010359ebae56d1f89a3dbb3e58f3d2844eac77cf4d2ce",
+    "archive_member": "code/oven_food/continual.py"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/code/oven_food/corn_rebuild.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "e83a4ac6050aad8e5260de4a83e7d4b37299569c4c69a7a6e519e953ece0b54e",
+    "archive_member": "code/oven_food/corn_rebuild.py"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/code/oven_food/dataset.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "4f5fd650a14a478a65007e9918c0a06300b0fbc6a8aadb5ab623a14087e00bc9",
+    "archive_member": "code/oven_food/dataset.py"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/code/oven_food/evaluate.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "2ffa1fc3a67a3fe6d4fac63cc1653b627ca869b74b569cc5892bb35503d5bb4c",
+    "archive_member": "code/oven_food/evaluate.py"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/code/oven_food/manifest.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "d465181513d80a3223e940fc72eb64c281cc8c2ceb87d84c817a9d39d1b8dc93",
+    "archive_member": "code/oven_food/manifest.py"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/code/oven_food/metrics.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "53122428ba2618c349f5746dfac18a9df409d3f5c62649279eafc6bfafc30635",
+    "archive_member": "code/oven_food/metrics.py"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/code/oven_food/model.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "f9f7654e3411be4d54203ff2a953a5ab4a08423fd0a2457fffe514d17013b669",
+    "archive_member": "code/oven_food/model.py"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/code/oven_food/report.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "0efebcaf67e5f7b91bd6d11aa85e556cc0192296bf06c486926b64f916ae45aa",
+    "archive_member": "code/oven_food/report.py"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/code/oven_food/split.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "2cf8103c73ba88ccd22477715ff190e26ba235b3db6a711612129729763b7b94",
+    "archive_member": "code/oven_food/split.py"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/code/oven_food/train.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "d4e35a334eae4f2f4c931796d7250f8d06d320c14b12be1c93cba590b540b585",
+    "archive_member": "code/oven_food/train.py"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/code/oven_food/video.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "044818c2f0dfc0cddceb5d0d021bef562266ba72970dfe9575a31ab12d9bfb3b",
+    "archive_member": "code/oven_food/video.py"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/config.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "82dba1bb064b9b103dc599ebdf7549db70517f8a38464d402b9403d77b706423",
+    "archive_member": "config.json",
+    "original_sha256": "0725c8e5e9eeb0e373f510319065ba5bcd4703c422c260cf6532f5e62520b133",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/execution.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "c8ece97caed4a58132107f66f6e9e7dbeffcc851efd9d1e49b63fcebdad224d9",
+    "archive_member": "execution.json",
+    "original_sha256": "85480f420246849412a3bcdb8d94ac117f1b1a444e812def4686dd2148f9b829",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/model.pt",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "7acc50dd13948d73e4ef7056acae47989fe30a54e88b9b442927e3ca58aa9410",
+    "archive_member": "model.pt"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/predict.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "9fe1c5d01da20535dfb81be6146338dca818c88e848d0d23fb334f15e00839e8",
+    "archive_member": "predict.py"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/predict_impl.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "698f2292a427c4a68ec24a439b9286b9004a709092ec1cf62a574f0e43f7f08e",
+    "archive_member": "predict_impl.py"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/protocol.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "d9847be0078976ec17758c522c94f0be3f83c1446303d91527f77b5b56aac2fa",
+    "archive_member": "protocol.json",
+    "original_sha256": "0ab782908cd1dd1b2223192c444d0eb1e5e099f9a2f60e2e005739e2c17befe6",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/requirements.txt",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "336320c033c6e54261b055fa723e62f0034e1c6c9a5ac165c70800060112d12a",
+    "archive_member": "requirements.txt"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/sample_counts.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "90eef960146721fd9c6c89221ec407afda40e3b34dd37f17ae8d341b9a0a9644",
+    "archive_member": "sample_counts.json",
+    "original_sha256": "97012527d076bd3b0e9853efd92e8725316610adfc511e6b50d3712bd3a60c24",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/training.log",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "ae86d0389c2d608679970a35fc0b208ef1ee95eb99ba8a42daff3b052f77ba0e",
+    "archive_member": "training.log"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/validation_class_history.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "bf6c90064e985023fcd53d269e83b65344a1174d6e01cb99deca5140679636af",
+    "archive_member": "validation_class_history.json"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/使用说明.md",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "b414c22b148fb16649e7238461a2eb5543c9644812c280a076bc75d18543b22f",
+    "archive_member": "使用说明.md"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/评测结果.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "a376940ebd4f73666a5947caec2a6f128039b19d8a7b6ab9041a44f7421fe0ce",
+    "archive_member": "评测结果.json",
+    "original_sha256": "c5b7fe107bea248fc3bc42d117b79365eed7bd2ef794cae4fcbdd7eb1b9c4dcc",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/逐轮训练记录.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S50.zip",
+    "sha256": "b5c9cfce987cbd4f4996fd75932315afb79479df83191ca623bf2a76341e722c",
+    "archive_member": "逐轮训练记录.json"
+  },
+  {
+    "path": "versions/28_half_asparagus_S50/archive-checkpoint-config.json",
+    "source_file": "runs/seg_ratio_dual_20261201/half_asparagus_S50/training/best.pt",
+    "sha256": "d1ec7801b3d393e95283ae07a70bdc9953714466a4f9bb432c3e7e1d05dd0b03",
+    "archive_member": "config",
+    "original_sha256": "c1830a8b77a9ccbf8dd87faf4abbb2b7b8c8f6fefdfeac8a9a3408c1b64f8a34",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/class_names.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "6e0ee6db4ab68db5d1b8eab965c9efbc298a2f04010fb5a6ff4036add526f3cf",
+    "archive_member": "class_names.json"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/code/oven_food/__init__.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "a5c7d4222c0756ab81298522e38e48dcecdd7d3a6cbac63c93cd6e4e59cdabbd",
+    "archive_member": "code/oven_food/__init__.py"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/code/oven_food/__main__.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "2cdd23d4f5cd6c3b3e4cb690ad16d560637767b9ca5b2a3cf129fcc0a5ebc82b",
+    "archive_member": "code/oven_food/__main__.py"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/code/oven_food/augment.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "0b20a11843ea0d660e712f263b91cd371ca6615414baf15e6930419700566b3f",
+    "archive_member": "code/oven_food/augment.py"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/code/oven_food/cli.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "3271a68621a9cfc16ebea36ef8994d813f65a0555756c5f6ad89a9e1c429c54a",
+    "archive_member": "code/oven_food/cli.py"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/code/oven_food/config.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "443e45e1a6ffbbda01fecada4b1695f1c52f3a146bfe53f0a4ffac74e4f8e60e",
+    "archive_member": "code/oven_food/config.py"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/code/oven_food/continual.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "07606ed2f2b5ba523f0010359ebae56d1f89a3dbb3e58f3d2844eac77cf4d2ce",
+    "archive_member": "code/oven_food/continual.py"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/code/oven_food/corn_rebuild.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "e83a4ac6050aad8e5260de4a83e7d4b37299569c4c69a7a6e519e953ece0b54e",
+    "archive_member": "code/oven_food/corn_rebuild.py"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/code/oven_food/dataset.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "4f5fd650a14a478a65007e9918c0a06300b0fbc6a8aadb5ab623a14087e00bc9",
+    "archive_member": "code/oven_food/dataset.py"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/code/oven_food/evaluate.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "2ffa1fc3a67a3fe6d4fac63cc1653b627ca869b74b569cc5892bb35503d5bb4c",
+    "archive_member": "code/oven_food/evaluate.py"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/code/oven_food/manifest.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "d465181513d80a3223e940fc72eb64c281cc8c2ceb87d84c817a9d39d1b8dc93",
+    "archive_member": "code/oven_food/manifest.py"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/code/oven_food/metrics.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "53122428ba2618c349f5746dfac18a9df409d3f5c62649279eafc6bfafc30635",
+    "archive_member": "code/oven_food/metrics.py"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/code/oven_food/model.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "f9f7654e3411be4d54203ff2a953a5ab4a08423fd0a2457fffe514d17013b669",
+    "archive_member": "code/oven_food/model.py"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/code/oven_food/report.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "0efebcaf67e5f7b91bd6d11aa85e556cc0192296bf06c486926b64f916ae45aa",
+    "archive_member": "code/oven_food/report.py"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/code/oven_food/split.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "2cf8103c73ba88ccd22477715ff190e26ba235b3db6a711612129729763b7b94",
+    "archive_member": "code/oven_food/split.py"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/code/oven_food/train.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "d4e35a334eae4f2f4c931796d7250f8d06d320c14b12be1c93cba590b540b585",
+    "archive_member": "code/oven_food/train.py"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/code/oven_food/video.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "044818c2f0dfc0cddceb5d0d021bef562266ba72970dfe9575a31ab12d9bfb3b",
+    "archive_member": "code/oven_food/video.py"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/config.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "0880a84cf9d1d97cc23cc8d322b06f92cb4b33a2d69ae4f4182c8b1a8cf41af4",
+    "archive_member": "config.json",
+    "original_sha256": "a67597844355af588470ec5e79c2637f2f828bc454b65a81a35cbc6ff29586e9",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/execution.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "74074ef1e93cd6f5c578a33b11d0115b16fa2ce516a1b0961140c0acf7a41f7a",
+    "archive_member": "execution.json",
+    "original_sha256": "0fb779a47f7abbc939d8721f9f2a40c3658d8d63400dc4ade005a854fadd554a",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/model.pt",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "061e16fd47bd05e877b7f3e891254a8d65d60d17c87d868e88fb8379054050d3",
+    "archive_member": "model.pt"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/predict.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "9fe1c5d01da20535dfb81be6146338dca818c88e848d0d23fb334f15e00839e8",
+    "archive_member": "predict.py"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/predict_impl.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "698f2292a427c4a68ec24a439b9286b9004a709092ec1cf62a574f0e43f7f08e",
+    "archive_member": "predict_impl.py"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/protocol.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "1be0f8c511684ed47df71331a7a90c251363512f30d17d55d3a19ab08cb99845",
+    "archive_member": "protocol.json",
+    "original_sha256": "05de5895549bdb5f9a78e52e68ebbd77a9b0af50ecaa46826a0a1f538617cf96",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/requirements.txt",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "336320c033c6e54261b055fa723e62f0034e1c6c9a5ac165c70800060112d12a",
+    "archive_member": "requirements.txt"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/sample_counts.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "d30d94907aec6c1085043a731144db23bf8708851191de9f7052c1308a6bf823",
+    "archive_member": "sample_counts.json",
+    "original_sha256": "0c1da5a43a46d558624f592fbe8a82dc982e6dd17a2bd5a8d9ee08df1847896f",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/training.log",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "41c068906fece722ceedc96a18d30ca573bb302071bc426fcc6d5b8415ceb92d",
+    "archive_member": "training.log"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/validation_class_history.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "b6c4e64bcfebfa471481a4f2fe7284f9bdda5af38996ae2fa6e19a63f31c96be",
+    "archive_member": "validation_class_history.json"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/使用说明.md",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "b6e4ff11242b02c6b50acd7ff14d012c065b076efddfbe06215485be6a972662",
+    "archive_member": "使用说明.md"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/评测结果.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "0cd8b676acf4b84fce11c2bf3c2c999239e9a71613bc7678ba5cf0200b459339",
+    "archive_member": "评测结果.json",
+    "original_sha256": "23959f1b87cc7655a0b34af52efb920a4fb9190a5b5cd1a4b7effc348798fa51",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/逐轮训练记录.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/半截芦笋224_S70.zip",
+    "sha256": "45bf924cd7b2498d19f5a491e7531ccaa817cdf917793e25299dcb8a43e85986",
+    "archive_member": "逐轮训练记录.json"
+  },
+  {
+    "path": "versions/29_half_asparagus_S70/archive-checkpoint-config.json",
+    "source_file": "runs/seg_ratio_dual_20261201/half_asparagus_S70/training/best.pt",
+    "sha256": "243637c83ad0e47b4239310d13d4fceb66ecfd67c912b90fd015f96ece8717a2",
+    "archive_member": "config",
+    "original_sha256": "014c93cd142370db9b7d8168313d90336193a29e3f4ad4c91930ec26b3a0c16b",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/30_A224_S30/class_names.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "6e0ee6db4ab68db5d1b8eab965c9efbc298a2f04010fb5a6ff4036add526f3cf",
+    "archive_member": "class_names.json"
+  },
+  {
+    "path": "versions/30_A224_S30/code/oven_food/__init__.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "a5c7d4222c0756ab81298522e38e48dcecdd7d3a6cbac63c93cd6e4e59cdabbd",
+    "archive_member": "code/oven_food/__init__.py"
+  },
+  {
+    "path": "versions/30_A224_S30/code/oven_food/__main__.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "2cdd23d4f5cd6c3b3e4cb690ad16d560637767b9ca5b2a3cf129fcc0a5ebc82b",
+    "archive_member": "code/oven_food/__main__.py"
+  },
+  {
+    "path": "versions/30_A224_S30/code/oven_food/augment.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "0b20a11843ea0d660e712f263b91cd371ca6615414baf15e6930419700566b3f",
+    "archive_member": "code/oven_food/augment.py"
+  },
+  {
+    "path": "versions/30_A224_S30/code/oven_food/cli.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "3271a68621a9cfc16ebea36ef8994d813f65a0555756c5f6ad89a9e1c429c54a",
+    "archive_member": "code/oven_food/cli.py"
+  },
+  {
+    "path": "versions/30_A224_S30/code/oven_food/config.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "443e45e1a6ffbbda01fecada4b1695f1c52f3a146bfe53f0a4ffac74e4f8e60e",
+    "archive_member": "code/oven_food/config.py"
+  },
+  {
+    "path": "versions/30_A224_S30/code/oven_food/continual.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "07606ed2f2b5ba523f0010359ebae56d1f89a3dbb3e58f3d2844eac77cf4d2ce",
+    "archive_member": "code/oven_food/continual.py"
+  },
+  {
+    "path": "versions/30_A224_S30/code/oven_food/corn_rebuild.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "e83a4ac6050aad8e5260de4a83e7d4b37299569c4c69a7a6e519e953ece0b54e",
+    "archive_member": "code/oven_food/corn_rebuild.py"
+  },
+  {
+    "path": "versions/30_A224_S30/code/oven_food/dataset.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "4f5fd650a14a478a65007e9918c0a06300b0fbc6a8aadb5ab623a14087e00bc9",
+    "archive_member": "code/oven_food/dataset.py"
+  },
+  {
+    "path": "versions/30_A224_S30/code/oven_food/evaluate.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "2ffa1fc3a67a3fe6d4fac63cc1653b627ca869b74b569cc5892bb35503d5bb4c",
+    "archive_member": "code/oven_food/evaluate.py"
+  },
+  {
+    "path": "versions/30_A224_S30/code/oven_food/manifest.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "d465181513d80a3223e940fc72eb64c281cc8c2ceb87d84c817a9d39d1b8dc93",
+    "archive_member": "code/oven_food/manifest.py"
+  },
+  {
+    "path": "versions/30_A224_S30/code/oven_food/metrics.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "53122428ba2618c349f5746dfac18a9df409d3f5c62649279eafc6bfafc30635",
+    "archive_member": "code/oven_food/metrics.py"
+  },
+  {
+    "path": "versions/30_A224_S30/code/oven_food/model.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "f9f7654e3411be4d54203ff2a953a5ab4a08423fd0a2457fffe514d17013b669",
+    "archive_member": "code/oven_food/model.py"
+  },
+  {
+    "path": "versions/30_A224_S30/code/oven_food/report.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "0efebcaf67e5f7b91bd6d11aa85e556cc0192296bf06c486926b64f916ae45aa",
+    "archive_member": "code/oven_food/report.py"
+  },
+  {
+    "path": "versions/30_A224_S30/code/oven_food/split.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "2cf8103c73ba88ccd22477715ff190e26ba235b3db6a711612129729763b7b94",
+    "archive_member": "code/oven_food/split.py"
+  },
+  {
+    "path": "versions/30_A224_S30/code/oven_food/train.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "d4e35a334eae4f2f4c931796d7250f8d06d320c14b12be1c93cba590b540b585",
+    "archive_member": "code/oven_food/train.py"
+  },
+  {
+    "path": "versions/30_A224_S30/code/oven_food/video.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "044818c2f0dfc0cddceb5d0d021bef562266ba72970dfe9575a31ab12d9bfb3b",
+    "archive_member": "code/oven_food/video.py"
+  },
+  {
+    "path": "versions/30_A224_S30/config.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "ccc9a320de69d7670e4e1e377532621ab038cf891730bf4b6a6600d3335f6133",
+    "archive_member": "config.json",
+    "original_sha256": "f39c6d507d6a9be6d4303cd2aa735e7414e2de793607ceb21233af9e469f8ea3",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/30_A224_S30/execution.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "ab43940e8692dd9b4add0c42cf8fb0bab31c036af5a2763b2be6023e7e56032c",
+    "archive_member": "execution.json",
+    "original_sha256": "ae5d290098b5dce5694b872b252df0afbe7152de52ce2b14cd3bcf8a5d24da33",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/30_A224_S30/model.pt",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "edac833be93bf9c39e281e02ef3ec2c26401892f23f7e8b412e97754ee0ce4d6",
+    "archive_member": "model.pt"
+  },
+  {
+    "path": "versions/30_A224_S30/predict.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "9fe1c5d01da20535dfb81be6146338dca818c88e848d0d23fb334f15e00839e8",
+    "archive_member": "predict.py"
+  },
+  {
+    "path": "versions/30_A224_S30/predict_impl.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "698f2292a427c4a68ec24a439b9286b9004a709092ec1cf62a574f0e43f7f08e",
+    "archive_member": "predict_impl.py"
+  },
+  {
+    "path": "versions/30_A224_S30/protocol.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "1085d359da3f6554e360b0cd522144395406fbae3ccfc1c0caee4789e6bd0059",
+    "archive_member": "protocol.json",
+    "original_sha256": "eb087db9e2f3d27fbf9d4a086276ecf81b0daf52bdc5cb4cb7197eb7e0c5188a",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/30_A224_S30/requirements.txt",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "336320c033c6e54261b055fa723e62f0034e1c6c9a5ac165c70800060112d12a",
+    "archive_member": "requirements.txt"
+  },
+  {
+    "path": "versions/30_A224_S30/sample_counts.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "ab4d718cbe2c9b8dece4e280fd1d8198c6c69520be35e1eebd392bf953693d5e",
+    "archive_member": "sample_counts.json",
+    "original_sha256": "e79be60813d214fa6a7447bbc94691fd8dd882be21a860d21d7bb529df828d86",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/30_A224_S30/training.log",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "3ad581465272a005bb6cb7190ef9e2a37475f1f974b0c7ad879c0ee906bd64c7",
+    "archive_member": "training.log"
+  },
+  {
+    "path": "versions/30_A224_S30/validation_class_history.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "7032c0f3755ec26f97272194ddb171fb4194ed5f3c0dab3982309cb20867308a",
+    "archive_member": "validation_class_history.json"
+  },
+  {
+    "path": "versions/30_A224_S30/使用说明.md",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "28bb698939ecfb37f7d14959f25cab8d2bfb4facffcad35ec9eb0aa60d65399b",
+    "archive_member": "使用说明.md"
+  },
+  {
+    "path": "versions/30_A224_S30/评测结果.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "7270f90e1d7ecab14391d263dd019a5847d35cba8e102283617cc1daf01cafe2",
+    "archive_member": "评测结果.json",
+    "original_sha256": "c1329b12404f757c4dfbe4a93ebec1c19d0918eb2607228d74154ad8f2acfd7f",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/30_A224_S30/逐轮训练记录.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S30.zip",
+    "sha256": "0b425e647498f4bd9c5ea056320ec94078b921c2a8a62a5c79042520d3d04484",
+    "archive_member": "逐轮训练记录.json"
+  },
+  {
+    "path": "versions/30_A224_S30/archive-checkpoint-config.json",
+    "source_file": "runs/seg_ratio_dual_20261201/A224_S30/training/best.pt",
+    "sha256": "3f023170767e27d1b752ce70a9c5f2c08b66d2ef9dc1b412a381500c1b4e84a3",
+    "archive_member": "config",
+    "original_sha256": "38c084a46ac63c87524c93f83a90482941044d137f09b27647f2213195bd33d3",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/31_A224_S50/class_names.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "6e0ee6db4ab68db5d1b8eab965c9efbc298a2f04010fb5a6ff4036add526f3cf",
+    "archive_member": "class_names.json"
+  },
+  {
+    "path": "versions/31_A224_S50/code/oven_food/__init__.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "a5c7d4222c0756ab81298522e38e48dcecdd7d3a6cbac63c93cd6e4e59cdabbd",
+    "archive_member": "code/oven_food/__init__.py"
+  },
+  {
+    "path": "versions/31_A224_S50/code/oven_food/__main__.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "2cdd23d4f5cd6c3b3e4cb690ad16d560637767b9ca5b2a3cf129fcc0a5ebc82b",
+    "archive_member": "code/oven_food/__main__.py"
+  },
+  {
+    "path": "versions/31_A224_S50/code/oven_food/augment.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "0b20a11843ea0d660e712f263b91cd371ca6615414baf15e6930419700566b3f",
+    "archive_member": "code/oven_food/augment.py"
+  },
+  {
+    "path": "versions/31_A224_S50/code/oven_food/cli.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "3271a68621a9cfc16ebea36ef8994d813f65a0555756c5f6ad89a9e1c429c54a",
+    "archive_member": "code/oven_food/cli.py"
+  },
+  {
+    "path": "versions/31_A224_S50/code/oven_food/config.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "443e45e1a6ffbbda01fecada4b1695f1c52f3a146bfe53f0a4ffac74e4f8e60e",
+    "archive_member": "code/oven_food/config.py"
+  },
+  {
+    "path": "versions/31_A224_S50/code/oven_food/continual.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "07606ed2f2b5ba523f0010359ebae56d1f89a3dbb3e58f3d2844eac77cf4d2ce",
+    "archive_member": "code/oven_food/continual.py"
+  },
+  {
+    "path": "versions/31_A224_S50/code/oven_food/corn_rebuild.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "e83a4ac6050aad8e5260de4a83e7d4b37299569c4c69a7a6e519e953ece0b54e",
+    "archive_member": "code/oven_food/corn_rebuild.py"
+  },
+  {
+    "path": "versions/31_A224_S50/code/oven_food/dataset.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "4f5fd650a14a478a65007e9918c0a06300b0fbc6a8aadb5ab623a14087e00bc9",
+    "archive_member": "code/oven_food/dataset.py"
+  },
+  {
+    "path": "versions/31_A224_S50/code/oven_food/evaluate.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "2ffa1fc3a67a3fe6d4fac63cc1653b627ca869b74b569cc5892bb35503d5bb4c",
+    "archive_member": "code/oven_food/evaluate.py"
+  },
+  {
+    "path": "versions/31_A224_S50/code/oven_food/manifest.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "d465181513d80a3223e940fc72eb64c281cc8c2ceb87d84c817a9d39d1b8dc93",
+    "archive_member": "code/oven_food/manifest.py"
+  },
+  {
+    "path": "versions/31_A224_S50/code/oven_food/metrics.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "53122428ba2618c349f5746dfac18a9df409d3f5c62649279eafc6bfafc30635",
+    "archive_member": "code/oven_food/metrics.py"
+  },
+  {
+    "path": "versions/31_A224_S50/code/oven_food/model.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "f9f7654e3411be4d54203ff2a953a5ab4a08423fd0a2457fffe514d17013b669",
+    "archive_member": "code/oven_food/model.py"
+  },
+  {
+    "path": "versions/31_A224_S50/code/oven_food/report.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "0efebcaf67e5f7b91bd6d11aa85e556cc0192296bf06c486926b64f916ae45aa",
+    "archive_member": "code/oven_food/report.py"
+  },
+  {
+    "path": "versions/31_A224_S50/code/oven_food/split.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "2cf8103c73ba88ccd22477715ff190e26ba235b3db6a711612129729763b7b94",
+    "archive_member": "code/oven_food/split.py"
+  },
+  {
+    "path": "versions/31_A224_S50/code/oven_food/train.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "d4e35a334eae4f2f4c931796d7250f8d06d320c14b12be1c93cba590b540b585",
+    "archive_member": "code/oven_food/train.py"
+  },
+  {
+    "path": "versions/31_A224_S50/code/oven_food/video.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "044818c2f0dfc0cddceb5d0d021bef562266ba72970dfe9575a31ab12d9bfb3b",
+    "archive_member": "code/oven_food/video.py"
+  },
+  {
+    "path": "versions/31_A224_S50/config.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "83864916b0e70a75b82c3486bf491c4fa9b68e54d144687e3c7bae0cbc7a33f1",
+    "archive_member": "config.json",
+    "original_sha256": "149445c62630f2e0e6ad48cb388d8896b9734cf12b45ec313954b9336a85d86b",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/31_A224_S50/execution.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "d9805a7c96c6110b8fd277d1a327cb3c93f0b482c1724f8c6d2e05c50b9ab3ea",
+    "archive_member": "execution.json",
+    "original_sha256": "7757a5eecca47fedf42047a8c84b48ed01280ea079f760bdf18e2d1bda026630",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/31_A224_S50/model.pt",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "f3be3dfb15420616a4bb833bfad3560e4bae0cdb5fd857638ec1722c84cfe5a6",
+    "archive_member": "model.pt"
+  },
+  {
+    "path": "versions/31_A224_S50/predict.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "9fe1c5d01da20535dfb81be6146338dca818c88e848d0d23fb334f15e00839e8",
+    "archive_member": "predict.py"
+  },
+  {
+    "path": "versions/31_A224_S50/predict_impl.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "698f2292a427c4a68ec24a439b9286b9004a709092ec1cf62a574f0e43f7f08e",
+    "archive_member": "predict_impl.py"
+  },
+  {
+    "path": "versions/31_A224_S50/protocol.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "01d27ff2eb33c40ff902190369e52169abfc782fe4eaf5adaaaadf63d7068757",
+    "archive_member": "protocol.json",
+    "original_sha256": "8a37fe69b9f28c240333ede0fa8ddd79edcf5a90f6b581b562a0693fef9afae7",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/31_A224_S50/requirements.txt",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "336320c033c6e54261b055fa723e62f0034e1c6c9a5ac165c70800060112d12a",
+    "archive_member": "requirements.txt"
+  },
+  {
+    "path": "versions/31_A224_S50/sample_counts.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "90eef960146721fd9c6c89221ec407afda40e3b34dd37f17ae8d341b9a0a9644",
+    "archive_member": "sample_counts.json",
+    "original_sha256": "97012527d076bd3b0e9853efd92e8725316610adfc511e6b50d3712bd3a60c24",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/31_A224_S50/training.log",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "a5f16d8a08792ca1f9e39fd1593c222874045d66e6fa3594f26a1f8160587bb3",
+    "archive_member": "training.log"
+  },
+  {
+    "path": "versions/31_A224_S50/validation_class_history.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "4f961e766eba4bafd9bf76062005429628c978159361e41b96dd70f30bd1526e",
+    "archive_member": "validation_class_history.json"
+  },
+  {
+    "path": "versions/31_A224_S50/使用说明.md",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "6f1ee993709424b7c55fe85b94b91f9fb37361a630ec7690fc9d9258ca6799a4",
+    "archive_member": "使用说明.md"
+  },
+  {
+    "path": "versions/31_A224_S50/评测结果.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "f215e16a6560ad19b767bf75dcfd5537b709dfe90e96dd835c87624769c66279",
+    "archive_member": "评测结果.json",
+    "original_sha256": "f85048abbae474d45714852d3f895f7bffce716187ce393b994722f2ed555276",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/31_A224_S50/逐轮训练记录.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S50.zip",
+    "sha256": "06139551bde2f00866a2f81f60532b0c9be3428c536fcb1c698a085abb507142",
+    "archive_member": "逐轮训练记录.json"
+  },
+  {
+    "path": "versions/31_A224_S50/archive-checkpoint-config.json",
+    "source_file": "runs/seg_ratio_dual_20261201/A224_S50/training/best.pt",
+    "sha256": "ac0016b5bc48d39d2209ea37287ec48d9318dba90b9ec0354c9bba7d51e3b2a9",
+    "archive_member": "config",
+    "original_sha256": "21330beb7a84c31b8109599f9f5fa3a54df5318d5bce684868e6e1998c94bfc1",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/32_A224_S70/class_names.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "6e0ee6db4ab68db5d1b8eab965c9efbc298a2f04010fb5a6ff4036add526f3cf",
+    "archive_member": "class_names.json"
+  },
+  {
+    "path": "versions/32_A224_S70/code/oven_food/__init__.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "a5c7d4222c0756ab81298522e38e48dcecdd7d3a6cbac63c93cd6e4e59cdabbd",
+    "archive_member": "code/oven_food/__init__.py"
+  },
+  {
+    "path": "versions/32_A224_S70/code/oven_food/__main__.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "2cdd23d4f5cd6c3b3e4cb690ad16d560637767b9ca5b2a3cf129fcc0a5ebc82b",
+    "archive_member": "code/oven_food/__main__.py"
+  },
+  {
+    "path": "versions/32_A224_S70/code/oven_food/augment.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "0b20a11843ea0d660e712f263b91cd371ca6615414baf15e6930419700566b3f",
+    "archive_member": "code/oven_food/augment.py"
+  },
+  {
+    "path": "versions/32_A224_S70/code/oven_food/cli.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "3271a68621a9cfc16ebea36ef8994d813f65a0555756c5f6ad89a9e1c429c54a",
+    "archive_member": "code/oven_food/cli.py"
+  },
+  {
+    "path": "versions/32_A224_S70/code/oven_food/config.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "443e45e1a6ffbbda01fecada4b1695f1c52f3a146bfe53f0a4ffac74e4f8e60e",
+    "archive_member": "code/oven_food/config.py"
+  },
+  {
+    "path": "versions/32_A224_S70/code/oven_food/continual.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "07606ed2f2b5ba523f0010359ebae56d1f89a3dbb3e58f3d2844eac77cf4d2ce",
+    "archive_member": "code/oven_food/continual.py"
+  },
+  {
+    "path": "versions/32_A224_S70/code/oven_food/corn_rebuild.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "e83a4ac6050aad8e5260de4a83e7d4b37299569c4c69a7a6e519e953ece0b54e",
+    "archive_member": "code/oven_food/corn_rebuild.py"
+  },
+  {
+    "path": "versions/32_A224_S70/code/oven_food/dataset.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "4f5fd650a14a478a65007e9918c0a06300b0fbc6a8aadb5ab623a14087e00bc9",
+    "archive_member": "code/oven_food/dataset.py"
+  },
+  {
+    "path": "versions/32_A224_S70/code/oven_food/evaluate.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "2ffa1fc3a67a3fe6d4fac63cc1653b627ca869b74b569cc5892bb35503d5bb4c",
+    "archive_member": "code/oven_food/evaluate.py"
+  },
+  {
+    "path": "versions/32_A224_S70/code/oven_food/manifest.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "d465181513d80a3223e940fc72eb64c281cc8c2ceb87d84c817a9d39d1b8dc93",
+    "archive_member": "code/oven_food/manifest.py"
+  },
+  {
+    "path": "versions/32_A224_S70/code/oven_food/metrics.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "53122428ba2618c349f5746dfac18a9df409d3f5c62649279eafc6bfafc30635",
+    "archive_member": "code/oven_food/metrics.py"
+  },
+  {
+    "path": "versions/32_A224_S70/code/oven_food/model.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "f9f7654e3411be4d54203ff2a953a5ab4a08423fd0a2457fffe514d17013b669",
+    "archive_member": "code/oven_food/model.py"
+  },
+  {
+    "path": "versions/32_A224_S70/code/oven_food/report.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "0efebcaf67e5f7b91bd6d11aa85e556cc0192296bf06c486926b64f916ae45aa",
+    "archive_member": "code/oven_food/report.py"
+  },
+  {
+    "path": "versions/32_A224_S70/code/oven_food/split.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "2cf8103c73ba88ccd22477715ff190e26ba235b3db6a711612129729763b7b94",
+    "archive_member": "code/oven_food/split.py"
+  },
+  {
+    "path": "versions/32_A224_S70/code/oven_food/train.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "d4e35a334eae4f2f4c931796d7250f8d06d320c14b12be1c93cba590b540b585",
+    "archive_member": "code/oven_food/train.py"
+  },
+  {
+    "path": "versions/32_A224_S70/code/oven_food/video.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "044818c2f0dfc0cddceb5d0d021bef562266ba72970dfe9575a31ab12d9bfb3b",
+    "archive_member": "code/oven_food/video.py"
+  },
+  {
+    "path": "versions/32_A224_S70/config.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "722529c88c409fa2b9aef5c041495a1dec4c826c2f6685c5dfe2ff83617c48c3",
+    "archive_member": "config.json",
+    "original_sha256": "86c343fa82f928745e5d1cbdcadaa30f93bd6d776572f162d5f6821403b09943",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/32_A224_S70/execution.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "5182e47d8a6da2655dd3d87ed36b437750e9c6b5b02dfae9943555aac5d3509e",
+    "archive_member": "execution.json",
+    "original_sha256": "fab1d4c5a39d2299ba35b69495b5ed22d73c14f9acb96d468cc3f42fddc3d4b9",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/32_A224_S70/model.pt",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "cc8c4748f2cd2a11064a19d5039dcc4abfbb7edc780c69fdbbc1d8c594780cf0",
+    "archive_member": "model.pt"
+  },
+  {
+    "path": "versions/32_A224_S70/predict.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "9fe1c5d01da20535dfb81be6146338dca818c88e848d0d23fb334f15e00839e8",
+    "archive_member": "predict.py"
+  },
+  {
+    "path": "versions/32_A224_S70/predict_impl.py",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "698f2292a427c4a68ec24a439b9286b9004a709092ec1cf62a574f0e43f7f08e",
+    "archive_member": "predict_impl.py"
+  },
+  {
+    "path": "versions/32_A224_S70/protocol.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "f8b1d961dafc21b2c5c5600cd409ff8eca68191b8605fa5cad2b2760925ebb9a",
+    "archive_member": "protocol.json",
+    "original_sha256": "38cc859e6f47cf2333cc2083e07f7dd943ce940edae8695ea2e3de147cac3f7f",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/32_A224_S70/requirements.txt",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "336320c033c6e54261b055fa723e62f0034e1c6c9a5ac165c70800060112d12a",
+    "archive_member": "requirements.txt"
+  },
+  {
+    "path": "versions/32_A224_S70/sample_counts.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "d30d94907aec6c1085043a731144db23bf8708851191de9f7052c1308a6bf823",
+    "archive_member": "sample_counts.json",
+    "original_sha256": "0c1da5a43a46d558624f592fbe8a82dc982e6dd17a2bd5a8d9ee08df1847896f",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/32_A224_S70/training.log",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "a5cfb8bf6369c42399387f3d7985e7f1ae044a1d493044ad925c8de807b8a358",
+    "archive_member": "training.log"
+  },
+  {
+    "path": "versions/32_A224_S70/validation_class_history.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "877a61911048948d58317bd54fb3a9005a3f1ed6c40d72eaa1003b9e577baeb1",
+    "archive_member": "validation_class_history.json"
+  },
+  {
+    "path": "versions/32_A224_S70/使用说明.md",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "605735d3114fd0afbcb7341c56ef8d1808eb738cb437ce640b3dcdf84fe81401",
+    "archive_member": "使用说明.md"
+  },
+  {
+    "path": "versions/32_A224_S70/评测结果.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "21f240caea35835eced97cf44a3b01050e994795f34ffdbcade9b0d3c0632abc",
+    "archive_member": "评测结果.json",
+    "original_sha256": "3df8d87d4ca055c34e1e4e695446ef0f636a14d287d212e720f10624352165f8",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/32_A224_S70/逐轮训练记录.json",
+    "source_file": "outputs/双224_三类分割占比训练_20261201/A224_S70.zip",
+    "sha256": "1220e956a77bb475e3912b143dc300b01fd9f4b7db1684bf9cdcca49889b1359",
+    "archive_member": "逐轮训练记录.json"
+  },
+  {
+    "path": "versions/32_A224_S70/archive-checkpoint-config.json",
+    "source_file": "runs/seg_ratio_dual_20261201/A224_S70/training/best.pt",
+    "sha256": "f71de09cf20814bdb03d9865530fab2fbd8ef37ddbe2385205ebfb974913576d",
+    "archive_member": "config",
+    "original_sha256": "7821e9f37b42b59796c568a8c737e7be5833fdc48c9089f9b0d46db3216cc3cc",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "experiments/shuju70_s30_20261202/训练与逐类评测报告.md",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/训练与逐类评测报告.md",
+    "sha256": "4db84b6f71407fe81f4c4966696f1ee005012b0b08075bbbd6f676ba187a835e"
+  },
+  {
+    "path": "experiments/shuju70_s30_20261202/每类验证测试与训练拟合.csv",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/每类验证测试与训练拟合.csv",
+    "sha256": "dde73a9b3daf43eee0d340704cb1acc110089b500afc6d2e9a37f97d0704d95a"
+  },
+  {
+    "path": "experiments/shuju70_s30_20261202/最终核验.json",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/最终核验.json",
+    "sha256": "9f4488a4d736c8325e867c94400a0bc23d4fa513ff343089a388551465e67823"
+  },
+  {
+    "path": "experiments/shuju70_s30_20261202/training/build_delivery.py",
+    "source_file": "runs/shuju70_s30_20261202/build_delivery.py",
+    "sha256": "68e22cb943614a899766b8a5f322c86160f01a36133ded280496a57cd6fe1a1b"
+  },
+  {
+    "path": "experiments/shuju70_s30_20261202/training/evaluate_core.py",
+    "source_file": "runs/shuju70_s30_20261202/evaluate_core.py",
+    "sha256": "127085863a66bd81f61f8c3a4e3c4a3431b236cc2fdc0fac30a8b48ceb2f1d07"
+  },
+  {
+    "path": "experiments/shuju70_s30_20261202/training/evaluate_locked.py",
+    "source_file": "runs/shuju70_s30_20261202/evaluate_locked.py",
+    "sha256": "fbff0e71b1150c7015147c2fbdf2aa26d4a5e4244baf09c161e57ea5851aa5f1"
+  },
+  {
+    "path": "experiments/shuju70_s30_20261202/training/gpu_preflight.py",
+    "source_file": "runs/shuju70_s30_20261202/gpu_preflight.py",
+    "sha256": "8dddda413a1fef6b785c4a2ce088313a62fc942626d07106a82d6425187abb57"
+  },
+  {
+    "path": "experiments/shuju70_s30_20261202/training/pair_contract.py",
+    "source_file": "runs/shuju70_s30_20261202/pair_contract.py",
+    "sha256": "866e6edb650fd72c83697065e46bb024c490aa3d29331c55c9f2be94adcecae3"
+  },
+  {
+    "path": "experiments/shuju70_s30_20261202/training/prepare_training.py",
+    "source_file": "runs/shuju70_s30_20261202/prepare_training.py",
+    "sha256": "6a1f60edf371e76cb415fdb5b296f8b64c06980ddffc32ee95b641c74d7fe59e"
+  },
+  {
+    "path": "experiments/shuju70_s30_20261202/training/reload_cpu.py",
+    "source_file": "runs/shuju70_s30_20261202/reload_cpu.py",
+    "sha256": "a92d0fefa43e210dc52dad87c18b045681410001f63b454b74a720ecffb033ce"
+  },
+  {
+    "path": "experiments/shuju70_s30_20261202/training/supplement.py",
+    "source_file": "runs/shuju70_s30_20261202/supplement.py",
+    "sha256": "34e5a5ddf2d20edd7570c00d676fb8292284bef8b6d654358d71f6829eefe108"
+  },
+  {
+    "path": "experiments/shuju70_s30_20261202/training/test_delivery_metrics.py",
+    "source_file": "runs/shuju70_s30_20261202/test_delivery_metrics.py",
+    "sha256": "f4284c56ea65bbe34b6ef318d2fa564a64f0ebe9b5280f5a489075f1ee682e1f"
+  },
+  {
+    "path": "experiments/shuju70_s30_20261202/training/test_selected_contract.py",
+    "source_file": "runs/shuju70_s30_20261202/test_selected_contract.py",
+    "sha256": "3a7b87bd25c58ba0d995521d05d7174b0ab762160f0d272145cd7e7220698062"
+  },
+  {
+    "path": "experiments/shuju70_s30_20261202/training/test_supplement.py",
+    "source_file": "runs/shuju70_s30_20261202/test_supplement.py",
+    "sha256": "d5d592bdad9ef997d1b7ede5fbee2b212e6132d7558e021459cb2c0ceab135bd"
+  },
+  {
+    "path": "experiments/shuju70_s30_20261202/training/train_worker.py",
+    "source_file": "runs/shuju70_s30_20261202/train_worker.py",
+    "sha256": "767ad00e010604f99cb950c9b43e29f30bd83e4251ddb67339d5d0124d55be48"
+  },
+  {
+    "path": "experiments/shuju70_s30_20261202/training/validation_monitor.py",
+    "source_file": "runs/shuju70_s30_20261202/validation_monitor.py",
+    "sha256": "4849007b84a8e9261d712fe8a9d76b9da89fd4dc6d8d8541011fb67cd044256f"
+  },
+  {
+    "path": "experiments/shuju70_s30_20261202/training/verify_delivery.py",
+    "source_file": "runs/shuju70_s30_20261202/verify_delivery.py",
+    "sha256": "a4d981bd919d055294891ab7c129a960156d80cb853ce0f562e0168495e42550"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/class_names.json",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "2ab546b90b2dbe962cec929f70cce64be02e3ffa819f2c4dca82c93dd5b1b875",
+    "archive_member": "class_names.json"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/code/oven_food/__init__.py",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "a5c7d4222c0756ab81298522e38e48dcecdd7d3a6cbac63c93cd6e4e59cdabbd",
+    "archive_member": "code/oven_food/__init__.py"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/code/oven_food/__main__.py",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "2cdd23d4f5cd6c3b3e4cb690ad16d560637767b9ca5b2a3cf129fcc0a5ebc82b",
+    "archive_member": "code/oven_food/__main__.py"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/code/oven_food/augment.py",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "0b20a11843ea0d660e712f263b91cd371ca6615414baf15e6930419700566b3f",
+    "archive_member": "code/oven_food/augment.py"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/code/oven_food/cli.py",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "3271a68621a9cfc16ebea36ef8994d813f65a0555756c5f6ad89a9e1c429c54a",
+    "archive_member": "code/oven_food/cli.py"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/code/oven_food/config.py",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "443e45e1a6ffbbda01fecada4b1695f1c52f3a146bfe53f0a4ffac74e4f8e60e",
+    "archive_member": "code/oven_food/config.py"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/code/oven_food/continual.py",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "07606ed2f2b5ba523f0010359ebae56d1f89a3dbb3e58f3d2844eac77cf4d2ce",
+    "archive_member": "code/oven_food/continual.py"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/code/oven_food/corn_rebuild.py",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "e83a4ac6050aad8e5260de4a83e7d4b37299569c4c69a7a6e519e953ece0b54e",
+    "archive_member": "code/oven_food/corn_rebuild.py"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/code/oven_food/dataset.py",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "4f5fd650a14a478a65007e9918c0a06300b0fbc6a8aadb5ab623a14087e00bc9",
+    "archive_member": "code/oven_food/dataset.py"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/code/oven_food/evaluate.py",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "2ffa1fc3a67a3fe6d4fac63cc1653b627ca869b74b569cc5892bb35503d5bb4c",
+    "archive_member": "code/oven_food/evaluate.py"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/code/oven_food/manifest.py",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "d465181513d80a3223e940fc72eb64c281cc8c2ceb87d84c817a9d39d1b8dc93",
+    "archive_member": "code/oven_food/manifest.py"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/code/oven_food/metrics.py",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "53122428ba2618c349f5746dfac18a9df409d3f5c62649279eafc6bfafc30635",
+    "archive_member": "code/oven_food/metrics.py"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/code/oven_food/model.py",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "f9f7654e3411be4d54203ff2a953a5ab4a08423fd0a2457fffe514d17013b669",
+    "archive_member": "code/oven_food/model.py"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/code/oven_food/report.py",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "0efebcaf67e5f7b91bd6d11aa85e556cc0192296bf06c486926b64f916ae45aa",
+    "archive_member": "code/oven_food/report.py"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/code/oven_food/split.py",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "2cf8103c73ba88ccd22477715ff190e26ba235b3db6a711612129729763b7b94",
+    "archive_member": "code/oven_food/split.py"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/code/oven_food/train.py",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "d4e35a334eae4f2f4c931796d7250f8d06d320c14b12be1c93cba590b540b585",
+    "archive_member": "code/oven_food/train.py"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/code/oven_food/video.py",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "044818c2f0dfc0cddceb5d0d021bef562266ba72970dfe9575a31ab12d9bfb3b",
+    "archive_member": "code/oven_food/video.py"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/config.json",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "797612d868ca537c551b3865a277a73c341ede4dd0a2ef2cf1de6b42d2655306",
+    "archive_member": "config.json",
+    "original_sha256": "21b1865e78f1054e6d407419c58a1ec9eee94f15bb2abe44fb3bc2c6e1b3fbb3",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/execution.json",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "7dbdd3081939bc8a94e3497f3cccbf1f6114ac99f8a64bb6432375a826047bb1",
+    "archive_member": "execution.json",
+    "original_sha256": "94662eeacf5edd8ca555aa4cb84991095444c9e12f6b39088de6e9fd8163987f",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/gpu_preflight.json",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "10b1feb3332f5888543cbd6aa19c7b349e429882680e028d43cb0fd247a51082",
+    "archive_member": "gpu_preflight.json"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/locked_checkpoint.json",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "79382cedf05aadb8ff6da4497ed1035a30a9579574f801de5b19a3d774d19496",
+    "archive_member": "locked_checkpoint.json",
+    "original_sha256": "e52bc1ed8f4fc08e20e55947d26cc5ff176f0d0836ed5f5361fcaf27e3cdfb42",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/model.pt",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "0258a5977b4d88f33e86d6014e0dc60a36d512b63e3ab7f9a64ce7c2f15884c4",
+    "archive_member": "model.pt"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/predict.py",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "f161b6b38734dc2ce360da33601d8b5d59e2c42394ad24ec8182e2d5d9647199",
+    "archive_member": "predict.py"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/predict_impl.py",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "698f2292a427c4a68ec24a439b9286b9004a709092ec1cf62a574f0e43f7f08e",
+    "archive_member": "predict_impl.py"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/protocol.json",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "c48a23d10ef156d3c0bd64d4880ae8550c4210f1af9badd7a2c4fb3d0a54f8f4",
+    "archive_member": "protocol.json"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/requirements.txt",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "336320c033c6e54261b055fa723e62f0034e1c6c9a5ac165c70800060112d12a",
+    "archive_member": "requirements.txt"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/training.log",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "d880bc8aac4722121d1ec73cc0dc6cca00f49e64cc93a2350685796045b36ca9",
+    "archive_member": "training.log"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/validation_class_history.json",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "148adc50a72fec717b2700fac638f3ca1d5a818e5c181f6b1c5da8e9dce02467",
+    "archive_member": "validation_class_history.json"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/使用说明.md",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "f7a938a13367fec086fcfdff079835965047759b828885859a363db04be8c4b5",
+    "archive_member": "使用说明.md"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/评测结果.json",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "bb552ae5eaac5fd3b3e9cd7b2018fa1a3bb4199fb2a6477deb0c6a3633779fda",
+    "archive_member": "评测结果.json",
+    "original_sha256": "66ac7762016b132186881b50018e5b7f94c83946f3931e08bd62b88c89e87d61",
+    "change": "local_path_redaction"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/逐轮训练记录.json",
+    "source_file": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+    "sha256": "449fdea36831cd1602b713bea49fd419fd29744732eaefc880f038cbdca76a72",
+    "archive_member": "逐轮训练记录.json"
+  },
+  {
+    "path": "versions/33_half_asparagus_S30_plus280/archive-checkpoint-config.json",
+    "source_file": "runs/shuju70_s30_20261202/training/best.pt",
+    "sha256": "955fff88f24f8d6dbe5deec947f73c198de312a28d28bd9440f34b561c0cde29",
+    "archive_member": "config",
+    "original_sha256": "aec955deeda694c83d1abd9c34f8bec476191f38d873aa30b53f4a5f43414ed4",
+    "change": "local_path_redaction"
   }
 ]

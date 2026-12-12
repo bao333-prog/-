@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "torch_version": "2.14.1+cu130",
+  "training_contract_sha256": "367927b5f1ec2121d3bd2d5bf7801f0d3e6c64f06ef6a4f9af15f5365b94fe62",
+  "protected_files_verified": 16972,
+  "first_loss": 2.137648820877075,
+  "finite_gradients": true,
+  "resumed_next_step_logit_max_error": 0.0,
+  "resumed_next_step_parameter_max_error": 0.0,
+  "temporary_steps_only": true,
+  "parent_unchanged": true,
+  "precision": {
+    "cudnn_tf32": false,
+    "matmul_tf32": false,
+    "deterministic": true
+  }
+}

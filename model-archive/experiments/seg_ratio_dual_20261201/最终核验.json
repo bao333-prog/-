@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "models": 6,
+  "scoring_cohorts": 24,
+  "input_size": 224,
+  "epochs_per_arm": 20,
+  "actual_ratios_verified": true,
+  "actual_read_counts_match_frozen_plans": true,
+  "protected_files_unchanged": 15846,
+  "model_package_hashes_verified": true,
+  "standalone_cpu": {
+    "half_asparagus_S30": {
+      "label": "香肠",
+      "confidence": 0.4202254116535187,
+      "fresh_cpu_process": true
+    },
+    "half_asparagus_S50": {
+      "label": "香肠",
+      "confidence": 0.4350358843803406,
+      "fresh_cpu_process": true
+    },
+    "half_asparagus_S70": {
+      "label": "香肠",
+      "confidence": 0.48862820863723755,
+      "fresh_cpu_process": true
+    },
+    "A224_S30": {
+      "label": "香肠",
+      "confidence": 0.5844653844833374,
+      "fresh_cpu_process": true
+    },
+    "A224_S50": {
+      "label": "香肠",
+      "confidence": 0.6132314205169678,
+      "fresh_cpu_process": true
+    },
+    "A224_S70": {
+      "label": "香肠",
+      "confidence": 0.6560062170028687,
+      "fresh_cpu_process": true
+    }
+  },
+  "test_or_field_used_for_selection": false,
+  "board_conversion_tested": false,
+  "github_uploaded": false
+}

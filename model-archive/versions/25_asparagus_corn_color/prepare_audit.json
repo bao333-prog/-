@@ -1,0 +1,23 @@
+{
+  "parent_sha256": "e2e6c3199fba10dc3ab52df6159f7043b9f05b529aa1009dc5ba1856d7102460",
+  "image_size": 224,
+  "base_views": 7696,
+  "color_views": 48,
+  "train_views": 7744,
+  "source_families": 5590,
+  "validation_original": 193,
+  "test_original": 167,
+  "all_new_color_views_read_by_epoch20": true,
+  "new_color_min_expected_actual_reads": 1,
+  "profile": "oven_geometry",
+  "optimizer_new": true,
+  "teacher_used": false,
+  "ema_used": false,
+  "bn_recalibration": false,
+  "selection_rule": "all48_color_views_seen_then_original_validation_accuracy_then_loss",
+  "test_or_stress_used_for_selection": false,
+  "parent_used_only_for_initial_model_parameters": true,
+  "color_family_share": 0.3,
+  "all_family_masses_preserved": true,
+  "all48_new_color_views_covered_by_epoch5": true
+}

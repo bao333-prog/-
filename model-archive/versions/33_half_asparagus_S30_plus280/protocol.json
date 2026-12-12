@@ -1,0 +1,24 @@
+{
+  "parent": "half_asparagus_S30",
+  "parent_sha256": "624d7d3bd14cc79bdbddbf93d3566c7927da6ff76670f072ea944c9d1cbf0133",
+  "ratio": 30,
+  "sampling_key": "supplement",
+  "new_counts": {
+    "芦笋": 70,
+    "南瓜": 70,
+    "三文鱼": 70,
+    "培根": 70
+  },
+  "new_images": 280,
+  "old_rows": 7588,
+  "training_rows": 7868,
+  "epochs": 20,
+  "reads_per_epoch": 5600,
+  "new_reads_per_class": 200,
+  "old_reads_per_affected_class": 200,
+  "required_views": 1172,
+  "planned_eligible_epoch": 4,
+  "selection": "all892_masks_and280_newphotos_seen_then_original_validation_accuracy_then_loss",
+  "test_or_field_used_for_selection": false,
+  "optimizer_new_at_epoch0": true
+}

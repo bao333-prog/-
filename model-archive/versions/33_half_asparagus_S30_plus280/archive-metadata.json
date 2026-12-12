@@ -1,0 +1,65 @@
+{
+  "id": "33_half_asparagus_S30_plus280",
+  "title": "半截芦笋224 S30 · 定向补强280张",
+  "status": "experimental",
+  "trained": true,
+  "parent_version": "27_half_asparagus_S30",
+  "initialization": "27_half_asparagus_S30",
+  "initialization_sha256": "624d7d3bd14cc79bdbddbf93d3566c7927da6ff76670f072ea944c9d1cbf0133",
+  "run_id": "shuju70_s30_20261202",
+  "directory": "versions/33_half_asparagus_S30_plus280",
+  "source_directory": "code",
+  "checkpoint": "versions/33_half_asparagus_S30_plus280/model.pt",
+  "checkpoint_sha256": "0258a5977b4d88f33e86d6014e0dc60a36d512b63e3ab7f9a64ce7c2f15884c4",
+  "checkpoint_bytes": 6266455,
+  "model_name": "mobilenet_v3_small",
+  "class_names": [
+    "南瓜",
+    "吐司",
+    "牛排",
+    "玉米",
+    "西兰花",
+    "鸡翅",
+    "芦笋",
+    "培根",
+    "三文鱼",
+    "整鸡",
+    "土豆",
+    "香肠",
+    "薯条",
+    "可颂"
+  ],
+  "class_count": 14,
+  "image_size": 224,
+  "best_epoch": 13,
+  "epochs": 20,
+  "validation_accuracy": 0.9740932642487047,
+  "validation_loss": 0.20132072872139628,
+  "preprocessing": {
+    "resize_mode": "letterbox",
+    "mean": [
+      0.48500001430511475,
+      0.4560000002384186,
+      0.4059999883174896
+    ],
+    "std": [
+      0.2290000021457672,
+      0.2240000069141388,
+      0.22499999403953552
+    ]
+  },
+  "variant": "raw",
+  "result_summary": "原验证 188/193，原开发测试 163/167，现场参考 1/3。",
+  "real_oven_acceptance": "reused_development_sets_not_new_blind_acceptance",
+  "board_acceptance": "not_verified",
+  "delivery_archive": "outputs/半截芦笋224_S30_定向补强280_20261202/半截芦笋224_S30_定向补强280.zip",
+  "delivery_archive_sha256": "757264b8de4faba7da4a7245958ea3ccc25ab0afe1cc22686219776ed54c8dda",
+  "arm": "half_asparagus_S30_shuju70",
+  "test_scored": true,
+  "shared_experiment_directory": "experiments/shuju70_s30_20261202",
+  "subsequent_resplit_overlap": {
+    "validation": 22,
+    "test": 12,
+    "independent_evaluation": false
+  }
+}

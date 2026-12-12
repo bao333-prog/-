@@ -1,0 +1,322 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.3922613089425223,
+    "validation_loss": 0.1858659508237567,
+    "validation_accuracy": 0.9740932642487047,
+    "backbone_learning_rate": 1e-05,
+    "head_learning_rate": 5e-05,
+    "actual_reads": 5600,
+    "masked_reads_per_target_class": {
+      "薯条": 200,
+      "鸡翅": 200,
+      "香肠": 200
+    },
+    "new_mask_views_seen": 461,
+    "checkpoint_eligible": false
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.35764042002814156,
+    "validation_loss": 0.20753079060214172,
+    "validation_accuracy": 0.9689119170984456,
+    "backbone_learning_rate": 9.941519617826906e-06,
+    "head_learning_rate": 4.970759808913453e-05,
+    "actual_reads": 5600,
+    "masked_reads_per_target_class": {
+      "薯条": 200,
+      "鸡翅": 200,
+      "香肠": 200
+    },
+    "new_mask_views_seen": 719,
+    "checkpoint_eligible": false
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.35131719163485936,
+    "validation_loss": 0.21465167146504235,
+    "validation_accuracy": 0.9689119170984456,
+    "backbone_learning_rate": 9.767518452401981e-06,
+    "head_learning_rate": 4.88375922620099e-05,
+    "actual_reads": 5600,
+    "masked_reads_per_target_class": {
+      "薯条": 200,
+      "鸡翅": 200,
+      "香肠": 200
+    },
+    "new_mask_views_seen": 817,
+    "checkpoint_eligible": false
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.34823806541306634,
+    "validation_loss": 0.21753288315213407,
+    "validation_accuracy": 0.9689119170984456,
+    "backbone_learning_rate": 9.482280989894748e-06,
+    "head_learning_rate": 4.741140494947374e-05,
+    "actual_reads": 5600,
+    "masked_reads_per_target_class": {
+      "薯条": 200,
+      "鸡翅": 200,
+      "香肠": 200
+    },
+    "new_mask_views_seen": 892,
+    "checkpoint_eligible": true
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.3447679480484554,
+    "validation_loss": 0.21795389164297074,
+    "validation_accuracy": 0.9689119170984456,
+    "backbone_learning_rate": 9.092830723281e-06,
+    "head_learning_rate": 4.5464153616405e-05,
+    "actual_reads": 5600,
+    "masked_reads_per_target_class": {
+      "薯条": 200,
+      "鸡翅": 200,
+      "香肠": 200
+    },
+    "new_mask_views_seen": 892,
+    "checkpoint_eligible": true
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.3451598186152322,
+    "validation_loss": 0.20583928187276415,
+    "validation_accuracy": 0.9740932642487047,
+    "backbone_learning_rate": 8.608757210636101e-06,
+    "head_learning_rate": 4.304378605318051e-05,
+    "actual_reads": 5600,
+    "masked_reads_per_target_class": {
+      "薯条": 200,
+      "鸡翅": 200,
+      "香肠": 200
+    },
+    "new_mask_views_seen": 892,
+    "checkpoint_eligible": true
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.3440944702284677,
+    "validation_loss": 0.2099777962915947,
+    "validation_accuracy": 0.9740932642487047,
+    "backbone_learning_rate": 8.041979948389248e-06,
+    "head_learning_rate": 4.020989974194624e-05,
+    "actual_reads": 5600,
+    "masked_reads_per_target_class": {
+      "薯条": 200,
+      "鸡翅": 200,
+      "香肠": 200
+    },
+    "new_mask_views_seen": 892,
+    "checkpoint_eligible": true
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.3424378877026694,
+    "validation_loss": 0.21856902281082974,
+    "validation_accuracy": 0.9689119170984456,
+    "backbone_learning_rate": 7.406454873762848e-06,
+    "head_learning_rate": 3.703227436881424e-05,
+    "actual_reads": 5600,
+    "masked_reads_per_target_class": {
+      "薯条": 200,
+      "鸡翅": 200,
+      "香肠": 200
+    },
+    "new_mask_views_seen": 892,
+    "checkpoint_eligible": true
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.342653294972011,
+    "validation_loss": 0.20690093293708842,
+    "validation_accuracy": 0.9689119170984456,
+    "backbone_learning_rate": 6.7178307232810015e-06,
+    "head_learning_rate": 3.3589153616405e-05,
+    "actual_reads": 5600,
+    "masked_reads_per_target_class": {
+      "薯条": 200,
+      "鸡翅": 200,
+      "香肠": 200
+    },
+    "new_mask_views_seen": 892,
+    "checkpoint_eligible": true
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.34127196414130073,
+    "validation_loss": 0.20270193132711817,
+    "validation_accuracy": 0.9689119170984456,
+    "backbone_learning_rate": 5.993063708941098e-06,
+    "head_learning_rate": 2.996531854470549e-05,
+    "actual_reads": 5600,
+    "masked_reads_per_target_class": {
+      "薯条": 200,
+      "鸡翅": 200,
+      "香肠": 200
+    },
+    "new_mask_views_seen": 892,
+    "checkpoint_eligible": true
+  },
+  {
+    "epoch": 11,
+    "train_loss": 0.3414308112008231,
+    "validation_loss": 0.20944682037737702,
+    "validation_accuracy": 0.9792746113989638,
+    "backbone_learning_rate": 5.2500000000000006e-06,
+    "head_learning_rate": 2.625e-05,
+    "actual_reads": 5600,
+    "masked_reads_per_target_class": {
+      "薯条": 200,
+      "鸡翅": 200,
+      "香肠": 200
+    },
+    "new_mask_views_seen": 892,
+    "checkpoint_eligible": true
+  },
+  {
+    "epoch": 12,
+    "train_loss": 0.33886697360447476,
+    "validation_loss": 0.20099120345835242,
+    "validation_accuracy": 0.9740932642487047,
+    "backbone_learning_rate": 4.506936291058905e-06,
+    "head_learning_rate": 2.2534681455294525e-05,
+    "actual_reads": 5600,
+    "masked_reads_per_target_class": {
+      "薯条": 200,
+      "鸡翅": 200,
+      "香肠": 200
+    },
+    "new_mask_views_seen": 892,
+    "checkpoint_eligible": true
+  },
+  {
+    "epoch": 13,
+    "train_loss": 0.3397700876849038,
+    "validation_loss": 0.19767359817892777,
+    "validation_accuracy": 0.9740932642487047,
+    "backbone_learning_rate": 3.782169276719e-06,
+    "head_learning_rate": 1.8910846383595e-05,
+    "actual_reads": 5600,
+    "masked_reads_per_target_class": {
+      "薯条": 200,
+      "鸡翅": 200,
+      "香肠": 200
+    },
+    "new_mask_views_seen": 892,
+    "checkpoint_eligible": true
+  },
+  {
+    "epoch": 14,
+    "train_loss": 0.33660644105502535,
+    "validation_loss": 0.2083034837338591,
+    "validation_accuracy": 0.9792746113989638,
+    "backbone_learning_rate": 3.093545126237153e-06,
+    "head_learning_rate": 1.5467725631185763e-05,
+    "actual_reads": 5600,
+    "masked_reads_per_target_class": {
+      "薯条": 200,
+      "鸡翅": 200,
+      "香肠": 200
+    },
+    "new_mask_views_seen": 892,
+    "checkpoint_eligible": true
+  },
+  {
+    "epoch": 15,
+    "train_loss": 0.3390859748635973,
+    "validation_loss": 0.20932430577092836,
+    "validation_accuracy": 0.9637305699481865,
+    "backbone_learning_rate": 2.458020051610753e-06,
+    "head_learning_rate": 1.2290100258053766e-05,
+    "actual_reads": 5600,
+    "masked_reads_per_target_class": {
+      "薯条": 200,
+      "鸡翅": 200,
+      "香肠": 200
+    },
+    "new_mask_views_seen": 892,
+    "checkpoint_eligible": true
+  },
+  {
+    "epoch": 16,
+    "train_loss": 0.3395422111238752,
+    "validation_loss": 0.206928794711365,
+    "validation_accuracy": 0.9740932642487047,
+    "backbone_learning_rate": 1.8912427893638996e-06,
+    "head_learning_rate": 9.456213946819498e-06,
+    "actual_reads": 5600,
+    "masked_reads_per_target_class": {
+      "薯条": 200,
+      "鸡翅": 200,
+      "香肠": 200
+    },
+    "new_mask_views_seen": 892,
+    "checkpoint_eligible": true
+  },
+  {
+    "epoch": 17,
+    "train_loss": 0.3388733526638576,
+    "validation_loss": 0.20697695810174077,
+    "validation_accuracy": 0.9740932642487047,
+    "backbone_learning_rate": 1.4071692767190003e-06,
+    "head_learning_rate": 7.0358463835950015e-06,
+    "actual_reads": 5600,
+    "masked_reads_per_target_class": {
+      "薯条": 200,
+      "鸡翅": 200,
+      "香肠": 200
+    },
+    "new_mask_views_seen": 892,
+    "checkpoint_eligible": true
+  },
+  {
+    "epoch": 18,
+    "train_loss": 0.33648653864860534,
+    "validation_loss": 0.20647886412826227,
+    "validation_accuracy": 0.9740932642487047,
+    "backbone_learning_rate": 1.017719010105253e-06,
+    "head_learning_rate": 5.088595050526265e-06,
+    "actual_reads": 5600,
+    "masked_reads_per_target_class": {
+      "薯条": 200,
+      "鸡翅": 200,
+      "香肠": 200
+    },
+    "new_mask_views_seen": 892,
+    "checkpoint_eligible": true
+  },
+  {
+    "epoch": 19,
+    "train_loss": 0.336954722574779,
+    "validation_loss": 0.2083687684619365,
+    "validation_accuracy": 0.9740932642487047,
+    "backbone_learning_rate": 7.324815475980209e-07,
+    "head_learning_rate": 3.662407737990104e-06,
+    "actual_reads": 5600,
+    "masked_reads_per_target_class": {
+      "薯条": 200,
+      "鸡翅": 200,
+      "香肠": 200
+    },
+    "new_mask_views_seen": 892,
+    "checkpoint_eligible": true
+  },
+  {
+    "epoch": 20,
+    "train_loss": 0.33696496435574125,
+    "validation_loss": 0.20658386516061472,
+    "validation_accuracy": 0.9740932642487047,
+    "backbone_learning_rate": 5.584803821730962e-07,
+    "head_learning_rate": 2.792401910865481e-06,
+    "actual_reads": 5600,
+    "masked_reads_per_target_class": {
+      "薯条": 200,
+      "鸡翅": 200,
+      "香肠": 200
+    },
+    "new_mask_views_seen": 892,
+    "checkpoint_eligible": true
+  }
+]

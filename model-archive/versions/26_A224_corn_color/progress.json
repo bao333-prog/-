@@ -1,0 +1,12 @@
+{
+  "epoch": 20,
+  "train_loss": 0.3335554429371583,
+  "validation_loss": 0.14895421162324865,
+  "validation_accuracy": 0.9896373056994818,
+  "elapsed_seconds": 2132.6827860999983,
+  "new_color_views_seen": 48,
+  "new_color_views": 48,
+  "checkpoint_eligible": true,
+  "stop": true,
+  "test_used": false
+}

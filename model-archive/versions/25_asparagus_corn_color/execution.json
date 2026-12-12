@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "epochs": 20,
+  "seconds": 634.5627307000032,
+  "checkpoint": "PROJECT_ROOT\\runs\\corn_color_dual_20261129\\half_asparagus\\training\\best.pt",
+  "checkpoint_sha256": "d700078a0f73c0f3a98f4e034a40091569b3df80cd2b9e8d4b8e6f486f0a94f9",
+  "parent_sha256": "e2e6c3199fba10dc3ab52df6159f7043b9f05b529aa1009dc5ba1856d7102460",
+  "training_started": true,
+  "sample_reads": 111800,
+  "new_color_views_actually_read": 48,
+  "test_used_for_selection": false,
+  "optimizer_new": true,
+  "other_arm_learned_state_used": false,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU"
+}

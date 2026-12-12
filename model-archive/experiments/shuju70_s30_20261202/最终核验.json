@@ -1,0 +1,20 @@
+{
+  "status": "verified",
+  "epochs": 20,
+  "sample_reads": 112000,
+  "new_images": 280,
+  "new_images_all_actually_read": true,
+  "mask_views": 892,
+  "selection_eligible_from_epoch": 4,
+  "selected_epoch": 13,
+  "recomputed_cohorts": 8,
+  "protected_files_verified": 16972,
+  "fresh_process_cpu_verified": true,
+  "class_names_verified": true,
+  "input_size": 224,
+  "package_members_verified": 32,
+  "csv_rows_verified": 84,
+  "error_cards_verified": 8,
+  "original_sources_and_parent_unchanged": true,
+  "test_or_field_used_for_selection": false
+}
