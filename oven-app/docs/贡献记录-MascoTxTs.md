@@ -68,3 +68,7 @@ GitHub：@MascoTxTs
 复盘识别率不理想的原因时，我们发现拍摄素材的 `HeT-OvenCapture.exe` 与烤箱网页/桌面端的相机参数不一致，推测可能是影响实拍识别率的关键因素。我提供了本机 `HeT-OvenCapture.exe`，让其他 AI 工具协助将 GitHub Pages 可控的相机参数对齐到 HeT 当前配置（精确 `1280×720`、JPEG `0.95`、优先 `icspring camera`，对应 PR [#21](https://github.com/bao333-prog/-/pull/21)）。我目前尚未在实机摄像头上核对网页对齐后的画面表现，先借助 Antigravity AI 核查确认网页前端无代码级滤镜、梳理了浏览器与 DirectShow 驱动参数及桌面软件的差异，并提交了双端同场景对照验证计划（Issue [#24](https://github.com/bao333-prog/-/issues/24)）。
 
 模型部署、PR [#21](https://github.com/bao333-prog/-/pull/21) 代码修改及前两版误判记录（Issue [#17](https://github.com/bao333-prog/-/issues/17)、[#19](https://github.com/bao333-prog/-/issues/19)）由其他 AI 工具协助完成；本次补录日志、截图与滤镜源码核查及 Issue [#22](https://github.com/bao333-prog/-/issues/22)、[#24](https://github.com/bao333-prog/-/issues/24) 由 Antigravity AI 协助整理。详见[12月13日工作日志](工作日志-2026-12-13.md)和[半截芦笋 S30 实拍误判记录](半截芦笋S30实拍误判记录-20261213.md)。
+
+## 七类多条件实拍验证集采集（12月13日登记）
+
+针对离线验证集未能覆盖真实烤箱层位、反光锡纸和小体积目标的问题，我按托盘层位（高/中/低）、锡纸（有/无）和食材数量（薯条分“多”与单根“一”）新拍摄了 7 类食材（可颂 65 张、三文鱼 37 张、薯条 131 张、土豆 69 张、吐司 62 张、西兰花 68 张、玉米 64 张）、共 43 个状态组 **496 张实拍图片（配 496 份同名 JSON）**作为分层实拍验证集；其中三文鱼结合实际烤制习惯仅拍有锡纸版本。原图保存在本地待汇总做哈希校验与候选模型定量跑分，统计表核算与台账整理借助 Antigravity AI 完成，详见[七类多条件实拍验证集台账](datasets/20261213-val-capture/README.md)与[12月13日工作日志](工作日志-2026-12-13.md)。
