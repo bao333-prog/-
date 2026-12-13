@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "default_version": "s30_base",
+  "board_family": "Luckfox Pico Ultra",
+  "board_arch": "armv7l",
+  "historical_board_serial": "TEST_BOARD",
+  "active_directory": "/userdata/oven-food",
+  "versions": {
+    "s30_base": {
+      "title": "S30 基础版",
+      "checkpoint_sha256": "624d7d3bd14cc79bdbddbf93d3566c7927da6ff76670f072ea944c9d1cbf0133",
+      "model_name": "mobilenet_v3_small",
+      "image_size": 224,
+      "dtype": "float32",
+      "class_names": [
+        "南瓜",
+        "吐司",
+        "牛排",
+        "玉米",
+        "西兰花",
+        "鸡翅",
+        "芦笋",
+        "培根",
+        "三文鱼",
+        "整鸡",
+        "土豆",
+        "香肠",
+        "薯条",
+        "可颂"
+      ],
+      "mean": [
+        0.48500001430511475,
+        0.4560000002384186,
+        0.4059999883174896
+      ],
+      "std": [
+        0.2290000021457672,
+        0.2240000069141388,
+        0.22499999403953552
+      ],
+      "resize_mode": "letterbox",
+      "padding_color": "white",
+      "channel_order": "RGB",
+      "raw_bytes": 150528,
+      "board_files": {
+        "weights.f32": "0fc8afcac690b015aa74abda79dbd3ccfcd743e9361754aaed3b04c60d2222e1",
+        "food-classify-lowmem": "3a082bd2bbd577f7d4089bf8424a42051da9fe6dcd4d0c75c97fed22098921f5",
+        "classify-image.sh": "7a4990fbdfdadca7652f25bf880e93fd64d73c94bf7de1b0cf088f306b208be3",
+        "sample_rgb.raw": "d00f34dcfa6e61406d8a39ba641240d00946741384bf80c750e70a3d5e4dd0d7",
+        "pattern_rgb.raw": "b3855b79d5452c3cd987133d46bb027151304432778069cf6d331a99f91a0c62",
+        "white_rgb.raw": "516d08ac4ae610d818a9d9ca8d57cbd88116d6423333534c25a9cdd87912a4fa",
+        "toast_rgb.raw": "30c54853755e2a038dc06b88dec423e0b21420a9d9d57b5f418af4ac96acc03e",
+        "corn_rgb.raw": "db4e7c35b6675d04a164a3d63bb34383fc93e69313cf0c2aba67fc3d18a16a3c"
+      }
+    },
+    "s30_280": {
+      "title": "S30 定向补强280",
+      "checkpoint_sha256": "0258a5977b4d88f33e86d6014e0dc60a36d512b63e3ab7f9a64ce7c2f15884c4",
+      "model_name": "mobilenet_v3_small",
+      "image_size": 224,
+      "dtype": "float32",
+      "class_names": [
+        "南瓜",
+        "吐司",
+        "牛排",
+        "玉米",
+        "西兰花",
+        "鸡翅",
+        "芦笋",
+        "培根",
+        "三文鱼",
+        "整鸡",
+        "土豆",
+        "香肠",
+        "薯条",
+        "可颂"
+      ],
+      "mean": [
+        0.48500001430511475,
+        0.4560000002384186,
+        0.4059999883174896
+      ],
+      "std": [
+        0.2290000021457672,
+        0.2240000069141388,
+        0.22499999403953552
+      ],
+      "resize_mode": "letterbox",
+      "padding_color": "white",
+      "channel_order": "RGB",
+      "raw_bytes": 150528,
+      "board_files": {
+        "weights.f32": "f9feb5a1ef381c0bd3b3c55157fc738a98f96beb3877b263407006b8e50dfba3",
+        "food-classify-lowmem": "6637db8dab60de202cf9b5daa1ca29484d2cd87aa7984fc2892c9d17e77d2b2b",
+        "classify-image.sh": "7a4990fbdfdadca7652f25bf880e93fd64d73c94bf7de1b0cf088f306b208be3",
+        "sample_rgb.raw": "d00f34dcfa6e61406d8a39ba641240d00946741384bf80c750e70a3d5e4dd0d7",
+        "pattern_rgb.raw": "b3855b79d5452c3cd987133d46bb027151304432778069cf6d331a99f91a0c62",
+        "white_rgb.raw": "516d08ac4ae610d818a9d9ca8d57cbd88116d6423333534c25a9cdd87912a4fa",
+        "toast_rgb.raw": "30c54853755e2a038dc06b88dec423e0b21420a9d9d57b5f418af4ac96acc03e",
+        "corn_rgb.raw": "db4e7c35b6675d04a164a3d63bb34383fc93e69313cf0c2aba67fc3d18a16a3c"
+      }
+    }
+  }
+}
