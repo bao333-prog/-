@@ -1,0 +1,4 @@
+*.exe
+*.pdb
+board-report.json
+__pycache__/
