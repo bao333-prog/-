@@ -61,8 +61,10 @@ GitHub：@MascoTxTs
 
 我和 @bao333-prog 一起测试了 Coco 制作的新模型，记录了两三根薯条横放、中层三文鱼聚拢、小块西兰花、玉米竖放，以及小食材放在边角或中央时的误识别。我把观察到的错误和对托盘、锡纸影响的推测写进[11月19日工作日志](工作日志-2026-11-19.md)，供后续分条件复测和补拍。
 
-## 三版实验模型网页实拍抽测（12月2日部署测试，12月13日补录）
+## 三版实验模型网页实拍抽测与相机参数排查（12月2日部署测试，12月13日补录）
 
 围绕准备好的 6 个候选模型，我先挑选出相对较好的 3 个（`A224_S30`、`A224_S50`、`半截芦笋 S30`），借助 AI 工具依次部署到项目网页（PR [#16](https://github.com/bao333-prog/-/pull/16)、[#18](https://github.com/bao333-prog/-/pull/18)、[#20](https://github.com/bao333-prog/-/pull/20)），并用烤箱 USB 摄像头（`icspring camera`）和真实食材现场测试。第一个模型因牛排未解冻、三文鱼未到货未测这两类，后两个模型已测试各类食材；由于前三个模型在实拍锡纸背景下仍存在多类跨类混淆（如半截芦笋 S30 下的三文鱼横置判可颂、南瓜判土豆、牛排错判可颂或鸡翅、短芦笋头偶发判西兰花），我决定暂停继续测试其余 3 个候选模型，并保存了第 3 个模型的 4 张网页识别截图作为复测依据。
 
-模型部署与前两版误判记录（Issue [#17](https://github.com/bao333-prog/-/issues/17)、[#19](https://github.com/bao333-prog/-/issues/19)）由其他 AI 工具协助完成；本次补录日志、截图核对与 Issue [#22](https://github.com/bao333-prog/-/issues/22) 由 Antigravity AI 协助整理。详见[12月13日工作日志](工作日志-2026-12-13.md)和[半截芦笋 S30 实拍误判记录](半截芦笋S30实拍误判记录-20261213.md)。
+复盘识别率不理想的原因时，我们发现拍摄素材的 `HeT-OvenCapture.exe` 与烤箱网页/桌面端的相机参数不一致，推测可能是影响实拍识别率的关键因素。我提供了本机 `HeT-OvenCapture.exe`，让其他 AI 工具协助将 GitHub Pages 可控的相机参数对齐到 HeT 当前配置（精确 `1280×720`、JPEG `0.95`、优先 `icspring camera`，对应 PR [#21](https://github.com/bao333-prog/-/pull/21)）。我目前尚未在实机摄像头上核对网页对齐后的画面表现，先借助 Antigravity AI 核查确认网页前端无代码级滤镜、梳理了浏览器与 DirectShow 驱动参数及桌面软件的差异，并提交了双端同场景对照验证计划（Issue [#24](https://github.com/bao333-prog/-/issues/24)）。
+
+模型部署、PR [#21](https://github.com/bao333-prog/-/pull/21) 代码修改及前两版误判记录（Issue [#17](https://github.com/bao333-prog/-/issues/17)、[#19](https://github.com/bao333-prog/-/issues/19)）由其他 AI 工具协助完成；本次补录日志、截图与滤镜源码核查及 Issue [#22](https://github.com/bao333-prog/-/issues/22)、[#24](https://github.com/bao333-prog/-/issues/24) 由 Antigravity AI 协助整理。详见[12月13日工作日志](工作日志-2026-12-13.md)和[半截芦笋 S30 实拍误判记录](半截芦笋S30实拍误判记录-20261213.md)。
