@@ -9,7 +9,7 @@ const STORE = '箱见.records.v1', GUIDE_KEY = '箱见.guide.v1', CAM_KEY = 'ove
 const BUSY_MIN = 600, STAGE_MS = 120;
 
 let meta = null, classes = [], threshold = 0.8;
-let activeJob = null, objectUrl = null, busy = false, lastData = null, uncertainFlag = false;
+let currentFile = null, objectUrl = null, busy = false, lastData = null, uncertainFlag = false;
 let source = 'file';
 let pendingFeedback = '', viewRecordTs = null; // 本次识别的反馈 / 本次识别对应记录的 ts（重复确认时原地更新，不产生重复记录）
 let records = [];
@@ -20,19 +20,16 @@ function toast(text) {
   const el = $('toast'); el.textContent = text; el.classList.add('show');
   clearTimeout(toast._t); toast._t = setTimeout(() => el.classList.remove('show'), 2400);
 }
-let stageTimer;
 function setStage(name) {
-  clearTimeout(stageTimer);
   const cur = document.querySelector('.stage.on');
   const next = $('stage-' + name);
-  if (cur === next) { cur.classList.remove('leave'); return; }
+  if (cur === next) return;
   const swap = () => {
     if (cur) cur.classList.remove('on', 'leave');
     next.classList.add('on', 'enter');
-    if (name === 'camera') window.scrollTo?.(0, 0);
     requestAnimationFrame(() => requestAnimationFrame(() => next.classList.remove('enter')));
   };
-  if (cur) { cur.classList.add('leave'); stageTimer = setTimeout(swap, STAGE_MS); } else swap();
+  if (cur) { cur.classList.add('leave'); setTimeout(swap, STAGE_MS); } else swap();
 }
 function err(where, message) {
   if (where === 'camera') { $('camera-status').textContent = message; }
@@ -82,52 +79,44 @@ async function loadInfo() {
 
 /* ---------- 文件校验与入口 ---------- */
 const ALLOWED = ['image/jpeg', 'image/png', 'image/webp'];
-const STAGE_PCT = { '正在加载模型': 30, '正在处理图片': 55, '正在识别食材': 82 };
-// 拍照、解码和推理共用同一个任务。关闭或暂停后，旧任务不能再换页、保存或覆盖缩略图。
-function cancelCameraJob() {
-  if (activeJob?.src !== 'camera') return;
-  activeJob.controller.abort();
-  activeJob = null;
-  busy = false;
-}
-async function handleFile(input, src) {
-  if (busy || !input) return;
+async function handleFile(file, src) {
+  if (busy) { toast('正在识别中，请稍候'); return; }
+  if (!file) return;
   clearErr();
-  const controller = new AbortController();
-  const job = activeJob = {src, controller};
-  const inline = src === 'camera' && loopOn;
-  let url, timer;
+  if (!ALLOWED.includes(file.type)) { err(src, '请选择 JPG、PNG 或 WebP 格式的图片。'); return; }
+  if (!file.size || file.size > 10 * 1024 * 1024) { err(src, '图片不能超过 10 MB。'); return; }
+  const url = URL.createObjectURL(file);
+  const probe = new Image(); probe.src = url;
+  try { await probe.decode(); } catch { URL.revokeObjectURL(url); err(src, '这张图片读不出来，换一张试试。'); return; }
+  if (probe.naturalWidth * probe.naturalHeight > 20000000) { URL.revokeObjectURL(url); err(src, '图片像素超过两千万，请缩小后再试。'); return; }
+  if (objectUrl) URL.revokeObjectURL(objectUrl);
+  objectUrl = url; currentFile = file; source = src;
+  await recognize(file);
+}
+
+/* ---------- 识别 ---------- */
+const STAGE_PCT = { '正在加载模型': 30, '正在处理图片': 55, '正在识别食材': 82 };
+async function recognize(file) {
   busy = true;
-  camUi();
+  // 连续识别：留在摄像头页，实时画面不被切走，进度写在画面下方的面板里
+  const inline = source === 'camera' && loopOn;
+  if (inline) {
+    $('loop-state').textContent = '正在识别第 ' + (loopCount + 1) + ' 张…';
+    $('loop-bar').style.width = '100%';
+    camUi();
+  } else {
+    $('busy-photo').src = objectUrl;
+    $('busy-bar').style.width = '8%';
+    $('busy-text').textContent = '正在准备…';
+    setStage('busy');
+  }
+  const started = Date.now();
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), mode === 'browser' ? 120000 : 30000);
   try {
-    const file = typeof input === 'function' ? await input() : input;
-    if (job !== activeJob) return;
-    if (!ALLOWED.includes(file.type)) throw Error('请选择 JPG、PNG 或 WebP 格式的图片。');
-    if (!file.size || file.size > 10 * 1024 * 1024) throw Error('图片大小需在 0 到 10 MB 之间。');
-    url = URL.createObjectURL(file);
-    const probe = new Image(); probe.src = url;
-    try { await probe.decode(); } catch { throw Error('这张图片读不出来，换一张试试。'); }
-    if (job !== activeJob) return;
-    if (probe.naturalWidth * probe.naturalHeight > 20000000) throw Error('图片像素超过两千万，请缩小后再试。');
-    if (inline) {
-      $('loop-state').textContent = '正在识别第 ' + (loopCount + 1) + ' 张…';
-      $('loop-bar').style.width = '100%';
-    } else {
-      $('busy-photo').src = url;
-      $('busy-bar').style.width = '8%';
-      $('busy-text').textContent = '正在准备…';
-      setStage('busy');
-    }
-    const started = Date.now();
-    timer = setTimeout(() => controller.abort(), mode === 'browser' ? 120000 : 30000);
     let data;
     if (mode === 'browser') {
       data = await window.browserModel.predict(file, controller.signal, t => {
-        if (job !== activeJob) return;
-        if (inline) {
-          $('loop-state').textContent = '第 ' + (loopCount + 1) + ' 张 · ' + t + '…';
-          return;
-        }
         if (STAGE_PCT[t]) $('busy-bar').style.width = STAGE_PCT[t] + '%';
         $('busy-text').textContent = t + '…';
       });
@@ -141,39 +130,27 @@ async function handleFile(input, src) {
     }
     const wait = inline ? 0 : Math.max(0, BUSY_MIN - (Date.now() - started));
     if (wait) await new Promise(res => setTimeout(res, wait));
-    if (job !== activeJob) return;
-    if (controller.signal.aborted) throw Error('识别超时，请重试。');
+    if (controller.signal.aborted) return;
     if (!Array.isArray(data.candidates) || !data.candidates.length ||
         data.candidates.some(c => typeof c.name !== 'string' || !Number.isFinite(c.confidence) || c.confidence < 0 || c.confidence > 1)) {
       throw Error('识别结果无效，请重试');
     }
-    if (!inline) {
-      $('busy-bar').style.width = '100%';
-      $('busy-text').textContent = '识别完成';
-      await new Promise(res => setTimeout(res, 160));
-      if (job !== activeJob) return;
-    }
-    if (objectUrl) URL.revokeObjectURL(objectUrl);
-    objectUrl = url; url = null; source = src;
     lastData = data; uncertainFlag = data.uncertain === undefined ? data.candidates[0].confidence < threshold : !!data.uncertain;
-    renderQuickUI();
-    if (inline) showLoopResult();
-    else showResult();
+    if (inline && loopOn) { showLoopResult(); return; }
+    $('busy-bar').style.width = '100%';
+    $('busy-text').textContent = '识别完成';
+    await new Promise(res => setTimeout(res, 160));
+    showResult();
   } catch (error) {
-    if (job !== activeJob) return;
     let message;
     if (error.name === 'AbortError') message = '识别超时，请重试';
     else if (/Load failed|Failed to fetch|NetworkError|NetworkError when attempting to fetch resource/i.test(error.message || '')) {
       message = '网络加载失败。如果页面是直接双击打开的，请改用本地服务器打开；否则检查网络后重试。';
     } else message = error.message || '识别失败，请重试。';
-    err(src, message);
-    if (src === 'camera') stopLoop('已停止连续识别。' + message);
-    setStage(src === 'camera' ? 'camera' : 'empty');
-  } finally {
-    if (url) URL.revokeObjectURL(url);
-    clearTimeout(timer);
-    if (job === activeJob) { activeJob = null; busy = false; camUi(); }
-  }
+    err(source, message);
+    if (source === 'camera') { $('camera-status').textContent = message; stopLoop('连续识别已停止：' + message); }
+    setStage(source === 'camera' ? 'camera' : 'empty');
+  } finally { clearTimeout(timer); busy = false; camUi(); }
 }
 
 /* ---------- 结果展示 ---------- */
@@ -187,15 +164,13 @@ function setGuess(name, manual) {
   if (manual && quickOn()) autoSave();
 }
 /* 连续识别中暂停（保留开关状态，便于「继续」） */
-function holdLoop() { if (loopOn && !loopPaused) pauseLoop(); }
+function holdLoop() { if (loopOn) pauseLoop(); }
 function resetPanels() {
   for (const id of ['panel-fix', 'panel-more', 'panel-feedback']) $(id).classList.remove('open');
 }
 function showResult(fromLoop) {
   const c = lastData.candidates;
   $('result-photo').src = objectUrl;
-  const prior = fromLoop && records.find(r => r.ts === loopSavedTs);
-  const corrected = prior && prior.conf === '人工确认';
   setGuess(c[0].name, false);
   const meter = $('meter');
   meter.classList.toggle('unsure', uncertainFlag);
@@ -214,14 +189,12 @@ function showResult(fromLoop) {
   } else others.hidden = true;
   const select = $('fix-select'); select.value = '';
   $('fix-custom-wrap').hidden = true; $('fix-custom').value = '';
-  $('weight').value = prior?.weight || ''; $('state').value = prior?.state || '冷藏';
+  $('weight').value = ''; $('state').value = '冷藏';
   pendingFeedback = ''; viewRecordTs = fromLoop ? loopSavedTs : null;
   $('link-feedback').textContent = '认错了？反馈一下';
   resetPanels();
   setStage('result');
-  renderQuickUI();
-  if (corrected) setGuess(prior.name, true);
-  else if (quickOn()) autoSave();
+  if (quickOn()) autoSave();
   requestAnimationFrame(() => requestAnimationFrame(() => {
     bar.style.width = Math.round(c[0].confidence * 100) + '%';
   }));
@@ -313,27 +286,19 @@ let loopPaused = false, loopCount = 0, loopSavedTs = null;
 let remembered = ''; try { remembered = localStorage.getItem(CAM_KEY) || ''; } catch {}
 const usable = () => camConnected && video.readyState >= 2 && video.videoWidth > 0;
 function camUi() {
-  $('camera-close').textContent = camConnected || camConnecting ? '关闭摄像头' : '返回首页';
-  $('camera-connect').hidden = camConnected;
-  $('camera-snapshot').hidden = loopOn;
   $('camera-connect').disabled = camConnecting || camConnected;
   $('camera-device').disabled = camConnecting;
   $('camera-snapshot').disabled = !usable() || busy || loopOn;
   $('camera-continuous').disabled = !usable() || (busy && !loopOn);
-  $('cam-live-badge').hidden = !usable();
-  $('loop-tip').textContent = loopOn
-    ? (quickOn() ? '快速模式已开，每张结果自动保存。' : '点「保存这张」记录结果，换食材前可暂停。')
-    : '换食材时可暂停，点「继续」重新倒计时。';
+  $('cam-live-badge').hidden = !camConnected;
   $('loop-now').disabled = !loopOn || busy || !usable();
-  $('loop-now').textContent = loopPaused ? '拍一张' : '立即拍摄';
-  $('loop-pause').disabled = !loopOn || (loopPaused && busy);
+  $('loop-pause').disabled = !loopOn;
   $('loop-pause').textContent = loopPaused ? '继续' : '暂停';
   $('loop-save').disabled = !loopOn || !lastData || loopSavedTs !== null || busy;
   $('loop-fix').disabled = !loopOn || !lastData || busy;
 }
 function clearCountdown() { clearInterval(loopTimer); clearTimeout(loopTimer); loopTimer = null; }
 function stopLoop(message) {
-  cancelCameraJob();
   if (loopOn && message) $('camera-status').textContent = message;
   loopOn = false; loopPaused = false; ++loopVersion; clearCountdown();
   $('camera-continuous').checked = false;
@@ -343,15 +308,14 @@ function stopLoop(message) {
 }
 function pauseLoop(message) {
   if (!loopOn) return;
-  cancelCameraJob();
   loopPaused = true; ++loopVersion; clearCountdown();
   $('loop-panel').classList.add('paused');
   $('loop-bar').style.width = '0%';
-  $('loop-state').textContent = message || '已暂停 · 点「继续」恢复';
+  $('loop-state').textContent = message || '已暂停 · 摆好食材后点「继续」，恢复自动拍摄';
   camUi();
 }
 function resumeLoop() {
-  if (!loopOn || !usable() || document.hidden) return;
+  if (!loopOn || !usable()) return;
   loopPaused = false; ++loopVersion;
   $('loop-panel').classList.remove('paused');
   camUi();
@@ -368,7 +332,7 @@ function scheduleNext(v) {
     const left = Math.max(0, deadline - Date.now());
     $('loop-bar').style.width = Math.round((1 - left / total) * 100) + '%';
     $('loop-state').textContent = left > 0
-      ? '下一张 ' + Math.ceil(left / 1000) + ' 秒后自动拍摄'
+      ? '下一张将在 ' + Math.ceil(left / 1000) + ' 秒后自动拍摄 · 请把手移出画面'
       : '正在拍第 ' + (loopCount + 1) + ' 张…';
     if (left <= 0) { clearCountdown(); runLoop(v); }
   };
@@ -377,7 +341,7 @@ function scheduleNext(v) {
 }
 function loopRecord(name, conf) {
   const ts = Date.now();
-  records.unshift({ ts, name, conf, weight: '', state: '冷藏', feedback: '', mode, source: 'continuous' });
+  records.unshift({ ts, name, conf, weight: '', state: $('state').value, feedback: '', mode, source: 'continuous' });
   saveRecords(); renderHistory(ts);
   return ts;
 }
@@ -393,9 +357,9 @@ function showLoopResult() {
   $('loop-count').textContent = '已识别 ' + loopCount + ' 张';
   if (quickOn()) {
     loopSavedTs = loopRecord(c.name, uncertainFlag ? '拿不准' : '把握较大');
-    $('loop-saved').textContent = '已自动保存';
+    $('loop-saved').textContent = '快速模式：已自动保存到最近的记录';
   } else {
-    $('loop-saved').textContent = '未保存';
+    $('loop-saved').textContent = '未保存 · 结果对的话点「保存这张」';
   }
   camUi();
 }
@@ -404,7 +368,6 @@ function onCameraState(state, message, stream) {
   if (state === 'connected') {
     camConnecting = false; camConnected = true;
     video.srcObject = stream;
-    window.scrollTo?.(0, 0);
     $('camera-view').classList.add('live');
     $('camera-view').classList.add('alive');
     setTimeout(() => $('camera-view').classList.remove('alive'), 900);
@@ -415,10 +378,9 @@ function onCameraState(state, message, stream) {
       try { localStorage.setItem(CAM_KEY, remembered); } catch {}
     }
     const size = settings.width && settings.height ? settings.width + '×' + settings.height + '，' : '';
-    $('camera-status').textContent = size + '正在准备实时画面…';
+    $('camera-status').textContent = '摄像头已连接（' + size + '目标 1280×720），点「拍一张并识别」，或打开「连续识别」自动拍摄。';
     refreshDevices(); camUi(); return;
   }
-  if (activeJob?.src === 'camera' && !loopOn) setStage('camera');
   camConnected = false; camConnecting = false; wantsReconnect = false;
   video.srcObject = null; $('camera-view').classList.remove('live'); stopLoop();
   $('camera-status').textContent = message;
@@ -444,7 +406,7 @@ async function refreshDevices() {
   } catch { $('camera-status').textContent = '无法刷新设备列表，请检查浏览器权限。'; }
 }
 async function connectCamera() {
-  if (camConnecting || camConnected || document.hidden) return;
+  if (camConnecting || camConnected) return;
   if (!window.isSecureContext || !mediaDev || !mediaDev.getUserMedia) {
     $('camera-status').textContent = '此页面无法调用摄像头，请用 localhost 或 HTTPS 打开。'; return;
   }
@@ -454,19 +416,23 @@ async function connectCamera() {
   camUi();
 }
 async function snapshot() {
-  if (!usable() || busy || document.hidden) return;
-  $('camera-view').classList.add('scanning');
-  setTimeout(() => $('camera-view').classList.remove('scanning'), 850);
-  await handleFile(() => window.ovenCamera.captureFrame(video), 'camera');
+  if (!usable() || busy) return;
+  const version = loopVersion;
+  try {
+    $('camera-view').classList.add('scanning');
+    setTimeout(() => $('camera-view').classList.remove('scanning'), 850);
+    const file = await window.ovenCamera.captureFrame(video);
+    if (!usable()) return;
+    await handleFile(file, 'camera');
+  } catch (error) {
+    if (version === loopVersion) { $('camera-status').textContent = error.message; stopLoop(); }
+  }
 }
-async function runLoop(v, once = false) {
-  if (!loopOn || (loopPaused && !once) || v !== loopVersion || busy) return;
-  if (!usable() || document.hidden) { stopLoop('预览中断，已停止连续识别。'); return; }
+async function runLoop(v) {
+  if (!loopOn || loopPaused || v !== loopVersion || !usable() || document.hidden || busy) return;
   $('loop-state').textContent = '正在拍第 ' + (loopCount + 1) + ' 张…';
   await snapshot();
-  if (!loopOn || v !== loopVersion) return;
-  if (loopPaused) $('loop-state').textContent = '已暂停 · 点「继续」恢复';
-  else scheduleNext(v);
+  if (loopOn && !loopPaused && v === loopVersion && usable()) scheduleNext(v);
 }
 function enterCamera() {
   clearErr();
@@ -489,7 +455,9 @@ $('pick').onclick = () => $('file-input').click();
 $('shoot').onclick = enterCamera;
 $('file-input').onchange = e => { handleFile(e.target.files[0], 'file'); e.target.value = ''; };
 $('again').onclick = () => {
-  goNextFromResult();
+  if (objectUrl) { URL.revokeObjectURL(objectUrl); objectUrl = null; }
+  currentFile = null; clearErr();
+  setStage('empty');
 };
 $('camera-connect').onclick = connectCamera;
 $('camera-close').onclick = () => { stopLoop(); wantsReconnect = false; if (session) session.stop(); camConnected = false; video.srcObject = null; setStage('empty'); };
@@ -501,7 +469,7 @@ $('camera-continuous').onchange = e => {
       loopOn = true; loopPaused = false; loopCount = 0; loopSavedTs = null; lastData = null; ++loopVersion;
       $('loop-panel').hidden = false; $('loop-panel').classList.remove('paused');
       $('loop-result').hidden = true; $('loop-count').textContent = '已识别 0 张';
-      $('camera-status').textContent = '关闭连续识别可停止拍摄，实时预览会保留。';
+      $('camera-status').textContent = '连续识别已开启 · 每 ' + loopSeconds() + ' 秒自动拍一张，实时画面保持在上方。';
       camUi(); runLoop(loopVersion);
     }
     else e.target.checked = false;
@@ -509,23 +477,20 @@ $('camera-continuous').onchange = e => {
 };
 $('loop-interval').onchange = () => {
   if (loopOn && !loopPaused && !busy) scheduleNext(++loopVersion);
-  if (loopOn) $('camera-status').textContent = '识别完成后，等待 ' + loopSeconds() + ' 秒再拍。';
+  if (loopOn) $('camera-status').textContent = '间隔已改为每 ' + loopSeconds() + ' 秒一张。';
 };
 $('loop-pause').onclick = () => { if (loopPaused) resumeLoop(); else pauseLoop(); };
-$('loop-now').onclick = () => {
-  if (!loopOn || busy) return;
-  clearCountdown(); runLoop(++loopVersion, loopPaused);
-};
+$('loop-now').onclick = () => { if (!loopOn || busy) return; if (loopPaused) { loopPaused = false; $('loop-panel').classList.remove('paused'); } clearCountdown(); runLoop(++loopVersion); };
 $('loop-save').onclick = () => {
-  if (!loopOn || busy || !lastData || loopSavedTs !== null) return;
+  if (!lastData || loopSavedTs !== null) return;
   loopSavedTs = loopRecord(lastData.candidates[0].name, uncertainFlag ? '拿不准' : '把握较大');
   $('loop-saved').textContent = '已保存到最近的记录';
   toast('已保存：' + lastData.candidates[0].name);
   camUi();
 };
 $('loop-fix').onclick = () => {
-  if (!loopOn || busy || !lastData) return;
-  pauseLoop();
+  if (!lastData) return;
+  pauseLoop('已暂停 · 改好后回到这里点「继续」');
   $('result-photo').src = objectUrl;
   showResult(true);
   togglePanel('panel-fix');
@@ -538,18 +503,15 @@ function quickOn() { try { return localStorage.getItem(QUICK_KEY) === todayStr()
 function setQuick(on) {
   try { if (on) localStorage.setItem(QUICK_KEY, todayStr()); else localStorage.removeItem(QUICK_KEY); } catch {}
   renderQuickUI();
-  camUi();
-  if (quickOn() !== on) { toast('请允许浏览器使用本地存储后重试'); return; }
   if (on && $('stage-result').classList.contains('on') && lastData) autoSave();
-  toast(on ? '快速模式已开，今天自动保存识别结果' : '已关闭快速模式，恢复手动确认');
+  toast(on ? '已开启快速模式：识别后自动保存、不进完成页，明天自动恢复' : '已关闭快速模式，恢复手动确认');
 }
 function renderQuickUI() {
   const on = quickOn();
   $('quick-line-result').hidden = on;
   $('quick-line-done').hidden = on;
   $('autosave-note').hidden = !on;
-  if (loopOn) $('confirm').textContent = on ? '返回实时画面' : '保存并返回实时画面';
-  else $('confirm').innerHTML = on ? QUICK_CTA : CONFIRM_CTA;
+  $('confirm').innerHTML = on ? QUICK_CTA : CONFIRM_CTA;
   $('quick-row-label').textContent = on ? '快速模式：开启中（今日有效）——识别后自动保存、跳过完成页' : '快速模式：识别后自动保存并跳过完成页（顶栏右上角也可开关）';
   $('quick-row-btn').textContent = on ? '关闭' : '今日开启';
   $('quick-toggle').setAttribute('aria-checked', String(on));
@@ -571,25 +533,14 @@ function autoSave() {
   viewRecordTs = ts;
   saveRecords(); renderHistory(ts);
   $('autosave-text').textContent = prev ? '已按更正更新这条记录' : '已自动保存 · 已存入最近的记录';
-  if (loopOn) {
-    loopSavedTs = ts;
-    $('loop-name').textContent = name;
-    if (conf === '人工确认') {
-      $('loop-conf').textContent = '已人工确认';
-      $('loop-conf').classList.remove('unsure');
-    }
-    $('loop-saved').textContent = prev ? '已更新记录' : '已保存到最近的记录';
-    camUi();
-  }
-  return !!prev;
+  if (loopOn) { loopSavedTs = ts; $('loop-saved').textContent = '已保存到最近的记录'; }
 }
 function goNextFromResult() {
-  if (source === 'camera' && camConnected) {
-    setStage('camera'); camUi();
-  }
+  if (!loopOn) stopLoop();
+  if (source === 'camera' && camConnected) setStage('camera');
   else {
     if (objectUrl) { URL.revokeObjectURL(objectUrl); objectUrl = null; }
-    clearErr(); setStage('empty');
+    currentFile = null; clearErr(); setStage('empty');
   }
 }
 $('quick-start').onclick = () => setQuick(true);
@@ -606,10 +557,28 @@ for (const id of ['weight', 'state']) $(id).addEventListener('change', () => {
 renderQuickUI();
 $('confirm').onclick = () => {
   if (quickOn()) { goNextFromResult(); return; }
-  const prev = autoSave();
+  const fromLoop = loopOn && source === 'camera';
+  if (!fromLoop) stopLoop();
+  const conf = $('manual-tag').hidden === false ? '人工确认' : (uncertainFlag ? '拿不准' : '把握较大');
   const name = $('guess-name').textContent;
-  if (loopOn && camConnected) {
-    setStage('camera');
+  const weight = $('weight').value || '', state = $('state').value;
+  const prev = viewRecordTs ? records.find(r => r.ts === viewRecordTs) : null;
+  let ts;
+  if (prev) { // 同一次识别再次确认：原地更新这条记录（如从完成页返回改对）
+    prev.name = name; prev.conf = conf; prev.weight = weight; prev.state = state;
+    if (pendingFeedback) prev.feedback = pendingFeedback;
+    ts = prev.ts;
+  } else {
+    ts = Date.now();
+    records.unshift({ ts, name, conf, weight, state, feedback: pendingFeedback, mode });
+  }
+  viewRecordTs = ts;
+  saveRecords(); renderHistory(ts);
+  if (fromLoop && camConnected) { // 连续识别中改正：保存后直接回到实时画面，保持暂停等用户点「继续」
+    loopSavedTs = ts;
+    $('loop-name').textContent = name;
+    $('loop-saved').textContent = prev ? '已更新这条记录' : '已更正并保存到最近的记录';
+    setStage('camera'); camUi();
     toast('已保存「' + name + '」，点「继续」恢复连续识别');
     return;
   }
@@ -690,7 +659,6 @@ card.addEventListener('dragleave', () => { if (--dragDepth <= 0) { dragDepth = 0
 card.addEventListener('drop', e => {
   e.preventDefault(); dragDepth = 0; card.classList.remove('dragover');
   if (busy) { toast('正在识别中，请稍候'); return; }
-  if (document.querySelector('.stage.on') !== $('stage-empty')) { toast('请先返回首页再拖入照片'); return; }
   if (e.dataTransfer.files.length !== 1) { err('file', '请一次放一张食材图片。'); return; }
   handleFile(e.dataTransfer.files[0], 'file');
 });
@@ -699,13 +667,10 @@ window.addEventListener('drop', e => e.preventDefault());
 
 /* 页面隐藏/关闭时收尾 */
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden) {
-    wantsReconnect = false;
-    if (session && (camConnected || camConnecting)) session.stop('页面进入后台，摄像头已关闭，请重新连接。');
-  } else { renderQuickUI(); camUi(); }
+  if (document.hidden) { wantsReconnect = false; stopLoop(); if (session) session.stop('页面进入后台，摄像头已关闭。'); camConnected = false; camUi(); }
 });
-window.addEventListener('pagehide', () => { wantsReconnect = false; if (session) session.stop(); });
-video.addEventListener('loadeddata', () => { if (camConnected) { $('camera-status').textContent = '预览已就绪，拍一张或开启连续识别。'; camUi(); } });
+window.addEventListener('pagehide', () => { wantsReconnect = false; if (session) session.stop(); if (objectUrl) URL.revokeObjectURL(objectUrl); });
+video.addEventListener('loadeddata', () => { if (camConnected) { $('camera-status').textContent = '实时预览已就绪。'; camUi(); } });
 video.addEventListener('error', () => { if (session) session.stop('视频预览异常，请重新连接。'); });
 if (mediaDev && mediaDev.addEventListener) mediaDev.addEventListener('devicechange', refreshDevices);
 
